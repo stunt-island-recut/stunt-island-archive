@@ -1,0 +1,13 @@
+
+Here are the times of the parts done.
+
+        START TIME   END TIME  FILM FILE   USER NAME     E-MAIL
+Part 1:  00:00.00  - 01:49.20  COL5-1.FLM  Todd Robbins  <ELTODDO@AOL.COM>
+Part 2:  01.49.20  - 04:66.88  COL5-2.FLM  Tyler Boyd    <shapeshiftr@gridusa.net>
+Part 3:  04:66.88  - 05:82.90  COL5-3.FLM  Dan Murphy    <Nmurphy440@aol.com>  
+Part 4:  05:82.90  - 09:13.12  COL5-4.FLM  Dean Newbury  <Deacon@ACNINC.NET>
+Part 5:  *         - *         COL5-5.FLM  Andrew        <Eagll984@aol.com>
+Part 6:  End of 5  - +1:09.42  COL5-6.FLM  Dave Palmowski<tiberiumdragon@home.com>
+Part 7:  End of 6  - +1:23:00  COL5-7.FLM  Runar Eggertsson<runareg@simnet.is>
+Part 8:  End of 7  - +3:00:00  COL5-8.FLM  Bruce Chamoff <yorspecial@aol.com>
+

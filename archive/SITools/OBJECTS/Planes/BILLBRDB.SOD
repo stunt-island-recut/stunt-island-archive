@@ -1,0 +1,11 @@
+	objdef	billboardb,16384,16384,14
+
+billboardb_sod	proc	near
+	ipg	cuboid,16384,16384,1024,0
+	cmd	<getv 7,intv 3,putv 2,getv 4,intv 0,putv 1>
+	perspec	0,8
+	cmd	<linecol 0,moveto 3,zlineto 7,zlineto 4,zlineto 0,moveto 2,zlineto 1>
+	return
+billboardb_sod	endp
+
+

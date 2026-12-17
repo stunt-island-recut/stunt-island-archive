@@ -1,0 +1,129 @@
+<HTML>
+
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=iso-8859-1"><!-- /Added by HTTrack -->
+<HEAD>
+<TITLE>Stunt Island DOSBox Tips</TITLE>
+<link rel="stylesheet" href="../styles/siclassic.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</HEAD>
+
+<BODY BACKGROUND="../clouds.gif">
+
+<CENTER>
+
+<H1>Stunt Island DOSBox Tips</H1>
+
+<IMG SRC="../jet.gif" WIDTH="549" HEIGHT="44" ALT="-----------------"><BR /><BR /></CENTER>
+
+<DIV class="sibox">
+<P>Gone are the days when Windows or Mac users were out of luck or had great difficulty running Stunt Island. Enter DOSBox! An emulator of DOS and PC architecture, it runs Stunt Island nicely, with only a few occasional glitches. This page helps you get the most out of DOSBox</P>
+<BR>
+
+<IMG SRC="dosbox.png" ALT="DosBox"><BR>
+<H3>Get DOSBox</H3>
+<P>If you have your Stunt Island game files saved to your computer, all you need to do is <A HREF="https://www.dosbox.com/download.php?main=1">Download DOSBox</A></P>
+<P>If you need the game, you can purchase at <A HREF="https://www.gog.com/game/stunt_island">Good Old Games</A> or <A HREF="https://store.steampowered.com/app/602970/Stunt_Island/">Steam</A><BR />
+Either option will give you the Stunt Island game files, and an installation of DOSBox. Note that on default installations you will need <a href="https://www.giantbomb.com/stunt-island/3030-10993/">aircraft data</a> to get past copy protection.</P>
+<IMG SRC="dosbox2a.png" class="imgshadow" ALT="DosBox Screen">
+<P>While these installers will let you run the game as-is, for the best performance and compatibility you'll want to locate the program files so you can update and customize. For example, later films with custom sound and props will not work on the default (unpatched) Stunt Island.</P>
+
+<P>Find instruction on game locations for <A HREF="https://support.gog.com/hc/en-us/articles/213039625-Where-is-my-game-installed-?product=gog">Good Old Games</A> or <A HREF="https://help.steampowered.com/en/faqs/view/4BD4-4528-6B2E-8327">Steam</A><BR />
+It's a good idea to get your game in an easy to access location, like C:\GAMES\STUNTISL. Then just start up DOSBox and run these commands:</P>
+<p><pre>mount c c:\games\Stuntisl
+    c:
+    stunt
+</pre></P>
+
+<HR>
+<H3>Tip #1: Install the Patch</H3>
+<P>Disney provided three patches for Stunt Island. Patch #3 is cumulative, and includes these major features:</P>
+<ul>
+    <li>Fixes crackly digital sound</li>
+    <li>Gives you easy/hard flight model options</li>
+    <li>Removes copy protection</li>
+</ul>
+<P>If you purchase Stunt Island from Good Old Games or Steam, you get the unpatched version. <a href="../sifiles/SIPatch.zip">Get the patch download here.</a> Hint: Before you install it, save a copy of your unpatched game to a different directory. It comes in handy watching some older films.</P>
+<BR />
+Here are the patch installation instructions:</P>
+<P><PRE>
+    1.  Move or copy the files PATSI.BAT, P3-SI1.EXE, P3-SI2.EXE, P3-SI3.EXE, 
+    P3-SI4.EXE and P3-SI5.EXE into the sub-directory where you installed 
+    Stunt Island (Usually C:\STUNTISL)  IMPORTANT: These files must be 
+    run only in the sub-directory where Stunt Island was installed.
+
+2.  Change to the sub-directory where you installed Stunt Island.  This 
+    is usually accomplished by typing CD\STUNTISL at the C: prompt.
+
+3.  At the C: prompt, type PATSI and then press ENTER.  The new files will 
+    be extracted into your Stunt Island sub-directory, overwriting the 
+    older versions with the new updated versions.  Older files that are no 
+    longer needed will be deleted as well.
+</PRE></P>
+
+<HR>
+<figure class="imgshadow"><IMG SRC="dosbox3.png" ALT="DosBox Screen"></figure>
+<H3>Tip #2: Set up Digital Sound</H3>
+<P>The first thing you will want to do is run the <i>setup</i> command in your Stunt Island directory. Then set your Music device to <I>Use Sound Device</I>. If it is set to <I>Adlib/SoundBlaster</I>, you will get synthesized music instead of all digital music. It only took me a year or two to figure that out back in the day! Also, if you have a joystick connected and working in DOSBox, set it up here.</P>
+
+<HR>
+<IMG SRC="dosboxcycles.png" class="imgshadow" ALT="DOSBox Cycles">
+<H3>Tip #3: Increase CPU Cycles</H3>
+<P>This should probably be Tip #1, and will save you lots of frustration! No matter how you run DOSBox (even on in-browser implementations), you will probably get choppy framerates by default. This is usually not a problem with DOSBox or your system. You just need to speed the emulator up. Use CTRL-F12 several times until the framerate is good enough. I usually go with 15,000+ cycles</P>
+
+<HR>
+<figure class="imgshadow"><IMG SRC="stunt133.png" ALT="4:3 Aspect Ratio"><figcaption>Stunt Coordinator at original 4:3 aspect ratio</figcaption></figure>
+<figure class="imgshadow"><IMG SRC="stunt16.png" ALT="16:10 Aspect Ratio"><figcaption>Stunt Coordinator "squished" at 16:10 (DOSBox default) aspect ratio</figcaption></figure>
+<H3>Tip #4: Set Options in DOSBox Config File</H3>
+<P>
+    This is partially a matter of preference, but DOSBox has some important options that affect your graphics output. By default, most installations give you an aspect ratio of 1.6:1, while original VGA displays had an aspect ration of 4:3 (1.33:1).
+    VGA'S 320X200 mode used non-square pixels, so when you emulate and display with square pixels, you get a view that is wider (with more vertical squishing) than running Stunt Island on original hardware. <a href="https://www.youtube.com/watch?v=YvckyWxHAIw">Watch this video</a> for more details on this effect.</P>
+    <P>Search your computer for DOSBox Options and bring up the config file. The first section is [sdl] and you will want to set <i>fullresolution=1920x1080</i> or whatever your screen resolution is to get full coverage in full screen view. In some cases you may want to change <i>output=ddraw</i></P>
+    <p>Then go to the [render] section and set <i>aspect=true</i> if you want the 4:3 aspect ratio. You can also use a 2x or 3x scaler to increase the size of a window. Try <i>scaler=hq3x</i> if you want to see a scaler that attempts to reduce pixelation (with somewhat cartoonish results).<BR />I use the following options in [render]:<BR />
+    <PRE>aspect=true
+    scaler=normal3x</PRE>
+</P>
+<HR>
+<figure class="imgshadow"><IMG SRC="dosbox4.png" ALT="DOSBox Key Mapper"><figcaption>DOSBox KeyMapper</figcaption></figure>
+<H3>Tip #5: Remap Keys</H3>
+<P>This is optional, but can be helpful for advanced Stunt Island users. If you are doing any filming in Stunt Island, you will want to switch between cameras. You view Camera 3 by pressing CTRL-F3, Camera 4 is CTRL-F4, and so on. Some of these keys are pre-set to take actions in DOSBox, so you will want to remap them. See <a href="https://www.dosbox.com/wiki/Special_Keys">Special Keys</a> on the DOSBox wiki</P>
+
+<P>An example of how to change this: Press CTRL-F1 to bring up the kaymapper. Click on "Screenshot". Note that it shows the binding to Key F5, and it has mod1 selected. Mod1 is usually Left-CTRL. You can change it to mod2 so it instead will use Left ALT-F5 and won't interfere with Stunt Island. You will need to do this with other special commands that use CTRL-F3, CTRL-F4, etc.</P>
+
+<HR>
+<IMG SRC="siprefs.png" class="imgshadow" ALT="Stunt Island Preferences">
+<H3>Tip #6: Set In-Game Preferences</H3>
+<P>
+    Once you are in the game, press ALT-P. Set your detail to 100% and Gouraud Shading to DITH for the best graphics. Also set your flight model to Hard or Easy on this page. You can also switch between Independent Aileron (default) and Independent Rudder on this page (this changes what happens when you hold the right mouse button/joystick button 2 and move left/right).
+</P>
+
+<HR>
+<H3>Tip #7: Playing Films</H3>
+<P>
+In addition to playing the game, you will probably want to view some of the hundreds of user films created in Stunt Island. There are a few pitfalls, so here are some tips.
+</P>
+<H4>Movies with .FLM files only</H4>
+<P>These should play directly in the Stunt Island theater. Put them in your VAULT directory.</P>
+<H4>Movies with .FLM and USERSND.SMP</H4>
+<P>These are films that have custom sounds, but an .ALL file has not been created. An example is <i>Mickey's Return</i>. This type of film plays in the Stunt Island theater. First, put the USERSND1.SMP (or USERSND2, etc.) file in your STUNTISL\RES directory. If you already have one by that name, move or rename it. Now you can go into the game and play the .FLM with custom sounds.</P>
+<H4>Movies with .FLM and .ALL Files</H4>
+<P>Run PLAYONE.EXE in your Stunt Island directory, then load the .FLM file. This will play the film with all custom sounds.</P>
+<H4>Movies with .FLM and .ALL Files that lock up</H4>
+<P>This is where it comes in handy to have an unpatched and patched version of Stunt Island. Some older films from the Disney FTP only seem to work with the unpatched Playone, and most of the newer ones need the patched version. If you get a lockup, try the other version you have. The vast majority will work best on New Playone.</P>
+<H4>Other quirks</H4>
+<P>Some films just lock up for no reason, possibly due to DOSBox compatibility problems. The Racer X vs. the Mammoth Car films are good examples of this; As .FLM only files, they play fine most of the way through but lock up right at the end. However, you can view the vast majority of films by trying new and old versions of Playone. You might also experiment with film file location.. put it directly in the VAULT under your Stunt Island directory.</P>
+</DIV>
+
+<CENTER>
+<IMG SRC="../jet.gif" HEIGHT="44" WIDTH="549" ALT="-----------------------------------------"><BR><BR>
+
+<A HREF="../info.html">What is SI?</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../newpage/dosbox.html">DOSBox</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../sidocs/index.html">Docs</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../newpage/hacksi.html">Hack SI</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../sifiles/index.html">Files</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../stinks.html">Links</A><BR><BR>
+<A HREF="../stunt.html">Return to Stunt Island Central</A><BR><BR>
+
+</CENTER></BODY>
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=iso-8859-1"><!-- /Added by HTTrack -->
+</HTML>

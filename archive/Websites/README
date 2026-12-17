@@ -1,0 +1,7 @@
+This directory contains mirrors of various Stunt Island-related web sites
+which I've found online. These are preserved here in case those sites go down
+in the future.
+
+Example mirroring command:
+wget --mirror -w 0.5 -p  --convert-links http://www.planetmic.com/orbit/siharbor.htm
+(followed by some trimming to get rid of extra files and such)

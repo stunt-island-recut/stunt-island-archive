@@ -1,0 +1,1 @@
+Using the source code snippets from SI Freeflight (available in this archive), I did a quick experiment to see if GPT 5.3 Codex could tell us more about the FLM format, and extract information from existing films. The results are here, with source code in the Source directory

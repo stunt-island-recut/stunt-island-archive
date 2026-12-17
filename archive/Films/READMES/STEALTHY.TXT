@@ -1,0 +1,11 @@
+This film is an update to the previous STEALTHY.ZIP, the previous
+version contained music and sound effects that were sampled at 10000Hz
+and it dawned on me that users that only have a Disney Sound Source
+wouldn't be able to hear the special music and sound effects. I have
+recreated the film STEALTHY using music and sound effects that have been 
+adjusted to 7000Hz. I hope that this didn't inconvienience anyone.
+--------------------------------------------------------------------------
+Questions and comments can be sent to me here addressed to JEAN LADUE, or
+to me on PRODIGY my ID is PWHF03A.
+
+

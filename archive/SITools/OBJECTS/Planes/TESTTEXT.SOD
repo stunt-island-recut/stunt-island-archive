@@ -1,0 +1,23 @@
+	objdef	testtext,16384,16384,14
+
+	include	..\res\fastspr.equ
+
+testtext_sod	proc	near
+	ipg	cuboid,9000,9000,9000,0
+	rej3d	0
+		face	7,4,0
+	thatsall
+	cmd	<getv 7,intv 4,putv 1>
+	cmd	<getv 3,intv 7,putv 2>
+	cmd	<getv 0,intv 4,putv 6>
+	perspec	0,8
+	ifvis	0
+;		texture	<7,4,0,3>,<0,0, 127,0, 127,127, 0,127>,textures1
+		texture	<3,2,1,6,0>,<0,127, 0,63, 63,0, 127,63, 127,127>,textures1
+	ifnot
+		texture	<4,7,3,0>,<18,4, 127+18,4, 127+18,127+4, 18,127+4>,textures2
+	ifend
+	return
+testtext_sod	endp
+
+

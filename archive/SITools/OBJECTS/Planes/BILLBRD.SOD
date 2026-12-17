@@ -1,0 +1,21 @@
+	objdef	billboard,16384,16384,14
+
+billboard_sod	proc	near
+	ipg	cuboid,16384,16384,1024,0
+	rejvecs	0
+		face	7,6,7
+	thatsall
+	cmd	<getv 7,intv 3,putv 2,getv 4,intv 0,putv 1>
+	perspec	0,8
+	ifvis	0
+		texture	<7,4,1,2>
+	ifnot
+		texture	<4,7,2,1>
+	ifend
+	cmd	<linecol 0,moveto 2,zlineto 3,moveto 1,zlineto 0>
+;	fillcol 255
+;	wideline 1,2,1
+	return
+billboard_sod	endp
+
+

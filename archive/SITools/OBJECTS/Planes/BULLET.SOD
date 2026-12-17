@@ -1,0 +1,16 @@
+	objdef	bullet,6000,0,13
+
+bullet_sod	proc	near
+	vectors	1
+		vec	0,0,6000
+	thatsall
+	cmd	<clrv,putv 0>
+	perspec	0,2
+	linecol explodecols
+	moveto	0
+	zlineto	1
+	return
+bullet_sod	endp
+
+
+

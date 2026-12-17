@@ -1,0 +1,5 @@
+This is the second file for REDALERT.ZIP. You only need this file if you do
+already have Stunt Island. This file contains the ALL file and the rest of
+the program needed to view the film Red Alert on a computer without the use
+of Stunt Island. If you have Stunt Island you only need REDALERT.ZIP.
+

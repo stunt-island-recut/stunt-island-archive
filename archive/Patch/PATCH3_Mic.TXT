@@ -1,0 +1,59 @@
+Stunt Island Harbor
+www.planetmic.com/stunt
+02-26-2006
+mic@planetmic.com
+
+
+Okay, by request - I am supplying the complete final patch to
+SI in this convenient one ZIP package.  It contains all the
+original files from the actual DISNEY BBS.
+
+These are the original P3 - Final Patch Set for Stunt Island.
+It consists of 5 files:
+
+Put all these files in the same directory as Stunt Island.  This is
+usually C:\STUNTISL
+
+The Patch file set includes:
+
+P3-SI.EXE    1,217,311   3-18-94   (You must run this first)
+ -->
+    running the above yields four more files:
+                P3-SI1.EXE    1,191,320   3-02-94
+                 PATSI.BAT        3,101   3-18-94
+                README.TXT       22,057   3-18-94 (overwrites original)
+                 SINEW.TXT        4,370   3-02-94
+
+The other four primary files are:
+
+P3-SI2.EXE     801,357    3-02-94
+P3-SI3.EXE     700,930    3-02-94
+P3-SI4.EXE   1,185,619    3-02-94
+P3-SI5.EXE     383,377    3-02-94
+
+
+Patching SI:
+
+1.   Move the original 5 files to the SI Directory.
+2.   Go to DOS
+3.   Change to the SI Directory (usually C:\STUNTISL).
+        type: CD C:\STUNTISL
+4.   Run P3-SI.EXE
+        type: P3-SI (at the command prompt)
+5.   Read the README.TXT file (optional)
+6.   Read the SINEW.TXT file  (optional)
+7.   Run PATSI.BAT
+        type: PATSI (at the command prompt)
+8.   Follow the on screen prompts...
+        Once the patch is complete you will be run through
+        the Audio and Input controller SETUP program again.
+        The SI auto detection routines may not find your correct
+        sound card- usually choose the Soundblaster, IRQ 7 or 5,
+        an address of 220.  Remember you must choose for MUSIC
+        and Digital sound.
+
+9.   Once complete, the P3* five file set can be deleted from the
+     STUNTISL directory, along with PATSI.BAT - but keep a copy
+     of this zip elsewhere, for when you need it again
+
+See you on Stunt Island!

@@ -1,0 +1,93 @@
+<HTML>
+
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=iso-8859-1"><!-- /Added by HTTrack -->
+<HEAD>
+<TITLE>Hacking Stunt Island</TITLE>
+<link rel="stylesheet" href="../styles/siclassic.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZK299XJZ71"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ZK299XJZ71');
+</script>
+</HEAD>
+
+<BODY BACKGROUND="../clouds.gif">
+
+<CENTER>
+
+<H1>Hacking Stunt Island</H1>
+
+<IMG SRC="../jet.gif" WIDTH="549" HEIGHT="44" ALT="-----------------"><BR /><BR />
+
+<DIV class="sibox">
+<P>
+    Stunt Island is a truly remarkable program, and it had mind-boggling complexity for its day. There was great promise for updates and sequels to the game, but unfortunately its life was cut short in 1993 as Disney decided to go in a different direction with their software offerings.</P>
+    <P>It's no surprise that people through the years have been interested in reverse-engineering and extracting parts of the software and its resources. This page highlights some of those efforts, and provides tools, clues, and code to help you get started. Scroll to the bottom for a download link to all available resources.</P>
+    <P>Many people have worked on these projects independently, so I encourage you to find others to share with if you tackle any Stunt Island-related development. One potential gathering place is the <a href="https://www.facebook.com/groups/1047441442733824">Stunt Island Fans and Filmmakers</a> group on Facebook.</P>
+</P>
+
+<figure class="imgshadow"><IMG SRC="sifreeflight.png" ALT="FreeFlight"></figure>
+
+<H3>SI Free Flight</H3>
+
+<P>Created in 2000 by an unknown developer, this is a neat little utility that lets you fly around the island in a fixed 800x600 window. Written in OpenGL, it still works on modern Windows systems (it's a bit fast though!). This program shows the promise of reading the Stunt Island object/scenery format, but also the challenges as you see different glitches around the island.</P>
+
+<figure class="imgshadow"><IMG SRC="sifreeflight_code.png" ALT="FreeFlight Code"><figcaption>Code fragment to read .FLM files, included with SI Free Flight</figcaption></figure>
+
+<P>While Freeflight is nice by itself, of particular interest are bits of code in the /src directory. The full code to Freeflight was never released that I know of, but there are snippets here to assist in reading scenery files, objects, and film files.</P>
+
+<HR>
+
+<IMG SRC="sihaunted2.png" ALT="Haunted House"><BR>
+
+<H3>SODParse</H3>
+
+<P>Chris Phillips made this set of working command line utilities also around 2000. RIPRES takes a Stunt Island RES file, with objects or scenery, and outputs the objects. In many cases it includes the object names. DECODE can then be used to translate these files to OBJ format. Colors appear to be handled as well through the SI.MTL file.</P>
+
+<figure class="imgshadow"><IMG SRC="MonsterTruck.png" ALT="Monster Truck"><figcaption>Monster Truck object exported using SODParse</figcaption></figure>
+
+<P>Output objects can be brought into Blender or even online sites like <a href="https://3dviewer.net/">3dviewer.net</a>. DECODE does not output discs or spheres that are part of objects. It does not handle any aircraft well either, possibly because they use subobjects. So you will see that parts of many objects will be incomplete.</P>
+
+<P>In addition to the SODParse source code, there is a Fragment directory with advanced code to help convert objects, planes, and scenery.</P>
+
+<HR><H3>MIDI Music</H3>
+
+<P>Rich Nagel extracted Stunt Island's synthesized music from Music1.xmm and Music2.xmm. He saved it into MIDI format and converted from the Roland MT-32 type MIDI files to General MIDI. You can find a ZIP of all these files on the <a href="../sifiles/index.html">Files Page</a>.</P><HR>
+
+<H3>SET File Format (Notes Only)</H3>
+
+<P>Neil Halelamien was working on understanding the Stunt Island .SET file format in 2004. I am not sure if he ever produced usable code with it, but he took some good notes on the file format.</P><HR>
+
+<H3>ObjectStudio (Files lost)</H3>
+
+<P>A word of warning, I do not have any executables or code for this program. I am mentioning it to show other development work that has been attempted with Stunt Island. Kieran Morrissey created ObjectStudio in 1998 or so to help make custom objects for his Truck Wars series of films. It had a CAD-like interface that made precision design much easier. I used it to make a couple of objects for my film PittJet, including the script on the Llama Entertainment logo.</P>
+
+<IMG SRC="Llamaent.png" ALT="Llama Entertainment"><BR>
+
+<P>In the 1997 SIFA chat with developer Adrian Stephens, Kieran mentioned that he wanted to tackle a project to make a high-res film player for Stunt Island. Adrian said it would be a major project, but offered some tips and help if Kieran got stuck. Unfortunately, I don't think this project ever got completed.</P>
+
+<H3>Download Tools</H3>
+<P>Get the ZIP file with all tools and code here: <A HREF="../sifiles/SIDev_Dec2021.zip">Download Developer Tools</A></P>
+<P>I collected the files from various sources through the years. Any additional information or files you have are welcome, and will be included in future archives.</P>
+
+</DIV>
+
+<IMG SRC="../jet.gif" HEIGHT="44" WIDTH="549" ALT="-----------------------------------------"><BR><BR>
+
+<A HREF="../info.html">What is SI?</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../newpage/dosbox.html">DOSBox</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../sidocs/index.html">Docs</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../newpage/hacksi.html">Hack SI</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../sifiles/index.html">Files</A><IMG SRC="../corsair.gif" WIDTH="35" HEIGHT="27" ALIGN=CENTER>
+<A HREF="../stinks.html">Links</A><BR><BR>
+<A HREF="../stunt.html">Return to Stunt Island Central</A><BR><BR>
+
+</CENTER></BODY>
+<!-- Mirrored from www.cis.ksu.edu/~dha5446/sicentral/info.html by HTTrack Website Copier/3.x [XR&CO'2004], Wed, 19 May 2004 19:37:28 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=iso-8859-1"><!-- /Added by HTTrack -->
+</HTML>

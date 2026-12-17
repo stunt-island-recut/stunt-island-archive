@@ -1,0 +1,33 @@
+	include	\stunt\res\fastspr.equ
+	objdef	smoke,6700,0,9
+
+smoke_sod	proc	near
+	cmd	<clrv,putv 0>
+	vectors 1
+		vec	0,-200,0
+		vec	0,-500,0
+		vec	0,-1200,0
+		vec	0,-1800,0
+		vec	0,-3000,0
+		vec	0,-4000,0
+		vec	0,-5100,0
+		vec	0,-5500,0
+		vec	0,-5800,0
+		vec	0,-6100,0
+	thatsall
+	perspec	0,11
+	animate	0,600,smokevar,<smk_spr0,smk_spr1,smk_spr2,smk_spr3>
+	animate	1,900,smokevar,<smk_spr1,smk_spr2,smk_spr3,smk_spr0>
+	animate	2,1300,smokevar,<smk_spr2,smk_spr3,smk_spr0,smk_spr1>
+	animate	3,2100,smokevar,<smk_spr3,smk_spr0,smk_spr1,smk_spr2>
+	animate	4,2900,smokevar,<smk_spr0,smk_spr1,smk_spr2,smk_spr3>
+	animate	5,3600,smokevar,<smk_spr1,smk_spr2,smk_spr3,smk_spr0>
+	animate	6,2900,smokevar,<smk_spr2,smk_spr3,smk_spr0,smk_spr1>
+	animate	7,2100,smokevar,<smk_spr3,smk_spr0,smk_spr1,smk_spr2>
+	animate	8,1300,smokevar,<smk_spr0,smk_spr1,smk_spr2,smk_spr3>
+	animate	9,900,smokevar,<smk_spr1,smk_spr2,smk_spr3,smk_spr0>
+	animate	10,600,smokevar,<smk_spr2,smk_spr3,smk_spr0,smk_spr1>
+	return
+smoke_sod	endp
+
+

@@ -1,0 +1,30 @@
+Stunt Island films come in several formats, and they are organized here by directory
+Here is how to play the films in each directory
+
+NewPlay:
+Run "Playone.exe" in the NewPlay directory and select the film you want to play
+
+OldPlay:
+Run "Playone.exe" in the OldPlay directory and select the film you want to play
+
+MultiFLM:
+Run the batch file for the film you want (e.g. collage3.bat). It will automatically play the full film through Playone
+
+FLMOnly:
+Put .FLM files into your Stunt Island \Vault directory and play through the SI game Theatre
+
+FLMUsnd:
+Put the .FLM in your SI \Vault directory and USERSNDX.SMP in your SI \Res directory, then play through SI Theatre
+
+READMES:
+Text files with information that came with many of the films
+
+---
+
+Notes:
+
+See the SI Films XLSX spreadsheet for a complete list and film information
+
+Experiencing lockups when playing films? Try using a high cycle speed in DOSBox, or set cyles to max
+
+When playing Stunt Island, you can set it up for synthesized music or digital music (using setup.bat). If a Playone film (with .ALL file) was created on a system using synthesized music (which is the case for some older films), the music won't come through using Playone. If a film has an .ALL file but doesn't have custom sounds (you can tell this using the spreadsheet), consider playing it through the Stunt Island game theatre instead of Playone. This way, music will always play.

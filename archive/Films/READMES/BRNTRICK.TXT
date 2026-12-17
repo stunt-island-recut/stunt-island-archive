@@ -1,0 +1,28 @@
+File: BRNTRICK      Title: Barn To The Future      Date: 7th December 1992
+Author: Phil BW Camp   CIS: 100012,25
+**************************************************************************
+
+Hi,
+
+This zip file contains my first attempt at stunt creation with Disney's 
+excellent Stunt Island. The archive contains three files:
+
+  BRNTRICK.FLM  - The film file
+  BRNTRICK.ALL  - Film file data
+  BRNTRICK.SET  - The set data for use in Stunt Island
+
+The film can be shown without the main Stunt Island program by using the
+utility PLAYONE available from GAME PUBLISHERS B forum, section OTHER 
+PUBLISHERS.
+
+The set data is based on the standard barnstorm stunt shipped with Stunt 
+Island. To perform the stunt, simply fly the plane through the barn and the
+'trick' will waste the chasing plane behind you. If you enhance the set 
+I would welcome any feedback, please remember this is my first attempt.
+
+Have fun.......
+
+Phil Camp, UK.
+
+
+

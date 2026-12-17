@@ -1,0 +1,21 @@
+	objdef	lolly,11000,10240,12
+
+
+lolly_sod	proc	near
+	cmd	<clrv,putv 0>
+	vectors 1
+		vec 0,10240,0
+		vec	0,-5120,0
+	thatsall
+
+	perspec	0,3
+	
+	fillcol	16*8-6
+	sphere	2,10240
+	linecol	9*8+6
+	moveto	0
+	zlineto	1
+	return
+lolly_sod	endp
+
+

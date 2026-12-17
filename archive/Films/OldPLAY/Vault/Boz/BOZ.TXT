@@ -1,0 +1,96 @@
+A film made in Disneysoft's Stunt Island...
+
+
+
+THE MEDIOCRE FACIST DICTATOR OF BOZ
+
+A PARADUCK PRODUCTION
+
+BY RORY AND RYAN JOHNSTON
+
+E-MAIL COMMENTS TO EITHER ONE OR ALL OF THE FOLLOWING:
+f508k@unb.ca
+johnston@digipen.com
+nightshade@brunswickmicro.nb.ca
+
+Originally created as a High School Math project/game about median fit lines
+(involving 4 parts, an intro and 3 different ending sequences depending on 
+who won), my brother and I revamped it to be a continuous series, consisting 
+of 3 parts.  It's taken a long time to do, and even longer just to get
+around to distributing it (it never felt just "right").
+Each part of the trilogy has a different theme.  
+In the first part, the hero is introduced along with a basic overview of the 
+situation.
+(Filename:  INTRO2A.*, BOZ1.ZIP)
+The second part is the "darkest" part, as the good attack and evil 
+retailiates.  
+(Filename:  CITY.*,    BOZ2.ZIP)
+In the third and final part, good and evil meet for the final confrontation, 
+and the heroes confort a menace far greater than they ever imagined.  Who
+will win?  Well, you just have to watch it.
+(Filename:  END3.*,    BOZ3.ZIP)
+
+****IMPORTANT
+This movie includes MANY extra sound effects and music added in, and most
+of the dialogue is spoken dialogue (by myself, Ryan Johnston (I'm no actor,
+but hey, I wanted to do it, so I did it), and various "clips" from movies), 
+so playing this film in PLAYONE with a Sound Blaster or equivalent is a MUST, 
+or else you simply won't get what's going on.  No .SMP files are included 
+because the effects come from multiple .SMP files, so it would be too much of 
+a hassle for you and me.
+
+****IMPORTANT
+For reasons unknown, after viewing all of CITY.FLM (Part 2), object clipping 
+(ie. which objects are drawn over which) is messed up, so you should reload
+PLAYONE/Stunt Island after viewing it, especially if you want to view 
+END3.FLM (Part 3), or else you won't see the Warhammer very well.
+
+****IMPORTANT
+You should be using a PATCHED version of PLAYONE to view this.  Simply
+download P3-SI5.EXE from the Disney Support BBS or FTP if from: 
+ftp.caprica.com/pub/disneysoft/PATCHES
+and execute/extract it in your PLAYONE directory.
+
+
+CREDITS
+
+Original Storyboard/Plot 
+Ryan Johnston
+
+Direction/Set Design
+Ryan and Rory Johnston
+
+Warhammer 'Mech Design
+Rory Johnston
+
+Interior Scenes/Sets
+Ryan Johnston
+
+Stunt Pilot
+Rory Johnston
+
+Staring
+Wayne Poe           General Rommel Tank
+Ryan Johnston       You Too McCloud 
+                    'Eh-Dolph Hit Lerr
+                    Evil Warlord
+                    Special Forces Operative
+                    Evil Warlord Man-servent
+Plus various people from various movies/TV shows (listed at end of movie)
+
+Special Thanks To: 
+     Barry Johnson, who made "Desperate Measures," for the awesome sound .SMP 
+     file, which I used some music clips from, and for inspiration from his 
+     film, which is undoubtedly one of the BEST films I've ever seen made in 
+     SI.
+     
+     Wayne Poe for inspiration from the excellent special effects in
+     using props in innovative ways in his movies (apes, T2 and poe3-6, 
+     check'em out!), and for giving me his .SMP file with all of the sounds 
+     from his POE series in one file (which his voice comes from).
+
+
+***PLUG***  If you like Stunt Island, check out the Stunt Island Flyers
+Association (SIFA) at 
+http://homepage.midusa.net/~douga/doug/stunt.html
+

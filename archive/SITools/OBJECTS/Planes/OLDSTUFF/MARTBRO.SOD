@@ -1,0 +1,1556 @@
+	objdef	build1,10000,4096,13
+	objdef	build2,11000,8192,11
+	objdef	build3,11000,4096,12
+	objdef	build4,16000,4096,13
+	objdef	build5,11000,4096,12
+	objdef	build6,10000,2048,11
+	objdef	build7,10000,2048,12
+	objdef	build8,10000,2048,12
+	objdef	build9,15000,8192,13
+	objdef	build10,15000,8192,13
+;;	objdef	tree1,8000,6400,12
+
+build1_sod	proc	far
+	setshift 7
+	ipg	cuboid,6144,4096,6144,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+
+	perspec 0,11
+
+	rej3d	0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,7
+	thatsall
+
+	vpolyz	4,grey4,<5,4,7,6>
+
+	cmd	<getv 9,intv 6,putv 22>
+	cmd	<getv 9,shlv 2,addv 22,putv 23>			;ariel
+	perspec 22,2
+	linecol white
+	moveto  22
+	zlineto 23
+
+	vpolyz	0,grey2,<1,0,4,5>
+	vpolyz	1,grey2,<0,3,7,4>
+	vpolyz	2,grey2,<3,2,6,7>
+	vpolyz	3,grey2,<2,1,5,6> 
+
+	ifvis 0
+		cmd	<getv 0,addv 8,putv 12>
+		cmd	<getv 8,shrv 1,addv 12,putv 11>
+		cmd	<getv 9>
+		blokadd 11,13,2				; door
+
+		cmd	<getv 8,shrv 1,negv,addv 14,putv 15>
+		cmd	<getv 9,shrv 1,negv>
+		blokadd 14,16,2				;window
+
+		perspec 11,7
+
+		fillcol glass
+		polyz	<16,17,15,14>
+		fillcol	black
+		polyz	<11,12,14,13>
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 100>
+		cmd	<getv 10,shrv 1,putv 101>
+		gosub si1window
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 100>
+		cmd	<getv 10,shrv 1,negv,putv 101>
+		gosub si1window
+	ifend
+
+	return		
+build1_sod	endp
+
+si1window:	cmd	<getv 9,shrv 1,addv 100,addv 101,putv 18>
+		cmd	<getv 9,shrv 1,addv 18,putv 19>
+		cmd	<getv 101>
+		blokadd 18,20,2
+
+		perspec 18,4
+
+		fillcol glass
+		polyz <20,18,19,21>
+	return
+
+build2_sod	proc	far
+	setshift 5
+	ipg	cuboid,4096,8192,4096,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+
+	cmd	<getv 9,shrv 3,putv 100>
+	blokadd 4,11,4
+
+	perspec 0,15
+
+	rej3d	0
+		face	1,0,11
+		face	0,3,14
+		face	3,2,13
+		face	2,1,12
+		face	12,11,14
+	thatsall
+
+	vpolyz	0,grey2,<1,0,11,12>
+	vpolyz	1,grey2,<0,3,14,11>
+	vpolyz	2,grey2,<3,2,13,14>
+	vpolyz	3,grey2,<2,1,12,13> 
+	vpolyz	4,grey3,<12,11,14,13>
+	
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		cmd	<getv 1,putv 105>
+		gosub f2windows
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 104>
+		cmd	<getv 0,putv 106>
+		gosub s2windows
+	ifend
+	ifvis 2
+		cmd	<getv 2,putv 103>
+		cmd	<getv 3,putv 105>
+		gosub f2windows
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 104>
+		cmd	<getv 2,putv 106>
+		gosub s2windows
+	ifend
+
+	return	
+build2_sod	endp
+
+f2windows:	cmd	<getv 100,addv 103,putv 15>
+		cmd	<getv 100,addv 105,putv 16>
+		cmd	<getv 100>
+		blokadd 15,17,2
+		cmd	<getv 9,shrv 1>
+		blokadd 15,19,4
+		cmd	<getv 9,shrv 2>
+		blokadd 15,23,8
+		cmd	<getv 9>
+		blokadd 15,31,16			; windows
+
+		cmd	<getv 103,intv 105,putv 47>
+		cmd	<getv 105,intv 47,intv 47,putv 48>
+		cmd	<getv 100>
+		blokadd 47,49,2				; door
+
+		perspec 15,36
+
+		fillcol glass
+		polyz <16,15,17,18>
+		polyz <20,19,21,22>
+		polyz <24,23,25,26>
+		polyz <28,27,29,30>
+		polyz <32,31,33,34>
+		polyz <36,35,37,38>
+		polyz <40,39,41,42>
+		polyz <44,43,45,46>
+		polyz <48,47,49,50>
+	return
+
+s2windows:	cmd	<getv 100,addv 104,putv 51>
+		cmd	<getv 100,addv 106,putv 52>
+		cmd	<getv 100>
+		blokadd 51,53,2
+		cmd	<getv 9,shrv 1>
+		blokadd 51,55,4
+		cmd	<getv 9,shrv 2>
+		blokadd	51,59,8
+		cmd	<getv 9>
+		blokadd 51,67,16				; windows
+
+		perspec 51,32
+
+		fillcol glass
+		polyz <52,51,53,54>
+		polyz <56,55,57,58>
+		polyz <60,59,61,62>
+		polyz <64,63,65,66>
+		polyz <68,67,69,70>
+		polyz <72,71,73,74>
+		polyz <76,75,77,78>
+		polyz <80,79,81,82>
+	return
+
+
+
+
+build3_sod	proc	far
+	setshift 6
+	ipg	cuboid,4096,4096,8192,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+
+	cmd	<getv 9,shlv 1,putv 11>
+	cmd	<getv 10,subv 8,shrv 2,addv 11,putv 12>
+	cmd	<getv 10,addv 8,shrv 2,addv 11,putv 13>
+	cmd	<getv 8,subv 10,shrv 2,addv 11,putv 14>
+	cmd	<getv 8,negv,subv 10,shrv 2,addv 11,putv 15>  ; roof
+
+	perspec 0,16
+
+	rej3d	0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,12
+		face	4,7,15
+		face	7,6,14
+		face	6,5,13
+		face	13,12,15
+	thatsall
+
+	vpolyz	0,white,<1,0,4,5>
+	vpolyz	1,white,<0,3,7,4>
+	vpolyz	2,white,<3,2,6,7>
+	vpolyz	3,white,<2,1,5,6>
+	vpolyz  4,dred,<5,4,12,13>
+	vpolyz	5,dred,<4,7,15,12>
+	vpolyz	6,dred,<7,6,14,15>
+	vpolyz	7,dred,<6,5,13,14>
+	vpolyz	8,dred,<13,12,15,14>
+
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		gosub	lo3window
+		cmd	<getv 8,shrv 1,addv 8>
+		blokadd	16,20,4				;lower windows
+
+		gosub up3window			   	; upper windows
+
+		cmd	<getv 0,addv 8,putv 46>
+		cmd	<getv 8,shrv 2,addv 46,putv 45>
+		cmd	<getv 8,shrv 2,negv,addv 46,putv 44>
+
+		cmd	<getv 9,shrv 1,addv 100>
+		blokadd 44,47,3		     		; doors
+
+		cmd	<getv 8,shrv 1,addv 0,putv 50>
+		cmd	<getv 50,addv 101,putv 51>
+		cmd	<getv 50,addv 9,putv 52>
+		cmd	<getv 51,addv 9,putv 53>
+		cmd	<getv 8,subv 101>
+		blokadd 50,54,4
+		cmd	<getv 100,shrv 1,addv 52,putv 58>
+		cmd	<getv 58,addv 8,putv 59>	; columns
+
+		perspec 16,44
+;		perspec 100,2
+
+		fillcol glass
+		polyz	<17,16,18,19>
+		polyz	<21,20,22,23>
+		polyz	<25,24,26,27>
+		polyz	<29,28,30,31>
+		polyz	<33,32,34,35>
+		polyz	<37,36,38,39>
+		polyz	<41,40,42,43>
+		fillcol dred
+		polyz	<48,47,10>
+		fillcol dwhite
+		polyz	<45,44,47,48>
+		polyz	<55,54,56,57>
+		polyz	<51,50,52,53>
+		polyz	<57,52,58,59>
+		linecol black
+		moveto  46
+		zlineto 49
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 104>
+		gosub si3window
+
+		perspec 60,8
+;		perspec 100,3
+
+		fillcol glass
+		polyz	<61,60,62,63>
+		polyz	<65,64,66,67>
+	ifend		
+	ifvis 2
+		cmd	<getv 3,putv 103>
+		gosub lo3window
+		cmd	<getv 8,subv 101>
+		blokadd	16,20,4				; lower windows
+
+		gosub up3window			   	; upper windows
+
+		cmd	<getv 8,shrv 1,negv,addv 2,putv 45>
+		cmd	<getv 8,shrv 2,addv 45,putv 44>
+		cmd	<getv 9,shrv 1,addv 100>
+		blokadd 44,46,2				; door
+
+		perspec 16,32
+;		perspec 100,2
+
+		fillcol glass
+		polyz	<16,17,19,18>
+		polyz	<20,21,23,22>
+		polyz	<24,25,27,26>
+		polyz	<28,29,31,30>
+		polyz	<32,33,35,34>
+		polyz	<36,37,39,38>
+		polyz	<40,41,43,42>
+		fillcol dwhite
+		polyz	<45,44,46,47>
+	ifend
+	ifvis 3
+		cmd	<getv 2,putv 104>
+		gosub si3window
+
+		perspec 60,8
+;		perspec 100,3
+
+		fillcol glass
+		polyz	<60,61,63,62>
+		polyz	<64,65,67,66>
+	ifend		
+
+	return
+build3_sod	endp
+
+lo3window:	cmd	<getv 9,shrv 2,putv 100>
+		cmd	<getv 8,shrv 3,putv 101>
+		cmd	<getv 100,addv 101,addv 103,putv 16>
+		cmd	<getv 8,shrv 2,addv 16,putv 17>
+		cmd	<getv 9,shrv 1,addv 100,addv 16,putv 18>
+		cmd	<getv 8,shrv 2,addv 18,putv 19>
+	return
+
+up3window:	cmd	<getv 9>
+		blokadd 16,24,4
+		cmd	<getv 26,subv 100,putv 26>
+		cmd	<getv 27,subv 100,putv 27>
+		cmd	<getv 8,shrv 2,addv 101>
+		blokadd 24,28,4
+		blokadd 28,32,4
+		blokadd 32,36,4
+		blokadd 36,40,4
+	return
+
+
+si3window:	cmd	<getv 9,shrv 2,putv 100>
+		cmd	<getv 10,shrv 2,putv 102>
+		cmd	<getv 100,addv 102,addv 104,addv 10,putv 60>
+		cmd	<getv 10,shrv 1,addv 60,putv 61>
+		cmd	<getv 9,shrv 1,addv 100,addv 60,putv 62>
+		cmd	<getv 10,shrv 1,addv 62,putv 63>  ; lower window
+
+		cmd	<getv 9,subv 10>
+		blokadd	60,64,4
+		cmd	<getv 66,subv 100,putv 66>
+		cmd	<getv 67,subv 100,putv 67>	; upper window
+	return
+
+
+
+build4_sod	proc	far
+	setshift 7
+	ipg	cuboid,8192,4096,12288,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+
+	cmd	<getv 9,shlv 1,addv 10,addv 7,putv 11>
+	cmd	<getv 9,shlv 1,addv 10,addv 6,putv 12>	 ; roof
+
+	perspec 0,13
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,11
+		face	7,6,12
+	thatsall			
+	
+	vpolyz	0,white,<1,0,4,5>
+	vpolyz	1,white,<0,3,7,11,4>
+	vpolyz	2,white,<3,2,6,7>
+	vpolyz	3,white,<2,1,5,12,6>
+	vpolyz  4,dred,<5,4,11,12>
+	vpolyz	5,dred,<7,6,12,11>
+
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		gosub si4window
+
+		fillcol glass
+		polyz	<14,13,15,16>
+		polyz	<18,17,19,20>
+	ifend
+	ifvis 1
+		cmd	<getv 10,shrv 2,putv 100>
+		cmd	<getv 10,shrv 1,putv 101>
+		cmd	<getv 9,shrv 1,addv 100,addv 3,putv 21>
+		cmd	<getv 21,addv 101,putv 22>
+		cmd	<getv 22,addv 101,putv 23>
+		cmd	<getv 23,addv 101,putv 24>
+		cmd	<getv 9,shrv 1,addv 9>
+		blokadd 21,25,4				; big window
+
+		perspec 21,8
+
+		fillcol glass
+		polyz	<24,21,25,28>
+		linecol	white
+		moveto  22
+		zlineto 26
+		moveto  23
+		zlineto 27
+	ifend
+	ifvis 2
+		cmd	<getv 3,putv 103>
+		gosub si4window
+
+		fillcol glass
+		polyz	<13,14,16,15>
+		polyz	<17,18,20,19>
+	ifend
+	ifvis 3
+		cmd	<getv 2,addv 10,putv 21>
+		cmd	<getv 10,shrv 1,addv 2,putv 22>
+		cmd	<getv 9,shrv 1,addv 9>
+		blokadd 21,23,2				; door
+
+		perspec 21,4
+
+		fillcol dwhite
+		polyz	<22,21,23,24>
+	ifend
+
+	return
+build4_sod	endp
+
+si4window:	cmd	<getv 8,shrv 2,putv 102>
+		cmd	<getv 9,shrv 1,addv 102,addv 103,putv 13>
+		cmd	<getv 13,addv 102,putv 14>
+		cmd	<getv 9>
+		blokadd	13,15,2
+		cmd	<getv 8,addv 102>
+		blokadd 13,17,4
+
+		perspec 13,8
+
+	return
+
+
+
+build5_sod	proc	far
+	setshift 6
+	ipg	cuboid,8192,4096,4096,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+
+	cmd	<getv 10,shrv 2,putv 100>
+	cmd	<getv 9,shrv 2,putv 101>
+
+	cmd	<getv 4,addv 9,addv 8,putv 11>
+	cmd	<getv 7,addv 9,addv 8,putv 12>		; basic house
+
+	cmd	<getv 10,shrv 1,addv 2,putv 14>
+	cmd	<getv 14,addv 10,putv 13>
+	cmd	<getv 6,addv 10,putv 15>
+	cmd	<getv 8,shlv 1,addv 8>
+	blokadd 13,16,3
+	cmd	<getv 9>
+	blokadd 13,19,2
+	blokadd 16,21,2					; annexe
+
+	perspec 0,23
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	4,7,12
+		face	6,5,11
+		face	16,13,19
+		face	14,17,22
+		face	17,16,21
+		face	21,19,15
+		face	20,22,18
+	thatsall
+
+	ifvis 3
+		vpolyz	3,white,<2,1,5,6>
+		cmd	<getv 10,shrv 3,negv,addv 101,addv 1,putv 23>
+		cmd	<getv 23,subv 100,putv 24>
+		cmd	<getv 9,subv 101>
+		blokadd	23,25,2				; lower window
+
+		cmd	<getv 10,shrv 1,addv 10,negv,addv 9>
+		blokadd 23,27,4
+		cmd	<getv 101,negv>
+		blokadd 29,29,2				; upper window
+
+		perspec 23,8
+
+		fillcol glass
+		polyz <24,23,25,26>
+		polyz <28,27,29,30>
+	ifend
+
+	vpolyz	9,dred,<21,19,15,18>
+	vpolyz	10,dred,<20,22,18,15>
+
+	ifvis 6
+		vpolyz	6,white,<16,13,19,21>
+		cmd	<getv 13,putv 104>
+		cmd	<getv 8,putv 105>
+		gosub an5window				; annexe windows
+	ifend
+	ifvis 0
+		vpolyz	0,white,<1,0,4,11,5>
+	       	cmd	<getv 0,putv 103>
+		cmd	<getv 8,putv 105>
+		gosub si5window		       		; side windows
+	ifend
+	ifvis 7
+		vpolyz	7,white,<14,17,22,20>
+		cmd	<getv 17,putv 104>
+		cmd	<getv 8,negv,putv 105>
+		gosub an5window				; annexe windows
+	ifend
+	ifvis 2
+		vpolyz	2,white,<3,2,6,12,7>
+		cmd	<getv 2,putv 103>
+		cmd	<getv 8,negv,putv 105>
+		gosub si5window			   	; side windows
+	ifend
+
+	vpolyz	5,dred,<6,5,11,12>
+	vpolyz	8,white,<17,16,21,18,22>
+
+	ifvis 8
+		cmd	<getv 10,shrv 1,addv 17,putv 31>
+		cmd	<getv 100,negv,addv 31,putv 32>
+		cmd	<getv 9,shrv 1,addv 101>
+		blokadd 31,33,2				; back door
+
+		perspec 31,4
+		fillcol dwhite
+		polyz <32,31,33,34>
+	ifend
+
+	vpolyz	1,white,<0,3,7,4>
+	vpolyz	4,dred,<4,7,12,11>
+
+	ifvis 1
+		cmd	<getv 9,shrv 2,addv 100,addv 3,putv 23>
+		cmd	<getv 23,addv 100,putv 24>
+		cmd	<getv 9,subv 101>
+		blokadd	23,25,2
+		cmd	<getv 10,addv 100>
+		blokadd 23,27,4				; lower windows
+
+		cmd	<getv 9>
+		blokadd	23,31,4
+		cmd	<getv 101,negv>
+		blokadd 33,33,2
+		cmd	<getv 10,shrv 1>
+		blokadd 31,35,4
+		cmd	<getv 10,subv 100>
+		blokadd 31,39,8				; upper windows
+
+		cmd	<getv 10,shrv 1,addv 100,addv 3,putv 47>
+		cmd	<getv 100,shrv 1,addv 47,putv 48>
+		cmd	<getv 9,subv 101>
+		blokadd 47,49,2
+		cmd	<getv 100,shrv 1,addv 100>
+		blokadd 47,51,4				; front door
+
+		perspec 23,32
+
+		fillcol glass
+		polyz <24,23,25,26>
+		polyz <28,27,29,30>
+		polyz <32,31,33,34>
+		polyz <40,35,37,42>
+		polyz <44,43,45,46>
+		polyz <52,47,49,54>
+		fillcol dwhite
+		polyz <51,48,50,53>
+		linecol white
+		moveto  36
+		zlineto 38
+	ifend
+
+	return
+build5_sod	endp
+
+si5window:	cmd	<getv 105,shrv 2,putv 102>
+		cmd	<getv 9,shrv 2,addv 102,addv 103,putv 55>
+		cmd	<getv 105,shrv 1,addv 55,putv 56>
+		cmd	<getv 9,subv 101>
+		blokadd	55,57,2				; lower window
+
+		cmd	<getv 105,addv 9>
+		blokadd 55,59,4
+		cmd	<getv 101>
+		blokadd 59,59,2				; upper window
+
+		perspec 55,8
+		fillcol glass
+		polyz <56,55,57,58>
+		polyz <60,59,61,62>
+	return
+
+an5window:	cmd	<getv 105,shrv 1,addv 101,addv 104,putv 63>
+		cmd	<getv 105,shrv 1,addv 63,putv 64>
+		cmd	<getv 9,shrv 1>
+		blokadd 63,65,2
+		cmd	<getv 105,shrv 1,addv 105>
+		blokadd 63,67,4	   			; annexe windows
+
+		perspec 63,8
+		fillcol glass
+		polyz <64,63,65,66>
+		polyz <68,67,69,70>
+	return
+
+
+
+
+build6_sod	proc	far
+	setshift 5
+	ipg	cuboid,4096,2048,8192,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+	cmd	<getv 8,shrv 3,putv 300>
+	cmd	<getv 10,shrv 2,putv 301>
+	cmd	<getv 9,shrv 2,putv 307>
+
+	cmd	<getv 9>
+	blokadd 4,4,4
+
+	cmd	<getv 300,,addv 301,addv 7,putv 11>
+	cmd	<getv 300,negv,addv 301,addv 6,putv 12>
+	cmd	<getv 10,shrv 1,addv 10>
+	blokadd 11,13,2
+	cmd	<getv 9>
+	blokadd 11,15,4
+	cmd	<getv 9,shrv 1,addv 10>
+	blokadd 15,19,2
+	cmd	<getv 10,shrv 1,negv>
+	blokadd 19,37,2					; flats
+
+	cmd	<getv 10,addv 301,addv 7,putv 21>
+	cmd	<getv 10,subv 301,addv 7,putv 22>
+	cmd	<getv 300>
+	blokadd 21,23,2
+	cmd	<getv 9,shlv 1,addv 9>
+	blokadd 21,25,4
+	cmd	<getv 8,shlv 1,subv 300>
+	blokadd 21,29,8					; chimneys
+	
+	perspec 0,39
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,7
+		face	14,13,17
+		face	13,11,15
+		face	11,12,16
+		face	12,14,18
+		face	18,17,19
+		face	15,16,38
+		face	23,21,25
+		face	22,24,28
+		face	35,33,34
+		face	20,19,37
+	thatsall
+
+	vpolyz	4,dred,<5,4,7,6>
+	hpolyz	6,white,<24,23,27,28>
+	hpolyz	8,white,<29,30,34,33>
+	vpolyz	14,dred,<20,19,37,38>
+	ifvis 11
+		vpolyz	10,dred,<15,16,38,37>
+		gosub	v6chim
+		vpolyz	9,dred,<18,17,19,20>
+	ifnot
+		vpolyz	9,dred,<18,17,19,20>
+		gosub	v6chim
+		vpolyz	10,dred,<15,16,38,37>
+	ifend
+	vpolyz	5,white,<14,13,17,18>
+	vpolyz	7,white,<11,12,16,15>
+	vpolyz	1,white,<0,3,7,4>
+	vpolyz	3,white,<2,1,5,6>
+	vpolyz	1,white,<21,22,26,25>
+	vpolyz	3,white,<32,31,35,36>
+	vpolyz	2,white,<3,2,6,7>
+	vpolyz	0,white,<1,0,4,5>
+	vpolyz	13,black,<35,33,34,36>
+	vpolyz	13,black,<27,25,26,28>
+
+	ifvis 5
+		cmd	<getv 0,putv 303>
+		cmd	<getv 8,putv 304>
+		cmd	<getv 13,putv 308>
+		gosub fb6window
+	ifend
+	ifvis 7
+		cmd	<getv 2,putv 303>
+		cmd	<getv 8,negv,putv 304>
+		cmd	<getv 12,putv 308>
+		gosub fb6window
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 305>
+		cmd	<getv 10,putv 306>
+		gosub si6window
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 305>
+		cmd	<getv 10,negv,putv 306>
+		gosub si6window
+	ifend
+		
+	return
+build6_sod	endp
+
+fb6window:	cmd	<getv 304,shrv 4,putv 302>
+		cmd	<getv 304,shrv 3,putv 300>
+
+		cmd	<getv 303,addv 302,addv 307,putv 39>
+		cmd	<getv 39,addv 300,putv 40>
+		cmd	<getv 9,shrv 1,addv 307>
+		blokadd 39,41,2
+		cmd	<getv 302,addv 300>
+		blokadd 39,43,4
+		cmd	<getv 304,shrv 1,addv 302>
+		blokadd 39,47,8
+		cmd	<getv 304>
+		blokadd 39,55,16			; lower windows
+
+		cmd	<getv 9>
+		blokadd 39,71,32			; middle windows
+
+		cmd	<getv 9>
+		blokadd 71,103,2
+		cmd	<getv 9,shrv 1,addv 307>
+		blokadd 73,105,2
+		cmd	<getv 304,shrv 2>
+		blokadd 103,107,4
+		cmd	<getv 304,shrv 1>
+		blokadd 103,111,8
+		cmd	<getv 304>
+		blokadd 103,119,16			; upper windows
+
+		cmd	<getv 300,addv 302,addv 307,addv 308,putv 135>
+		cmd	<getv 135,addv 300,putv 136>
+		cmd	<getv 9,shrv 1>
+		blokadd 135,137,2
+		cmd	<getv 304,shrv 2,addv 302>
+		blokadd 135,139,4
+		blokadd 139,143,4
+		cmd	<getv 304,subv 302>
+		blokadd 135,147,8			; loft windows
+
+		cmd	<getv 44,subv 307,putv 155>
+		cmd	<getv 47,subv 307,putv 156>
+		cmd	<getv 304>
+		blokadd	155,161,2		; columns
+
+		cmd	<getv 300,addv 302,subv 307>
+		blokadd 43,157,4
+		blokadd 59,163,4			; doors
+
+		perspec 39,128
+
+		fillcol glass
+		polyz <136,135,137,138>
+		polyz <140,139,141,142>
+		polyz <144,143,145,146>
+		polyz <148,147,149,150>
+		polyz <152,151,153,154>
+		polyz <40,39,41,42>
+		polyz <44,43,45,46>
+		polyz <48,47,49,50>
+		polyz <52,51,53,54>
+		polyz <56,55,57,58>
+		polyz <60,59,61,62>
+		polyz <64,63,65,66>
+		polyz <68,67,69,70>
+		polyz <72,71,73,74>
+		polyz <76,75,77,78>
+		polyz <80,79,81,82>
+		polyz <84,83,85,86>
+		polyz <88,87,89,90>
+		polyz <92,91,93,94>
+		polyz <96,95,97,98>
+		polyz <100,99,101,102>
+		polyz <104,103,105,106>
+		polyz <108,107,109,110>
+		polyz <112,111,113,114>
+		polyz <116,115,117,118>
+		polyz <120,119,121,122>
+		polyz <124,123,125,126>
+		polyz <128,127,129,130>
+		polyz <132,131,133,134>
+		fillcol grey1
+		polyz <156,155,46,49>
+		polyz <162,161,62,65>
+		fillcol dwhite
+		polyz <158,157,159,160>
+		polyz <164,163,165,166>
+	return
+
+si6window:	cmd	<getv 306,shrv 2,putv 301>
+
+		cmd	<getv 306,shrv 1,addv 307,addv 305,putv 167>
+		cmd	<getv 167,addv 301,putv 168>
+		cmd	<getv 9,shrv 1,addv 307>
+		blokadd 167,169,2
+		cmd	<getv 306,shrv 1,addv 301>
+		blokadd 167,171,4			; lower windows
+
+		cmd	<getv 9>
+		blokadd 167,175,8			; middle windows
+
+		cmd	<getv 9,addv 307,subv 301>
+		blokadd 175,183,2
+		cmd	<getv 307>
+		blokadd 183,185,2
+		cmd	<getv 306,shrv 1>
+		blokadd 183,187,4
+		cmd	<getv 306>
+		blokadd 183,191,7			; upper windows
+
+		perspec 167,31
+
+		fillcol glass
+		polyz <168,167,169,170>
+		polyz <172,171,173,174>
+		polyz <176,175,177,178>
+		polyz <180,179,181,182>
+		polyz <184,183,185,186>
+		polyz <191,187,189,193>
+		polyz <195,192,194,197>
+		linecol white
+		moveto  188
+		zlineto 190
+	return
+		
+v6chim:	ifvis 6
+		vpolyz	11,white,<31,29,33,35>
+		vpolyz	12,white,<30,32,36,34>
+		vpolyz	6,white,<13,11,15,37,19,17>
+		vpolyz	11,white,<23,21,25,27>
+		vpolyz	12,white,<22,24,28,26>
+	ifnot
+		ifvis 8
+			vpolyz	11,white,<23,21,25,27>
+			vpolyz	12,white,<22,24,28,26>
+			vpolyz	8,white,<12,14,18,20,38,16>
+			vpolyz	11,white,<31,29,33,35>
+			vpolyz	12,white,<30,32,36,34>
+		ifnot
+			vpolyz	11,white,<23,21,25,27>
+			vpolyz	12,white,<22,24,28,26>
+			vpolyz	11,white,<31,29,33,35>
+			vpolyz	12,white,<30,32,36,34>
+		ifend
+	ifend
+	return
+
+
+
+build7_sod	proc	far
+	setshift 6
+	ipg	cuboid,4096,2048,8192,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+	cmd	<getv 10,shrv 1,putv 100>
+	cmd	<getv 8,shrv 1,putv 101>
+	cmd	<getv 8,shrv 3,putv 102>
+
+	cmd	<getv 9,shrv 1>
+	blokadd	4,4,4
+	
+	cmd	<getv 4,addv 101,subv 100,addv 9,putv 11>
+	cmd	<getv 5,subv 101,subv 100,addv 9,putv 12>
+	cmd	<getv 6,subv 101,addv 100,addv 9,putv 13>
+	cmd	<getv 7,addv 101,addv 100,addv 9,putv 14> ; basic house
+
+	cmd	<getv 100,shrv 1,addv 14,putv 15>
+	cmd	<getv 15,addv 102,putv 16>
+	cmd	<getv 100>
+	blokadd 15,17,2
+	cmd	<getv 9,shlv 1>
+	blokadd 15,19,4
+	cmd	<getv 8,subv 102>
+	blokadd 15,23,8					; chimneys
+
+	perspec 0,31
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,11
+		face	4,7,14
+		face	7,6,13
+		face	6,5,12
+		face	12,11,14
+		face	18,17,21
+		face	17,15,19
+		face	15,16,20
+		face	16,18,22
+		face	25,23,27
+		face	24,26,30
+		face	30,29,27
+	thatsall
+
+	vpolyz	8,dred,<12,11,14,13>
+	sorton 8
+		vpolyz  4,dred,<5,4,11,12>
+		vpolyz	5,dred,<4,7,14,11>
+		vpolyz	6,dred,<7,6,13,14>
+		vpolyz	7,dred,<6,5,12,13>
+	sortend		
+		vpolyz  9,white,<18,17,21,22>
+		vpolyz	9,white,<26,25,29,30>
+		vpolyz	10,white,<17,15,19,21>
+		vpolyz	11,white,<15,16,20,19>
+		vpolyz	11,white,<23,24,28,27>
+		vpolyz	12,white,<16,18,22,20>
+		vpolyz	13,white,<25,23,27,29>
+		vpolyz	14,white,<24,26,30,28>
+	sortend
+	vpolyz	0,white,<1,0,4,5>
+	vpolyz	1,white,<0,3,7,4>
+	vpolyz	2,white,<3,2,6,7>
+	vpolyz	3,white,<2,1,5,6>
+	vpolyz	15,black,<22,21,19,20>
+	vpolyz	15,black,<30,29,27,28>
+
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		cmd	<getv 8,putv 104>
+		gosub	fb7window
+		fillcol dred
+		polyz <50,49,38,41>
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 105>
+		cmd	<getv 10,putv 106>
+		gosub	si7window
+	ifend
+	ifvis 2
+		cmd	<getv 2,putv 103>
+		cmd	<getv 8,negv,putv 104>
+		gosub	fb7window
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 105>
+		cmd	<getv 10,negv,putv 106>
+		gosub	si7window
+	ifend		
+
+	return
+build7_sod	endp
+ 
+fb7window:	cmd	<getv 104,shrv 2,putv 107>
+		cmd	<getv 104,shrv 1,putv 101>
+		cmd	<getv 104,shrv 3,addv 9,addv 103,putv 31>
+		cmd	<getv 31,addv 107,putv 32>
+		cmd	<getv 9>
+		blokadd	31,33,2				; left window
+
+		cmd	<getv 9,shrv 1,negv,addv 101>
+		blokadd	31,35,2
+		cmd	<getv 101>
+		blokadd 33,37,2
+		blokadd 35,39,4				; centre windows
+
+		cmd	<getv 104,addv 101>
+		blokadd 31,43,4				; right window
+
+		cmd	<getv 9,shrv 1,negv,addv 107>
+		blokadd 35,47,4				; door
+
+		perspec 31,20
+
+		fillcol glass
+		polyz <32,31,33,34>
+		polyz <36,35,37,38>
+		polyz <40,39,41,42>
+		polyz <44,43,45,46>
+		fillcol dwhite
+		polyz <48,47,49,50>
+	return
+
+si7window:	cmd	<getv 106,shrv 1,putv 106>
+		cmd	<getv 105,addv 9,addv 106,putv 51>
+		cmd	<getv 51,addv 106,putv 52>
+		cmd	<getv 52,addv 106,putv 53>
+		cmd	<getv 9>
+		blokadd 51,54,3				; side window
+
+		perspec 51,6
+
+		fillcol glass
+		polyz <53,51,54,56>
+		linecol white
+		moveto  52
+		zlineto 55
+	return
+
+
+build8_sod	proc	far
+	setshift 6
+	ipg	cuboid,4096,2048,8192,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+	cmd	<getv 10,shrv 1,addv 10,putv 110>
+	cmd	<getv 9,shrv 1,putv 100>
+	cmd	<getv 10,shrv 2,putv 101>
+	cmd	<getv 8,shrv 3,putv 102>
+
+	cmd	<getv 9,shrv 1>
+	blokadd	4,4,4
+	cmd	<getv 10,shrv 1>
+	blokadd 0,0,2
+	blokadd 4,4,2
+	cmd	<getv 10,shrv 2,addv 10,addv 9,addv 9,addv 100>	
+	blokadd 6,11,2					; basic house
+
+	cmd	<getv 8,shrv 1,addv 100,addv 101,addv 7,putv 13>
+	cmd	<getv 8,addv 13,putv 14>
+	cmd	<getv 9,addv 100>
+	blokadd 13,15,2
+	cmd	<getv 10,shrv 1,addv 101>
+	blokadd 15,17,2					; garret1
+
+	cmd	<getv 10,shlv 1>
+	blokadd 13,19,4
+	cmd	<getv 10,shrv 1>
+	blokadd 17,23,2					; garret2
+
+	perspec 0,24
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,12
+		face	7,6,11
+		face	20,19,21
+		face	19,23,21
+		face	13,14,16
+		face	20,22,24
+		face	22,21,23
+	thatsall
+
+	sorton 6
+		vpolyz	5,dred,<7,6,11,12>
+		vpolyz	7,white,<17,13,15>
+		vpolyz	8,white,<13,14,16,15>
+		vpolyz  9,white,<18,16,14>
+		vpolyz	10,dred,<18,17,15,16>
+	sortend
+		vpolyz	4,dred,<5,4,12,11>
+		vpolyz	6,white,<20,19,21,22>
+		vpolyz	7,white,<19,23,21>
+		vpolyz  9,white,<20,22,24>
+		vpolyz	10,dred,<22,21,23,24>
+	sortend
+	vpolyz	0,white,<1,0,4,5>
+	vpolyz	1,white,<0,3,7,12,4>
+	vpolyz	2,white,<3,2,6,7>
+	vpolyz	3,white,<2,1,5,11,6>
+
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		cmd	<getv 8,putv 104>
+		cmd	<getv 19,putv 107>
+		gosub fb8window
+		cmd	<getv 8,shrv 2,addv 102>
+		blokadd 33,37,4				; 4th window
+		cmd	<getv 8,shrv 2,addv 102,subv 100>
+		blokadd 29,41,4				; front door
+
+		perspec 37,8
+
+		fillcol dred
+		polyz <33,30,32,35>
+		fillcol glass
+		polyz <38,37,39,40>
+		fillcol dwhite
+		polyz <42,41,43,44>
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 105>
+		cmd	<getv 10,putv 106>
+		gosub si8window
+	ifend
+	ifvis 2
+		cmd	<getv 2,putv 103>
+		cmd	<getv 8,negv,putv 104>
+		cmd	<getv 14,putv 107>
+		gosub fb8window
+		cmd	<getv 8,shrv 2,negv,addv 102,subv 100>
+		blokadd 33,41,4				; back door
+
+		perspec 41,4
+
+		fillcol dwhite
+		polyz <42,41,43,44>
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 105>
+		cmd	<getv 10,negv,putv 106>
+		gosub si8window
+	ifend
+
+	return
+build8_sod	endp
+
+fb8window:	cmd	<getv 104,shrv 3,putv 102>
+		cmd	<getv 103,addv 102,addv 100,putv 25>
+		cmd	<getv 104,shrv 2,addv 25,putv 26>
+		cmd	<getv 9,addv 100>
+		blokadd 25,27,2
+		cmd	<getv 104,shrv 2,addv 102>
+		blokadd 25,29,4
+		cmd	<getv 104,addv 102>
+		blokadd 25,33,4				; 3 windows
+
+		cmd	<getv 104,shrv 2>
+		blokadd 107,45,1
+		blokadd 45,46,1
+		blokadd	46,47,1
+		cmd	<getv 9>
+		blokadd 45,48,3				; garret windows
+
+		perspec 25,12
+		perspec 45,6
+;		perspec 25,26
+
+		fillcol glass
+		polyz <26,25,27,28>
+		polyz <30,29,31,32>
+		polyz <34,33,35,36>
+		polyz <47,45,48,50>
+		linecol white
+		moveto  46
+		zlineto 49
+	return
+
+si8window:	cmd	<getv 106,shrv 1,addv 9,addv 105,putv 51>
+		cmd	<getv 106,shrv 1,addv 51,putv 52>
+		cmd	<getv 9>
+		blokadd	51,53,2
+		cmd	<getv 106>
+		blokadd 51,55,4
+		cmd	<getv 9,addv 100,addv 54,putv 59>
+		cmd	<getv 9,addv 100,addv 57,putv 60>
+		cmd	<getv 100>
+		blokadd 59,61,2
+
+		perspec 51,12
+
+		fillcol glass
+		polyz <52,51,53,54>
+		polyz <56,55,57,58>
+		polyz <60,59,61,62>
+	return
+
+
+
+build9_sod	proc	far
+	setshift 7
+	ipg	cuboid,8192,8192,8192,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+	cmd	<getv 8,shrv 1,putv 100>
+	cmd	<getv 10,shrv 1,putv 101>
+	cmd	<getv 9,shrv 2,putv 102>
+
+	cmd	<getv 100>
+	blokadd 1,1,2
+	blokadd 5,5,2
+	cmd	<getv 101>
+	blokadd 0,0,2
+	blokadd 4,4,2
+	cmd	<getv 8,shrv 2,negv,addv 9,addv 102,subv 8>
+	blokadd 5,11,2					; basic house
+
+	cmd	<getv 12,addv 10,putv 13>
+	cmd	<getv 11,subv 10,putv 14>
+	cmd	<getv 8,shrv 2,subv 102>
+	blokadd	13,15,2
+	cmd	<getv 9,subv 102>
+	blokadd 13,17,2
+	cmd	<getv 9>
+	blokadd	15,19,2					; chimney
+
+	perspec 0,21
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	4,7,12
+		face	6,5,11
+		face	16,14,18
+		face	14,13,17
+		face	13,15,19
+		face	15,16,20
+		face	20,18,17
+	thatsall
+
+	vpolyz	0,white,<1,0,4,11,5>
+	vpolyz	1,white,<0,3,7,4>
+	vpolyz	2,white,<3,2,6,12,7>
+	vpolyz	3,white,<2,1,5,6>
+	vpolyz	5,dred,<6,5,11,12>
+	sorton 7
+		vpolyz	6,white,<16,14,18,20>
+		vpolyz	7,white,<14,13,17,18>
+		vpolyz	8,white,<13,15,19,17>
+		vpolyz	9,white,<15,16,20,19>
+	sortend
+		vpolyz	4,dred,<4,7,12,11>
+	sortend
+	vpolyz	10,black,<20,18,17,19>
+
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		cmd	<getv 8,putv 104>
+		gosub fb9window
+		
+		cmd	<getv 8,shrv 2,addv 0,putv 43>
+		cmd	<getv 43,addv 8,putv 44>
+		cmd	<getv 43,addv 9,putv 45>	; front bit
+
+		perspec 43,3
+
+	    	fillcol dred
+	   	polyz	<44,43,45,27>
+	    	fillcol dwhite
+	    	polyz	<22,21,23,24>
+	    	fillcol glass
+	    	polyz	<29,25,27,30>
+	    	linecol white
+	    	moveto  26
+	    	zlineto 28
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 105>
+		cmd	<getv 10,putv 106>
+		gosub si9window
+	ifend
+	ifvis 2
+		cmd	<getv 2,putv 103>
+		cmd	<getv 8,negv,putv 104>
+		gosub fb9window
+		
+	    	fillcol dwhite
+	    	polyz	<22,21,23,24>
+	    	fillcol glass
+	    	polyz	<29,26,28,30>
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 105>
+		cmd	<getv 10,negv,putv 106>
+		gosub si9window
+	ifend
+			
+	return
+build9_sod	endp
+
+fb9window:	cmd	<getv 104,shrv 1,putv 100>
+		cmd	<getv 103,addv 100,putv 21>
+		cmd	<getv 21,addv 100,putv 22>
+		cmd	<getv 9,shrv 1,addv 102>
+		blokadd	21,23,2				; door
+		cmd	<getv 104,shrv 2,addv 100,addv 102>
+		blokadd 21,25,4
+		cmd	<getv 100>
+		blokadd 26,29,1
+		blokadd 28,30,1				; lower window
+		cmd	<getv 9,addv 102>
+		blokadd 21,31,4
+		cmd	<getv 104>
+		blokadd 31,35,4				; upper windows
+		cmd	<getv 9,addv 102,addv 32,putv 39>
+		cmd	<getv 9,addv 102,addv 35,putv 40>
+		cmd	<getv 102>
+		blokadd	39,41,2				; top window
+
+		perspec	21,22
+
+		fillcol glass
+		polyz <32,31,33,34>
+		polyz <36,35,37,38>
+		polyz <40,39,41,42>
+	return		
+
+si9window:	cmd	<getv 106,shrv 1,putv 101>
+		cmd	<getv 105,addv 101,addv 102,putv 46>
+		cmd	<getv 46,addv 101,putv 47>
+		cmd	<getv 9,shrv 1,addv 102>
+		blokadd 46,48,2
+		cmd	<getv 106>
+		blokadd 46,50,4				; lower windows
+		cmd	<getv 9>
+		blokadd 46,54,8
+		cmd	<getv 102,negv>
+		blokadd 56,56,2
+		blokadd 60,60,2				; upper windows
+
+		perspec 46,16
+
+		fillcol glass
+		polyz <47,46,48,49>
+		polyz <51,50,52,53>
+		polyz <55,54,56,57>
+		polyz <59,58,60,61>
+	return
+	
+
+
+
+build10_sod	proc	far
+	setshift 7
+	ipg	cuboid,8192,8192,8192,0
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 1,intv 4,putv 10>
+	cmd	<getv 9,shrv 2,putv 100>
+
+	cmd	<getv 8>
+	blokadd 1,1,2
+	blokadd 5,5,2
+
+	cmd	<getv 10,shrv 1,addv 9>
+	blokadd 6,11,2
+	cmd	<getv 10,shrv 1,addv 100>
+	blokadd 11,13,2
+	cmd	<getv 10>
+	blokadd 11,15,2					; basic house
+
+	perspec 0,17
+
+	rej3d 0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+		face	5,4,16
+		face	15,16,14
+		face	13,14,12
+		face	11,12,7
+	thatsall
+
+	vpolyz	0,white,<1,0,4,5>
+	vpolyz	1,white,<0,3,7,12,14,16,4>
+	vpolyz	2,white,<3,2,6,7>
+	vpolyz	3,white,<2,1,5,15,13,11,6>
+	vpolyz	4,dred,<5,4,16,15>
+	vpolyz	5,dred,<15,16,14,13>
+	vpolyz	6,dred,<13,14,12,11>
+	vpolyz	7,dred,<11,12,7,6>
+
+	ifvis 0
+		cmd	<getv 0,putv 103>
+		cmd	<getv 8,putv 104>
+		gosub fb10window
+
+		cmd	<getv 20,subv 100,putv 41>
+		cmd	<getv 27,subv 100,putv 42>
+
+		perspec 41,2
+
+		fillcol dred
+		polyz <42,41,20,27>
+	ifend
+	ifvis 1
+		cmd	<getv 3,putv 105>
+		cmd	<getv 10,putv 106>
+		gosub si10window
+	ifend
+	ifvis 2
+		cmd	<getv 2,putv 103>
+		cmd	<getv 8,negv,putv 104>
+		gosub fb10window
+	ifend
+	ifvis 3
+		cmd	<getv 1,putv 105>
+		cmd	<getv 10,negv,putv 106>
+		gosub si10window
+	ifend
+
+	return
+build10_sod	endp
+
+fb10window:	cmd	<getv 104,shrv 1,putv 101>
+		cmd	<getv 103,addv 100,addv 101,putv 17>
+		cmd	<getv 17,addv 101,putv 18>
+		cmd	<getv 9,subv 100>
+		blokadd 17,19,2
+		cmd	<getv 104,shrv 2,addv 101,subv 100>
+		blokadd 17,21,4
+		cmd	<getv 104,addv 101>
+		blokadd 17,25,4				; lower wind/door
+
+		cmd	<getv 9>
+		blokadd 17,29,2
+		cmd	<getv 9,subv 100>
+		blokadd 19,31,2
+		cmd	<getv 104,shrv 2,addv 101>
+		blokadd 29,33,4
+		blokadd 33,37,4				; upper windows
+
+		perspec 17,24
+
+		fillcol glass
+		polyz <18,17,19,20>
+		polyz <26,25,27,28>
+		polyz <30,29,31,32>
+		polyz <34,33,35,36>
+		polyz <38,37,39,40>
+		fillcol dwhite
+		polyz <22,21,23,24>
+	return
+
+si10window:	cmd	<getv 106,shrv 2,putv 102>
+		cmd	<getv 105,addv 100,addv 102,putv 43>
+		cmd	<getv 106,shrv 1,addv 43,putv 44>
+		cmd	<getv 9,subv 100>
+		blokadd 43,45,2
+		cmd	<getv 106>
+		blokadd 43,47,4				; lower windows
+
+		cmd	<getv 9>
+		blokadd 43,51,8
+		cmd	<getv 100,negv>
+		blokadd 53,53,2
+		blokadd 57,57,2				; upper windows
+
+		cmd	<getv 106,shrv 1,addv 9>
+		blokadd 51,59,4				; loft window
+
+		perspec 43,20
+
+		fillcol glass
+		polyz <44,43,45,46>
+		polyz <48,47,49,50>
+		polyz <52,51,53,54>
+		polyz <56,55,57,58>
+		polyz <60,59,61,62>
+	return
+
+tree1_sod	proc	far
+	ipg	cuboid,960,6400,960,0
+
+	perspec 0,8
+
+	rej3d	0
+		face	1,0,4
+		face	0,3,7
+		face	3,2,6
+		face	2,1,5
+	thatsall
+
+	vpolyz	0,dred,<1,0,4,5>
+	vpolyz	1,dred,<0,3,7,4>
+	vpolyz	2,dred,<3,2,6,7>
+	vpolyz	3,dred,<2,1,5,6> 
+
+	cmd	<getv 4,addv 6,putv 8>
+	cmd	<getv 4,addv 4,addv 4,putv 9>
+	cmd	<getv 5,addv 5,addv 5,putv 10>
+	cmd	<getv 6,addv 6,addv 6,putv 11>
+	cmd	<getv 7,addv 7,addv 7,putv 12>
+	cmd	<getv 8,addv 8,putv 13>
+ 
+	cmd	<getv 5,addv 2,putv 14>
+	cmd	<getv 14,addv 14,putv 15>
+	cmd	<getv 4,addv 15,putv 16>
+	cmd	<getv 5,addv 15,putv 17>
+	cmd	<getv 6,addv 15,putv 18>
+	cmd	<getv 7,addv 15,putv 19>
+	cmd	<getv 1,intv 5,putv 20>
+	cmd	<getv 2,intv 6,putv 21>
+	cmd	<getv 5,intv 20,intv 20,putv 22>
+	cmd	<getv 6,intv 21,intv 21,putv 23>
+
+	cmd	<getv 19,addv 16,putv 24>
+
+	perspec 8,17
+	
+	rej3d	4
+		face	17,20,22
+		face	18,21,20
+		face	23,21,18
+	thatsall
+
+	fillcol dred
+	ifvis 0
+		polyz	<17,20,22,16>
+	ifend
+	ifvis 3
+		polyz	<18,21,20,17>
+	ifend
+	ifvis 2
+		polyz	<23,21,18,19>
+	ifend
+
+	fillcol dgreen
+	sphere 13,140*64
+	sphere 24,150*64
+	sphere 9,150*64
+	sphere 10,90*64
+	sphere 11,125*64
+	sphere 12,105*64
+	sphere 8,250*64
+
+	return
+tree1_sod	endp
+
+

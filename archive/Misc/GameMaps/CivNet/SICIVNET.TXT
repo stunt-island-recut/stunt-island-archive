@@ -1,0 +1,29 @@
+Stunt Island Map for Civnet
+by Doug Armknecht
+
+Hello!  This is the README file that comes with sicivnet.zip, along with
+stunt.map, a map file for CivNet by Microprose.
+
+I found that CivNet had a great map editor for making your own worlds,
+and Stunt Island is my favorite game, so I made this map.  It only took
+me about two hours, using the map at the front of the SI manual.
+
+For several reasons, I made the Island fairly small in the usable game
+world.  In fact, CivNet reports that I have less than 10% usable land.
+This can cause crowding in games with more than about 5 civilizations.
+I don't think any game will last too long on this map, since all the 
+civilizations will come in contact with each other fairly quickly.
+
+CivNet seems to hint that maps may behave strangely when playing a game.
+I have tried my map with both single and multiplayer games, and it seems
+to work fine.  Let me know if you have any trouble with it.
+
+Thanks, and I hope you enjoy this map!
+
+My e-mail address is douga@midusa.net
+My Stunt Island page with files, reviews, and other maps is at
+http://homepage.midusa.net/~douga/doug/stunt.html
+
+Please distribute this to all of your friends!
+
+-Doug Armknecht  10/10/96

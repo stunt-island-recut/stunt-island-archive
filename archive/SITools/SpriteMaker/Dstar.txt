@@ -1,0 +1,11 @@
+        settemp F:\temp\temp.tmp
+        new     MYSPRITE, 30
+
+FRAME1    bin Dstar.spr
+
+
+   
+
+
+
+

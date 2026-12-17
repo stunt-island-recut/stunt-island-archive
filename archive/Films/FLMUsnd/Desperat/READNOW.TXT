@@ -1,0 +1,13 @@
+At last!!  Stunt Island's largest epic to date!!  I can't tell you how many
+months this has taken me (on again, off again) and how many nights I have
+spent glued to the screen, unable to quit.  Spent and exhausted, I humbly
+present "Desperate Measures" to all of you Stunt Island addicts out there.
+This film is in three parts, all between 6 and 7 minutes in length.  The
+reason for this is that this film uses an unprecedented number of custom
+.VOC files, both for music and dialogue...and as a result this film reaches
+the 1MB limit long before it reaches the 20 minute limit.  As it is, 
+"Desperate Measures" is almost 2.5MB!!  I apologize for the long download
+time, but I think you will be well rewarded.  Don't forget to copy the
+USERSND3.SMP file into your Stuntisl\Res subdirectory, unless of course you
+also downloaded the appropriate .ALL files.  Enjoy, and please feel free to
+send comments to me at barrytj@delphi.com!

@@ -1,0 +1,23 @@
+coloursstruc	struc
+black16	db	16 dup (?)
+red16	db	16 dup (?)
+khaki	db	32 dup (?)
+grey32	db	32 dup (?)
+brown32	db	32 dup (?)
+brickred	db	 8 dup (?)
+basicblue	db	 8 dup (?)
+anothergrey1	db	 8 dup (?)
+anothergrey2	db	 8 dup (?)
+greengrey	db	 8 dup (?)
+mountaingreen	db	 8 dup (?)
+foliage	db	16 dup (?)
+groundgreen	db	 8 dup (?)
+unusedcols	db	 8 dup (?)
+ocean	db	 1 dup (?)
+neon	db	 7 dup (?)
+explosion	db	 4 dup (?)
+lights	db	 4 dup (?)
+skycols	db	16 dup (?)
+systemcols	db	16 dup (?)
+coloursstruc	ends
+

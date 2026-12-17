@@ -1,0 +1,77 @@
+/* body, html {
+  height: 100%;
+} */
+
+.bg {
+  /* The image used */
+  background-image: url("stuntisl3.png");
+
+  /* Full height */
+  height: 100%;
+
+  /* Center and scale the image nicely */
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-attachment: fixed;
+}
+
+body {
+  /* background-image: url("stuntisl1.png");
+  background-repeat: no-repeat;
+  background-size: cover; */
+  background-color: #BBBBC0;
+  font-family: sans-serif;
+  /* margin: auto; */
+  /* max-width: 1280px; */
+}
+
+pre {
+    white-space: pre-wrap;
+    word-break: keep-all
+}
+
+.navbar {
+  background-color: #313236;
+  border-radius: 2px;
+  max-width: 800px;
+}
+
+.navbar a {
+  color: #aaa;
+  display: inline-block;
+  font-size: 15px;
+  padding: 10px;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #ffffff;
+}
+
+/* Create two unequal columns that floats next to each other */
+.column {
+  float: left;
+  padding: 10px;
+  
+  
+}
+
+.left {
+  width: 10%; 
+}
+
+.right {
+  width: 90%;
+  max-width: 900px;
+  /* min-width: 300px; */
+  background-color:#FFFFFF;
+  opacity: 0.9;
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}

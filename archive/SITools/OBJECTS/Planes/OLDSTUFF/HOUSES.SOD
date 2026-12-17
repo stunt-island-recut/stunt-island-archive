@@ -1,0 +1,1297 @@
+	objdef	rhouse2f,8000,128*32,11
+	objdef	rhouse1f,8000,64*32,11
+	objdef	rhouse3f,8000,192*32,11
+	objdef	rhouse2f1c,8000,128*32,11
+	objdef	rhouse2f2d,8000,64*32,11
+
+rhouse2f_sod	proc	near
+			
+	setshift	5
+	ipg	cuboid,150*32,128*32,225*32,0
+
+	vectors	50								;roof vecs	
+		svec	0,-60,0		;roof height
+		svec	0,0,60		;slope of gable end
+	thatsall
+	gosub	basehouse		;pnts	->0-11, vecs->0-8 
+
+	vectors	60
+		svec	-400,0,0	;length of garden
+		svec	0,-30,0		;height of garden walls
+	thatsall
+	gosub	wgarden			;west garden pnts->100-105,vecs->100-103
+
+	sorton	5
+		sorton	4
+			sorton	0
+				sorton	1
+					sorton	2
+						sorton	3									;w
+							ifvis	3
+							fillcol	LGREY	;DGREY
+							polyz	<2,6,7,3>
+							gosub	wwindow3x2_d
+							ifend
+						sortend
+							;westbits
+							gosub	drawwgarden
+						sortend
+						ifvis	2										;e
+						fillcol	LGREY	;DGREY
+						polyz	<0,4,5,1>
+						gosub	ewindow3x2_d
+						ifend
+					sortend
+						;eastbits
+					sortend
+					ifvis	1											;s
+					fillcol	WHITE	;LGREY
+					polyz	<3,7,4,0>
+					ifend
+				sortend
+					;southbits
+				sortend
+				ifvis	0												;n
+				fillcol	WHITE		;LGREY    
+				polyz	<1,5,6,2>
+				ifend
+			sortend
+				;northbits
+			sortend
+
+			vpolyz	4,DRED,<4,9,11,5>		;roof
+			vpolyz	5,DRED,<6,11,9,7>
+			vpolyz	6,RED,<5,11,6>
+			vpolyz	7,RED,<7,9,4>
+
+			ifvis	8
+			linecol	RED
+			moveto	11
+			zlineto	9
+			ifend
+		sortend
+			;eastroofbits
+		sortend
+	sortend
+		;westroofbits
+	sortend	
+
+	;topbits
+	return
+
+rhouse2f_sod	endp
+
+rhouse1f_sod	proc	near
+			
+	setshift	5
+	ipg	cuboid,150*32,64*32,225*32,0
+
+	vectors	50								;roof vecs	
+		svec	0,-60,0		;roof height
+		svec	0,0,60		;slope of gable end
+	thatsall
+	gosub	basehouse		;pnts	->0-11, vecs->0-8 
+
+	vectors	60
+		svec	-100,0,0	;length of garden
+		svec	0,-10,0		;height of garden walls
+	thatsall
+	gosub	wgarden			;west garden pnts->100-105,vecs->100-103
+
+	sorton	5
+		sorton	4
+			sorton	0
+				sorton	1
+					sorton	2
+						sorton	3									;w
+							ifvis	3
+							fillcol	LGREY	;DGREY
+							polyz	<2,6,7,3>
+							gosub	wwindow3x1_d
+							ifend
+						sortend
+							;westbits
+							gosub	drawwgarden
+						sortend
+						ifvis	2										;e
+						fillcol	LGREY	;DGREY
+						polyz	<0,4,5,1>
+						gosub	ewindow3x1_d
+						ifend
+					sortend
+						;eastbits
+					sortend
+					ifvis	1											;s
+					fillcol	WHITE	;LGREY
+					polyz	<3,7,4,0>
+					ifend
+				sortend
+					;southbits
+				sortend
+				ifvis	0												;n
+				fillcol	WHITE		;LGREY    
+				polyz	<1,5,6,2>
+				ifend
+			sortend
+				;northbits
+			sortend
+
+			vpolyz	4,DRED,<4,9,11,5>		;roof
+			vpolyz	5,DRED,<6,11,9,7>
+			vpolyz	6,RED,<5,11,6>
+			vpolyz	7,RED,<7,9,4>
+
+			ifvis	8
+			linecol	RED
+			moveto	11
+			zlineto	9
+			ifend
+		sortend
+			;eastroofbits
+		sortend
+	sortend
+		;westroofbits
+	sortend	
+
+	;topbits
+	return
+
+rhouse1f_sod	endp
+
+rhouse3f_sod	proc	near
+			
+	setshift	5
+	ipg	cuboid,150*32,192*32,225*32,0
+
+	vectors	50								;roof vecs	
+		svec	0,-60,0		;roof height
+		svec	0,0,60		;slope of gable end
+	thatsall
+	gosub	basehouse		;pnts	->0-11, vecs->0-8 
+
+	vectors	60
+		svec	-400,0,0	;length of garden
+		svec	0,-50,0		;height of garden walls
+	thatsall
+	gosub	wgarden			;west garden pnts->100-105,vecs->100-103
+
+	sorton	5
+		sorton	4
+			sorton	0
+				sorton	1
+					sorton	2
+						sorton	3									;w
+							ifvis	3
+							fillcol	LGREY	;DGREY
+							polyz	<2,6,7,3>
+							gosub	wwindow3x3
+							ifend
+						sortend
+							;westbits
+							gosub	drawwgarden
+						sortend
+						ifvis	2										;e
+						fillcol	LGREY	;DGREY
+						polyz	<0,4,5,1>
+						gosub	ewindow3x3_d
+						ifend
+					sortend
+						;eastbits
+					sortend
+					ifvis	1											;s
+					fillcol	WHITE	;LGREY
+					polyz	<3,7,4,0>
+					ifend
+				sortend
+					;southbits
+				sortend
+				ifvis	0												;n
+				fillcol	WHITE		;LGREY    
+				polyz	<1,5,6,2>
+				ifend
+			sortend
+				;northbits
+			sortend
+
+			vpolyz	4,DRED,<4,9,11,5>		;roof
+			vpolyz	5,DRED,<6,11,9,7>
+			vpolyz	6,RED,<5,11,6>
+			vpolyz	7,RED,<7,9,4>
+
+			ifvis	8
+			linecol	RED
+			moveto	11
+			zlineto	9
+			ifend
+		sortend
+			;eastroofbits
+		sortend
+	sortend
+		;westroofbits
+	sortend	
+
+	;topbits
+	return
+
+rhouse3f_sod	endp
+
+rhouse2f1c_sod	proc	near
+			
+	setshift	5
+	ipg	cuboid,150*32,128*32,225*32,0
+
+	vectors	50								;roof vecs	
+		svec	0,-60,0		;roof height
+		svec	0,0,60		;slope of gable end
+	thatsall
+	gosub	basehouse		;pnts	->0-11, vecs->0-8 
+
+	vectors	60				;chimney vectors
+		svec	0,0,-185	;distance along roof from north end
+		svec	0,-60,0		;height of chimney
+		svec	0,0,-40		;thickness of chimney
+	thatsall
+	gosub	chimney112		;chimney pnts->112-123,vecs->112-116
+			
+	vectors	60
+		svec	-200,0,0	;length of garden
+		svec	0,-30,0		;height of garden walls
+	thatsall
+	gosub	wgarden			;west garden pnts->100-105,vecs->100-103
+
+	sorton	5
+		sorton	4
+			sorton	0
+				sorton	1
+					sorton	2
+						sorton	3									;w
+							ifvis	3
+							fillcol	LGREY	;DGREY
+							polyz	<2,6,7,3>
+							gosub	wwindow3x2_d
+							ifend
+						sortend
+							;westbits
+							gosub	drawwgarden
+						sortend
+						ifvis	2										;e
+						fillcol	LGREY	;DGREY
+						polyz	<0,4,5,1>
+						gosub	ewindow3x2_d
+						ifend
+					sortend
+						;eastbits
+					sortend
+					ifvis	1											;s
+					fillcol	WHITE	;LGREY
+					polyz	<3,7,4,0>
+					ifend
+				sortend
+					;southbits
+				sortend
+				ifvis	0												;n
+				fillcol	WHITE		;LGREY    
+				polyz	<1,5,6,2>
+				ifend
+			sortend
+				;northbits
+			sortend
+
+			vpolyz	4,DRED,<4,9,11,5>		;roof
+			vpolyz	5,DRED,<6,11,9,7>
+			vpolyz	6,RED,<5,11,6>
+			vpolyz	7,RED,<7,9,4>
+
+			ifvis	8
+			linecol	RED
+			moveto	11
+			zlineto	9
+			ifend
+		sortend
+			;eastroofbits
+				gosub	eastchimney112
+		sortend
+	sortend
+		;westroofbits
+			gosub	westchimney112
+	sortend	
+
+	;topbits
+	gosub	chimneytop112 
+
+	return
+
+rhouse2f1c_sod	endp
+
+rhouse2f2d_sod	proc	near
+			
+	setshift	5
+	ipg	cuboid,150*32,64*32,225*32,0
+
+	vectors	50								;roof vecs	
+		svec	0,-60,0		;roof height
+		svec	0,0,60		;slope of gable end
+	thatsall
+	gosub	basehouse		;pnts	->0-11, vecs->0-8 
+
+	vectors	60				;dormer vectors
+		svec	0,0,-125	;distance along roof from north end
+		svec	0,0,-40		;1/2 width of dormer
+	thatsall
+	gosub	dormer136		;dormer pnts->136-145,vecs->136-143
+
+	vectors	60				;dormer vectors
+		svec	0,0,-325	;distance along roof from north end
+		svec	0,0,-40		;1/2width of dormer
+	thatsall
+	gosub	dormer146		;dormer pnts->146-155,vecs->146-153
+
+	vectors	60
+		svec	200,0,0		;length of agrden
+		svec	0,-30,0		;height of garden walls
+	thatsall
+	gosub	egarden			;east garden pnts->90-95,vecs->90-93
+
+	sorton	5
+		sorton	4
+			sorton	0
+				sorton	1
+					sorton	2
+						sorton	3									;w
+							ifvis	3
+							fillcol	LGREY	;DGREY
+							polyz	<2,6,7,3>
+							gosub	wwindow3x1
+							ifend
+						sortend
+							;westbits
+						sortend
+						ifvis	2										;e
+						fillcol	LGREY	;DGREY
+						polyz	<0,4,5,1>
+						gosub	ewindow3x1_d
+						ifend
+					sortend
+						;eastbits
+						gosub	drawegarden
+					sortend
+					ifvis	1											;s
+					fillcol	WHITE	;LGREY
+					polyz	<3,7,4,0>
+					ifend
+				sortend
+					;southbits
+				sortend
+				ifvis	0												;n
+				fillcol	WHITE		;LGREY    
+				polyz	<1,5,6,2>
+				ifend
+			sortend
+				;northbits
+			sortend
+
+			vpolyz	4,DRED,<4,9,11,5>		;roof
+			vpolyz	5,DRED,<6,11,9,7>
+			vpolyz	6,RED,<5,11,6>
+			vpolyz	7,RED,<7,9,4>
+
+			ifvis	8
+			linecol	RED
+			moveto	11
+			zlineto	9
+			ifend
+		sortend
+			;eastroofbits
+			sorton	136		;northface of more southern object
+				gosub	eastdormer146
+			sortend
+				gosub	eastdormer136
+			sortend
+		sortend
+	sortend
+		;westroofbits
+	sortend	
+
+	;topbits
+	return
+
+rhouse2f2d_sod	endp
+
+basehouse	proc	near
+	cmd	<getv 4,intv 7,addv 50,putv 8,addv 51,putv 9>
+	cmd	<getv 5,intv 6,addv 50,putv 10,subv 51,putv 11>
+
+	perspec	0,12
+
+	rejvecs	0
+		face	1,0,1	;n
+		face	0,1,0	;s
+		face	5,6,5	;e
+		face	6,5,6	;w	
+	thatsall
+
+	rej3d	4				;roof rejs
+		face	4,9,11
+		face	6,11,9
+		face	5,11,6
+		face	7,9,4
+	thatsall
+
+	rejvecs	8
+		face	8,0,4	;roof flashing
+	thatsall
+
+	return
+basehouse	endp
+
+chimney112	proc	near
+	cmd	<getv 10,addv 60,putv 112>
+	cmd	<getv 60>
+	blokadd	5,113,2
+	cmd	<getv	113,intv 112,putv 113>
+	cmd	<getv 114,intv 112,putv 114>
+	cmd	<getv 62>
+	blokadd	112,115,3
+	cmd	<getv 61>
+	blokadd	113,118,2
+	blokadd	116,120,2
+	cmd	<getv 118,intv 119,putv 122>
+	cmd	<getv 120,intv 121,putv 123>
+	
+	perspec	112,12
+
+	rejvecs	112
+		face	118,0,1	;n
+		face	121,1,0	;s
+		face	120,3,0	;e
+		face	119,1,2	;w
+		face	118,0,4	;top of chimney
+	thatsall
+	return	
+chimney112	endp
+
+eastchimney112	proc	near
+		ifvis	113
+		fillcol	WHITE
+		polyz	<115,123,120,116>
+		ifend
+		ifvis	112
+		fillcol	WHITE
+		polyz	<113,118,122,112>
+		ifend
+		ifvis	114
+		fillcol	LGREY
+		polyz	<116,120,118,113>
+		ifend
+
+		return
+eastchimney112	endp
+	
+westchimney112	proc	near
+		ifvis	113
+		fillcol	WHITE
+		polyz	<117,121,123,115>
+		ifend
+		ifvis	112
+		fillcol	WHITE
+		polyz	<112,122,119,114>
+		ifend
+		ifvis	115
+		fillcol	LGREY
+		polyz	<114,119,121,117>
+		ifend
+		return
+westchimney112	endp
+
+chimneytop112	proc	near
+	ifvis	116
+	fillcol	BLACK
+	polyz	<121,119,118,120>
+	ifend
+
+	return
+chimneytop112	endp
+	
+chimney124	proc	near
+	cmd	<getv 10,addv 60,putv 124>
+	cmd	<getv 60>
+	blokadd	5,125,2
+	cmd	<getv	125,intv 124,putv 125>
+	cmd	<getv 126,intv 124,putv 126>
+	cmd	<getv 62>
+	blokadd	124,127,3
+	cmd	<getv 61>
+	blokadd	125,130,2
+	blokadd	128,132,2
+	cmd	<getv 130,intv 131,putv 134>
+	cmd	<getv 132,intv 133,putv 135>
+	
+	perspec	124,12
+
+	rejvecs	124
+		face	130,0,1	;n
+		face	133,1,0	;s
+		face	132,3,0	;e
+		face	131,1,2	;w
+		face	130,0,4	;top of chimney
+	thatsall
+	return	
+chimney124	endp
+
+eastchimney124	proc	near
+		ifvis	125
+		fillcol	WHITE
+		polyz	<127,135,132,128>
+		ifend
+		ifvis	124
+		fillcol	WHITE
+		polyz	<125,130,134,124>
+		ifend
+		ifvis	126
+		fillcol	LGREY
+		polyz	<128,132,130,125>
+		ifend
+
+		return
+eastchimney124	endp
+	
+westchimney124	proc	near
+		ifvis	125
+		fillcol	WHITE
+		polyz	<129,133,135,127>
+		ifend
+		ifvis	124
+		fillcol	WHITE
+		polyz	<124,134,131,126>
+		ifend
+		ifvis	127
+		fillcol	LGREY
+		polyz	<126,131,133,129>
+		ifend
+		return
+westchimney124	endp
+
+chimneytop124	proc	near
+	ifvis	128
+	fillcol	BLACK
+	polyz	<133,131,130,132>
+	ifend
+
+	return
+chimneytop124	endp
+	
+dormer136	proc	near
+	cmd	<getv	10,addv 60,putv 136>
+	cmd	<getv 5,addv 60,putv 137>
+	cmd	<addv 50,putv 145>
+	cmd	<getv 137,addv	61,putv 138>
+	cmd	<getv 137,subv 61,putv 137>
+	cmd	<getv 136,addv	61,putv 140>
+	cmd	<getv 136,subv 61,putv 139>
+	cmd	<intv 137,putv 141>
+	cmd	<getv 140,intv 138,putv 142>
+	cmd	<getv	50,shrv 1>
+	blokadd	137,143,2
+	
+	perspec	136,10
+
+	rejvecs	136
+		face	143,0,1	;n
+		face	144,1,0	;s
+		face	145,3,0	;e
+		face	145,0,4	;top of dormer
+	thatsall
+	
+	rej3d	140
+		face	144,136,145
+		face	142,136,144
+		face	145,136,143
+		face	143,136,141
+	thatsall
+
+	return	
+dormer136	endp
+
+eastdormer136	proc	near
+		ifvis	136
+		fillcol	WHITE
+		polyz	<137,143,141>
+		ifend
+		ifvis	137
+		fillcol	WHITE
+		polyz	<138,142,144>
+		ifend
+		ifvis	138
+		fillcol	LGREY
+		polyz	<138,144,145,143,137>
+		cmd	<getv	137,subv 138,shrv	2,putv 199>		;dormer window
+		cmd	<addv 138,putv 200>
+		cmd	<getv 137,subv 199,putv 201>
+		cmd	<getv 143,subv 199,putv 202>
+		cmd	<getv 144,addv 199,putv 203>
+		perspec	200,4
+		fillcol	DBLUE
+		polyz	<200,203,202,201>
+		ifend
+		ifvis	140
+		fillcol	RED
+		polyz	<144,136,145>
+		ifend
+		ifvis	141
+		fillcol	RED
+		polyz	<144,142,136>
+		ifend
+		ifvis	142
+		fillcol	RED
+		polyz	<145,136,143>
+		ifend
+		ifvis	143
+		fillcol	RED
+		polyz	<143,136,141>
+		ifend
+
+		return
+eastdormer136	endp
+
+dormer146	proc	near
+	cmd	<getv	10,addv 60,putv 146>
+	cmd	<getv 5,addv 60,putv 147>
+	cmd	<addv 50,putv 155>
+	cmd	<getv 147,addv	61,putv 148>
+	cmd	<getv 147,subv 61,putv 147>
+	cmd	<getv 146,addv	61,putv 150>
+	cmd	<getv 146,subv 61,putv 149>
+	cmd	<intv 147,putv 151>
+	cmd	<getv 150,intv 148,putv 152>
+	cmd	<getv	50,shrv 1>
+	blokadd	147,153,2
+	
+	perspec	146,10
+
+	rejvecs	146
+		face	153,0,1	;n
+		face	154,1,0	;s
+		face	155,3,0	;e
+		face	155,0,4	;top of dormer
+	thatsall
+	
+	rej3d	150
+		face	154,146,155
+		face	152,146,154
+		face	155,146,153
+		face	153,146,151
+	thatsall
+
+	return	
+dormer146	endp
+
+eastdormer146	proc	near
+		ifvis	146
+		fillcol	WHITE
+		polyz	<147,153,151>
+		ifend
+		ifvis	147
+		fillcol	WHITE
+		polyz	<148,152,154>
+		ifend
+		ifvis	148
+		fillcol	LGREY
+		polyz	<148,154,155,153,147>
+		cmd	<getv	147,subv 148,shrv	2,putv 199>		;dormer window
+		cmd	<addv 148,putv 200>
+		cmd	<getv 147,subv 199,putv 201>
+		cmd	<getv 153,subv 199,putv 202>
+		cmd	<getv 154,addv 199,putv 203>
+		perspec	200,4
+		fillcol	DBLUE
+		polyz	<200,203,202,201>
+		ifend
+		ifvis	150
+		fillcol	RED
+		polyz	<154,146,155>
+		ifend
+		ifvis	151
+		fillcol	RED
+		polyz	<154,152,146>
+		ifend
+		ifvis	152
+		fillcol	RED
+		polyz	<155,146,153>
+		ifend
+		ifvis	153
+		fillcol	RED
+		polyz	<153,146,151>
+		ifend
+
+		return
+eastdormer146	endp
+
+ngarden	proc near
+	cmd	<getv	61>
+	blokadd	1,72,2
+	cmd	<getv 60>
+	blokadd	1,70,2
+	blokadd	72,74,2
+
+	perspec	70,6
+
+	rejvecs	70
+		face	70,0,4
+		face	75,1,2
+		face	74,1,2
+		face	74,0,1
+	thatsall
+
+	return
+ngarden	endp		 
+
+drawngarden	proc	near
+	
+	ifvis	70
+	fillcol	GREEN
+;	polyz	<1,2,71,70>
+	ifend
+	
+	sorton	71
+		sorton	72
+			ifvis	72
+			fillcol	RED
+			polyz	<70,74,72,1>
+			ifend
+			ifhid	72
+			fillcol	LGREY
+			polyz	<1,72,74,70>
+			ifend
+		sortend
+			ifvis	73
+			fillcol	WHITE
+			polyz	<70,74,75,71>
+			ifend
+			ifhid	73
+			fillcol	DRED
+			polyz	<71,75,74,70>
+			ifend
+		sortend
+	sortend
+		ifvis	71
+		fillcol	LGREY
+		polyz	<71,75,73,2>
+		ifend
+		ifhid	71
+		fillcol	RED
+		polyz	<2,73,75,71>
+		ifend
+	sortend
+		
+	return
+drawngarden	endp
+
+sgarden	proc near
+	cmd	<getv	61,addv 3,putv 82>
+	cmd	<getv	61,addv 0,putv 83>
+	cmd	<getv 60,addv 3,putv 80>
+	cmd	<getv 60,addv 0,putv 81>
+	cmd	<getv 60>
+	blokadd	82,84,2
+
+	perspec	80,6
+
+	rejvecs	80
+		face	80,0,4
+		face	85,3,0
+		face	84,3,0
+		face	84,2,3
+	thatsall
+
+	return
+sgarden	endp		 
+
+drawsgarden	proc	near
+	
+	ifvis	80
+	fillcol	GREEN
+;	polyz	<3,0,81,80>
+	ifend
+	
+	sorton	81
+		sorton	82
+			ifvis	82
+			fillcol	RED
+			polyz	<80,84,82,3>
+			ifend
+			ifhid	82
+			fillcol	LGREY
+			polyz	<3,82,84,80>
+			ifend
+		sortend
+			ifvis	83
+			fillcol	WHITE
+			polyz	<80,84,85,81>
+			ifend
+			ifhid	83
+			fillcol	DRED
+			polyz	<81,85,84,80>
+			ifend
+		sortend
+	sortend
+		ifvis	81
+		fillcol	LGREY
+		polyz	<81,85,83,0>
+		ifend
+		ifhid	81
+		fillcol	RED
+		polyz	<0,83,85,81>
+		ifend
+	sortend
+		
+	return
+drawsgarden	endp
+
+egarden	proc near
+	cmd	<getv	61>
+	blokadd	0,92,2
+	cmd	<getv 60>
+	blokadd	0,90,2
+	blokadd	92,94,2
+
+	perspec	90,6
+
+	rejvecs	90
+		face	90,0,4
+		face	95,0,1
+		face	94,0,1
+		face	94,3,0
+	thatsall
+
+	return
+egarden	endp		 
+
+drawegarden	proc	near
+	
+	ifvis	90
+	fillcol	GREEN
+;	polyz	<0,1,91,90>
+	ifend
+	
+	sorton	91
+		sorton	92
+			ifvis	92
+			fillcol	DRED
+			polyz	<90,94,92,0>
+			ifend
+			ifhid	92
+			fillcol	WHITE
+			polyz	<0,92,94,90>
+			ifend
+		sortend
+			ifvis	93
+			fillcol	LGREY
+			polyz	<90,94,95,91>
+			ifend
+			ifhid	93
+			fillcol	RED
+			polyz	<91,95,94,90>
+			ifend
+		sortend
+	sortend
+		ifvis	91
+		fillcol	WHITE
+		polyz	<91,95,93,1>
+		ifend
+		ifhid	91
+		fillcol	DRED
+		polyz	<1,93,95,91>
+		ifend
+	sortend
+		
+	return
+drawegarden	endp
+	
+wgarden	proc near
+	cmd	<getv	61>
+	blokadd	2,102,2
+	cmd	<getv 60>
+	blokadd	2,100,2
+	blokadd	102,104,2
+
+	perspec	100,6
+
+	rejvecs	100
+		face	100,0,4
+		face	105,2,3
+		face	104,2,3
+		face	104,0,3
+	thatsall
+
+	return
+wgarden	endp		 
+
+drawwgarden	proc	near
+	
+	ifvis	100
+	fillcol	GREEN
+;	polyz	<2,3,101,100>
+	ifend
+	
+	sorton	101
+		sorton	102
+			ifvis	102
+			fillcol	DRED
+			polyz	<100,104,102,2>
+			ifend
+			ifhid	102
+			fillcol	WHITE
+			polyz	<2,102,104,100>
+			ifend
+		sortend
+			ifvis	103
+			fillcol	LGREY
+			polyz	<100,104,105,101>
+			ifend
+			ifhid	103
+			fillcol	RED
+			polyz	<101,105,104,100>
+			ifend
+		sortend
+	sortend
+		ifvis	101
+		fillcol	WHITE
+		polyz	<101,105,103,3>
+		ifend
+		ifhid	101
+		fillcol	DRED
+		polyz	<3,103,105,101>
+		ifend
+	sortend
+		
+	return
+drawwgarden	endp
+	
+nwindow2x2	proc	near
+	cmd	<getv	5,intv 2,putv 199>
+	cmd	<intv 6,putv 200>
+	gosub	nmakesqwind
+	cmd	<getv 199,intv 2,putv 200>
+	gosub	nmakesqwind
+	cmd	<getv 199,intv 1,putv 200>
+	gosub	nmakesqwind
+	cmd	<getv 199,intv 5,putv 200>
+	gosub	nmakesqwind
+	
+	return
+nwindow2x2	endp
+
+ewindow3x1	proc	near
+	cmd	<getv	5,intv 0,putv 199,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 5,intv 1,intv 199,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 4,intv 0,intv 199,putv 200>
+	gosub	emakesqwind
+	
+	return
+ewindow3x1	endp
+
+ewindow3x2	proc	near
+	cmd	<getv	5,intv 0,putv 199>
+	cmd	<intv 5,putv 200,putv 198>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 4,putv 200,putv 197>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 0,putv 200,putv 198>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 1,putv 200,putv 197>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	emakesqwind
+	
+	return
+ewindow3x2	endp
+
+ewindow3x3	proc	near
+	cmd	<getv	5,intv 0,putv 199,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 5,putv 200,putv 198>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 4,putv 200,putv 197>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 0,putv 200,putv 196>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 1,putv 200,putv 195>
+	gosub	emakesqwind
+	cmd	<getv 196,intv 195,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 198,intv 195,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 196,putv 200>
+	gosub	emakesqwind
+	
+	return
+ewindow3x3	endp
+
+ewindow3x1_d	proc	near
+	cmd	<getv	5,intv 0,putv 199>
+	cmd	<getv 5,intv 1,intv 199,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 4,intv 0,intv 199,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 0,intv 1,putv 200>
+	gosub	emakedoor
+	
+	return
+ewindow3x1_d	endp
+
+ewindow3x2_d	proc	near
+	cmd	<getv	5,intv 0,putv 199>
+	cmd	<intv 5,putv 200,putv 198>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 4,putv 200,putv 197>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 0,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 1,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 0,intv 1,putv 200>
+	gosub	emakedoor
+		
+	return
+ewindow3x2_d	endp
+
+ewindow3x3_d	proc	near
+	cmd	<getv	5,intv 0,putv 199,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 5,putv 200,putv 198>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 4,putv 200,putv 197>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 0,putv 200,putv 196>
+	gosub	emakesqwind
+	cmd	<getv 199,intv 1,putv 200,putv 195>
+	gosub	emakesqwind
+	cmd	<getv 198,intv 195,putv 200>
+	gosub	emakesqwind
+	cmd	<getv 197,intv 196,putv 200>
+	gosub	emakesqwind
+;	cmd	<getv 196,intv 195,putv 200>
+;	gosub	emakesqwind
+	cmd	<getv 0,intv 1,putv 200>
+	gosub	emakedoor
+	
+	return
+ewindow3x3_d	endp
+
+wwindow3x1	proc	near
+	cmd	<getv	7,intv 2,putv 199,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv 7,intv 3,intv 199,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv 6,intv 2,intv 199,putv 200>
+	gosub	wmakesqwind
+	
+	return
+wwindow3x1	endp
+
+wwindow3x3	proc	near
+	cmd	<getv	7,intv 2,putv 199,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 7,putv 200,putv 198>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 6,putv 200,putv 197>
+	gosub	wmaketwowind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 2,putv 196,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 196,intv 197,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 3,putv 195,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 195,intv 198,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 195,intv 196,putv 200>
+	gosub	wmaketwowind
+	
+	return
+wwindow3x3	endp
+
+wwindow3x1_d	proc	near
+	cmd	<getv	7,intv 2,putv 199>
+	cmd	<getv 7,intv 3,intv 199,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv 6,intv 2,intv 199,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv	2,intv 3,putv 200>
+	gosub	wmakedoor
+	
+	return
+wwindow3x1_d	endp
+
+wwindow3x2_d	proc	near
+	cmd	<getv	7,intv 2,putv 199>
+	cmd	<intv 7,putv 200,putv 198>
+	gosub	wmakesqwind
+	cmd	<getv 199,intv 6,putv 200,putv 197>
+	gosub	wmakesqwind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv 199,intv 2,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv 199,intv 3,putv 200>
+	gosub	wmakesqwind
+	cmd	<getv	2,intv 3,putv 200>
+	gosub	wmakedoor
+	
+	return
+wwindow3x2_d	endp
+
+wwindow3x3_d	proc	near
+	cmd	<getv	7,intv 2,putv 199,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 7,putv 200,putv 198>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 6,putv 200,putv 197>
+	gosub	wmaketwowind
+	cmd	<getv 197,intv 198,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 2,putv 196,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 196,intv 197,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 199,intv 3,putv 196,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv 196,intv 198,putv 200>
+	gosub	wmaketwowind
+	cmd	<getv	2,intv 3,putv 200>
+	gosub	wmakedoor
+	
+	return
+wwindow3x3_d	endp
+
+nmakesqwind	proc	near
+	vectors	210
+		svec	-15,-10,0
+		svec	15,-10,0
+		svec	15,30,0
+		svec	-15,30,0
+	thatsall
+	cmd	<getv 200,addv 210,putv 201>
+	cmd	<getv	200,addv 211,putv 202>
+	cmd	<getv 200,addv 212,putv 203>
+	cmd	<getv 200,addv 213,putv 200>
+	
+	perspec	200,4
+
+	fillcol	BLUE
+	polyz	<203,202,201,200>
+
+	return	
+nmakesqwind	endp
+
+emakesqwind	proc	near
+	vectors	210
+		svec	0,-10,15
+		svec	0,-10,-15
+		svec	0,30,-15
+		svec	0,30,15
+	thatsall
+	cmd	<getv 200,addv 210,putv 201>
+	cmd	<getv	200,addv 211,putv 202>
+	cmd	<getv 200,addv 212,putv 203>
+	cmd	<getv 200,addv 213,putv 200>
+	
+	perspec	200,4
+
+	fillcol	DBLUE
+	polyz	<203,202,201,200>
+
+	return	
+emakesqwind	endp
+
+emakedoor	proc	near
+	vectors	210
+		svec	0,0,-20
+		svec	0,-60,0
+	thatsall
+	cmd	<getv 200,addv 210,putv 201>
+	cmd	<getv	200,subv 210,putv 200>
+	cmd	<getv	211>
+	blokadd	200,202,2
+	
+	perspec	200,4
+
+	fillcol	BLACK
+	polyz	<201,203,202,200>
+
+	return	
+emakedoor	endp
+
+wmaketwowind	proc	near
+	vectors	210
+		svec	0,-10,40
+		svec	0,40,40
+		svec	0,0,-25
+		svec	0,0,-40
+	thatsall
+	cmd	<getv 200,addv 210,putv 201>
+	cmd	<getv	200,addv 211,putv 202>
+	cmd	<getv	212>
+	blokadd	201,203,2
+	cmd	<getv	213>
+	blokadd	201,205,4
+	
+	perspec	201,8
+
+	fillcol	DBLUE
+	polyz	<202,201,203,204>
+	polyz	<206,205,207,208>
+
+	return	
+wmaketwowind	endp
+
+wmakesqwind	proc	near
+	vectors	210
+		svec	0,-10,-15
+		svec	0,-10,15
+		svec	0,30,15
+		svec	0,30,-15
+	thatsall
+	cmd	<getv 200,addv 210,putv 201>
+	cmd	<getv	200,addv 211,putv 202>
+	cmd	<getv 200,addv 212,putv 203>
+	cmd	<getv 200,addv 213,putv 200>
+	
+	perspec	200,4
+
+	fillcol	DBLUE
+	polyz	<203,202,201,200>
+
+	return	
+wmakesqwind	endp
+
+wmakedoor	proc	near
+	vectors	210
+		svec	0,0,20
+		svec	0,-60,0
+	thatsall
+	cmd	<getv 200,addv 210,putv 201>
+	cmd	<getv	200,subv 210,putv 200>
+	cmd	<getv	211>
+	blokadd	200,202,2
+	
+	perspec	200,4
+
+	fillcol	BLACK
+	polyz	<201,203,202,200>
+
+	return	
+wmakedoor	endp
+
+

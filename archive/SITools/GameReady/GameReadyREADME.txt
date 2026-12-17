@@ -1,0 +1,1 @@
+These are pre-made RES and EQU files with custom objects, from Dean Newbury. Put these files in your Stunt Island \RES directory, and when you start the game, you will have new custom objects in the Set Designer.

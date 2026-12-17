@@ -1,0 +1,858 @@
+	objdef	mustang,110*128,30*128,13
+
+; ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+;                           THE MUSTANG
+;
+; ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+mustang_sod	proc	near
+	ipg	cuboid,-1205,1205,-9638,0	;size = 20,20,160
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 2,intv 7,putv 10>
+	cmd	<getv 8,shrv 1,putv 201>
+	cmd	<getv 8,shrv 2,putv 202>
+	cmd	<getv 8,shrv 3,putv 203>
+	cmd	<getv 8,shrv 4,putv 204>
+	cmd	<getv 9,shlv 1,putv 210>
+	cmd	<getv 9,shrv 1,putv 211>
+	cmd	<getv 9,shrv 2,putv 212>
+	cmd	<getv 10,shlv 2,putv 219>
+	cmd	<getv 10,shlv 1,putv 220>
+	cmd	<getv 10,shrv 1,putv 221>
+	cmd	<getv 10,shrv 2,putv 222>
+	cmd	<getv 10,shrv 3,putv 223>
+	cmd	<getv 10,shlv 3,addv 219,subv 10,putv 230>	;wing vector
+
+	cmd	<getv 5,subv 201,subv 203,putv 11,subv 210,putv 12>
+	cmd	<getv 220>
+	blokadd 11,13,2
+	cmd	<getv 11,addv 8,addv 10,putv 15,subv 9,putv 16>
+	cmd	<getv 11,intv 13,addv 211,putv 17>			;rear taper 
+
+	cmd	<getv 11,subv 201,subv 204,putv 18,subv 210,subv 211,putv 19>
+	cmd	<getv 220>
+	blokadd 18,20,2													
+	cmd	<getv 18,subv 204,addv 211,addv 221,putv 22,addv 10,putv 23>	;front cockpit
+
+	cmd	<getv 203,addv 9,subv 212>
+	blokadd 22,43,2
+	cmd	<getv 4,intv 6,addv 9,addv 211,putv 45>	;top cockpit
+
+	cmd	<getv 19,subv 201,addv 203,putv 24,addv 220,putv 25>
+	cmd	<getv 4,addv 203,putv 26,subv 210,subv 212,putv 27>
+	cmd	<getv 220>
+	blokadd 26,28,2
+	cmd	<getv 4,addv 222,putv 30,subv 210,addv 212,putv 31>
+	cmd	<getv 10,addv 221>
+	blokadd 30,32,2								; nose case
+
+	cmd	<getv 30,intv 32,putv 34,subv 9,subv 211,putv 35>
+	cmd	<getv 30,subv 211,subv 212,putv 36,addv 10,addv 221,putv 37>
+	cmd	<getv 34,subv 203,subv 212,putv 38,subv 9,putv 39>
+	cmd	<getv 36,subv 203,addv 222,putv 40,addv 10,putv 41>
+	cmd	<getv 38,subv 211,subv 204,putv 42>
+	cmd	<getv 34,intv 35,putv 71>						;nose cone
+
+	cmd	<getv 15,intv 16,addv 203,putv 46>
+	cmd	<getv 15,addv 210,addv 9,addv 204,putv 47>
+	cmd	<getv 47,subv 203,subv 204,putv 48>
+	cmd	<getv 15,subv 202,addv 9,subv 212,putv 49>
+	cmd	<getv 49,subv 202,subv 211,putv 50>				;tail fin
+
+	cmd	<getv 16,intv 12,putv 231,intv 12,intv 231,putv 51>
+	cmd	<getv 16,intv 14,putv 232,intv 14,intv 232,putv 52>
+	cmd	<getv 12,subv 9,addv 222,putv 53,subv 202,subv 203,putv 54>
+	cmd	<getv 19,addv 203,addv 223,putv 55,addv 220,subv 222,putv 58>
+	cmd	<getv 10,addv 221>
+	blokadd 53,56,2												;air intake
+
+	cmd	<getv 24,addv 204,addv 211,putv 59,addv 201,addv 202,putv 60>
+	cmd	<getv 220>
+	blokadd 59,65,2
+	cmd	<getv 59,addv 203,subv 220,putv 61>
+	cmd	<getv 65,addv 203,addv 220,putv 67>
+	cmd	<getv 59,subv 230,addv 203,addv 204,putv 62,addv 202,addv 204,putv 63>
+	cmd	<getv 230,addv 230,addv 220>
+	blokadd 62,68,2
+	cmd	<getv 62,addv 204,subv 221,putv 64>
+	cmd	<getv 68,addv 204,addv 221,putv 70>				;wings
+
+	cmd	<getv 11,intv 15,putv 233,intv 15,intv 233,putv 73>
+	cmd	<getv 13,intv 15,putv 234,intv 15,intv 234,putv 76>
+	cmd	<getv 15,subv 204,putv 72,subv 220,subv 220,subv 204,putv 74>
+	cmd	<getv 74,subv 203,subv 204,putv 75>
+	cmd	<getv 10,shlv 3>
+	blokadd 74,77,2										;tail flaps
+
+	cmd	<getv 19,addv 211,subv 220,subv 10,subv 222,subv 204,putv 79,subv 204,putv 80>
+	cmd	<getv 79,subv 210,addv 212,addv 204,putv 81,subv 203,putv 82>
+	cmd	<getv 81,intv 82,putv 83,addv 222,putv 240>
+;	cmd	<getv 19,addv 221,addv 222,putv 84,subv 202,putv 85>
+;	cmd	<getv	85,subv 211,subv 212,putv 86>
+;	cmd	<getv 84,subv 210,addv 212,putv 87,subv 203,putv 88>	;left wheel down
+
+	cmd	<getv 21,addv 211,addv 220,addv 10,addv 222,subv 204,putv 89,subv 204,putv 90>
+	cmd	<getv 89,subv 210,addv 212,addv 204,putv 91,subv 203,putv 92>
+	cmd	<getv 91,intv 92,putv 93,addv 222,putv 241>
+;	cmd	<getv 21,subv 221,subv 222,putv 94,subv 202,putv 95>
+;	cmd	<getv	95,subv 211,subv 212,putv 96>
+;	cmd	<getv 94,subv 210,addv 212,putv 97,subv 203,putv 98>	;right wheel down
+
+	cmd	<getv 12,intv 14,intv 16,putv 235,intv 16,intv 235,putv 99>
+	cmd	<getv 99,addv 204,subv 211,putv 100,addv 222,putv 242> ;tail wheel
+ 
+	perspec 11,69
+	perspec 79,5
+	perspec 89,5 ;wheels down
+	perspec 99,2
+
+	rej3d 20
+		face 22,26,28	;top front				20
+		face 20,23,28	;right front/s			21
+		face 22,18,26	;left front/s 			22
+		face 13,17,20	;right centre/s		23
+		face 17,11,18	;left centre/s			24
+		face 15,13,14	;right side taper		25
+		face 15,16,12	;left side taper		26
+		face 15,17,13	;right back/s			27
+		face 15,11,17	;left back/s			28
+		face 16,52,51	;bottom back			29
+		face 12,14,21	;bottom centre			30
+		face 24,25,29	;bottom front			31
+		face 29,28,32	;nose right				32
+		face 30,26,27	;nose left				33
+		face 27,29,33	;nose bottom			34
+		face 43,22,23	;cockpit front			35
+		face 44,23,20	;cockpit front right	36
+		face 43,18,22	;cockpit front left	37
+		face 45,43,44	;cockpit front top	38
+		face 17,44,20	;cockpit right			39
+		face 17,18,43	;cockpit left			40
+		face 17,45,44	;cockpit back right	41
+		face 17,43,45	;cockpit back left	42
+		face 56,14,58	;air intake right		43
+		face 12,53,54	;air intake left		44
+		face 51,52,56	;air intake back		45
+		face 52,14,56	;air intake back rgt 46
+		face 51,53,12	;air intake back lft 47
+	thatsall
+
+; ***********************************
+; N O T   S H A D O W   V E R S I O N
+; ***********************************
+
+	iffalse shadowflag
+
+	rejvecs 0
+		face 11,12,11	;body top          0
+		face 13,11,13	;body right        1
+		face 11,13,11	;body left         2
+		face 19,18,19	;body bottom       3
+		face 30,18,26	;body front        4
+		face 15,11,13	;tail fin right    5
+		face 53,11,12	;air intake bottom 6
+		face 54,43,22	;air intake front  7
+		face 59,12,11	;wing top          8
+		face 42,12,11	;nose cone centre  9
+		face 17,18,11	;cockpit back      10
+		face 18,11,18	;cockpit front     11
+		face 15,18,11	;tail back         12
+		face 26,11,18	;nose sort line    13
+		face 79,13,11	;left wheel strut  14
+		face 89,11,13	;right wheel strut 15
+		face 59,11,12	;wing bottom       16
+		face 16,11,12	;tail bottom       17
+;		face 84,13,11	;left wheel flap
+;		face 94,11,13	;right wheel flap
+	thatsall
+
+; *****************************
+; G O U R A U D   V E R S I O N
+; *****************************
+
+	iftrue gouraudflag
+
+	normals 211
+		face 73,72,74	;tail flap top		211
+		face 49,47,48	;tail fin right	212
+		face 59,60,61	;wing top			213
+		face 79,80,83	;left wheel strut
+		face 89,90,93	;right wheel strut
+	thatsall
+	
+	gouraud 100							; FOR GLASS COCKPIT ONLY
+	vertlist <17,18,43,45,44,20> 
+	vertlist <18,22,43,17>
+	vertlist	<20,17,44,23>
+	vertlist <22,18,43,23>
+	vertlist <23,20,44,22>
+	vertlist <43,17,18,22,44,17>	; missing point (45)
+	vertlist <44,17,43,23,20,17>	; missing point (45)
+	vertlist <45,43,44,17,43>
+	thatsall
+
+	gouraud 108
+	vertlist <20,23,28,21>			; front cockpit body 108
+	vertlist <18,19,26,22>			; front cockpit body 109	
+	vertlist <15,17,13,16>			; right only			110
+	vertlist <11,18,17,15,12,18>
+	vertlist <12,19,11,51,53,55>
+	vertlist <13,20,14,15,17,20>
+	vertlist <14,58,56,52,13,21>
+	vertlist <15,16,11,17>			; left only
+	vertlist <16,15,52,51,15>
+	vertlist <17,20,13,15,11,18>
+	vertlist <18,17,11,19>			; for back cockpit body
+	vertlist <19,24,12,21,18>
+	vertlist <20,21,13,17>			; for back cockpit body
+	vertlist <21,25,19,14,20>
+	vertlist <22,18,26,23>
+	vertlist <23,22,28,20>
+	vertlist <24,19,25,27,26>
+	vertlist <25,29,24,21,20>
+	vertlist <26,27,30,22,18,27>	; missing point (28)
+	vertlist <27,31,26,24,29,31>
+	vertlist <28,32,29,20,23,32>	; missing poitn (26)
+	vertlist <29,27,25,33,29,27>
+	vertlist <30,31,32,26,31>
+	vertlist <31,30,27,33,30>
+	vertlist <32,30,33,28,30>
+	vertlist <33,32,31,29,32>
+	thatsall
+
+	gouraud 149
+	vertlist <52,56,51,16,15>		; under 149
+	vertlist <51,15,16,52,53>		; under 150
+	vertlist <51,53,12,11>			; side
+	vertlist <52,13,14,56>			; side
+	vertlist <53,54,12,51,56,54>
+	vertlist <54,55,53,57>
+	vertlist <55,12,54,58>
+	vertlist <56,53,52,14,57,53>
+	vertlist <57,58,54,56>
+	vertlist <58,55,57,14>
+	thatsall
+
+	sorton 13 ;front
+
+ 		sorton 10 ;cockpit back
+ 			sorton 2 ;left side
+ 				sorton 1 ;right side
+ 					sorton 0 ; top
+
+ 						sorton 11 
+ 							gvpoly 30,khaki32,<12,14,21,19>,<112,114,121,119>
+	 						gvpoly 43,khaki32,<56,14,58,57>,<156,114,158,157>
+	 						gvpoly 44,khaki32,<12,53,54,55>,<112,153,154,155>
+	 						vpolyz 7,black,<54,57,58,55>
+	 						gvpoly 6,khaki32,<53,56,57,54>,<153,156,157,154>	;air intake front
+	 					sortend
+	 						gvpoly 3,khaki32,<19,21,25,24>,<119,121,125,124>
+					 		gvpoly 31,khaki32,<24,25,29,27>,<124,125,129,127>	;front body bottom
+	 					sortend
+	 				sortend
+	 					sorton 11
+	 						gvpoly 23,khaki32,<13,17,20>,<113,117,120>
+	 						gvpoly 24,khaki32,<17,11,18>,<117,111,118>		;cockpit side
+	 						gvpoly16 38,skycols,<45,43,44>,<107,105,106>
+	 						gvpoly16 39,skycols,<17,44,20>,<100,106,102>
+	 						gvpoly16 40,skycols,<17,18,43>,<100,101,105>
+	 						gvpoly16 41,skycols,<17,45,44>,<100,107,106>
+	 						gvpoly16 42,skycols,<17,43,45>,<100,105,107>	
+	 						ifvis 35
+								gvpoly16 35,skycols,<43,22,23,44>,<105,103,104,106>
+								linecol white
+								moveto 22
+								zlineto 23
+								zlineto 44
+								zlineto 43
+								zlineto 22
+							ifend
+	 						ifvis 36
+								gvpoly16 36,skycols,<44,23,20>,<106,104,102>
+								moveto 20
+								zlineto 44
+								zlineto 23
+								zlineto 20
+							ifend
+	 						ifvis 37
+								gvpoly16 37,skycols,<43,18,22>,<105,107,103>
+						 		moveto 18
+								zlineto 43
+								zlineto 22
+								zlineto 18
+							ifend										;cockpit
+	 					sortend
+	 						gvpoly 0,khaki32,<26,30,32,28>,<126,130,132,128>
+	 						gvpoly 21,khaki32,<20,23,28>,<108,123,128>
+	 						gvpoly 22,khaki32,<22,18,26>,<122,109,126>
+	 						gvpoly 20,khaki32,<22,26,28,23>,<122,126,128,123>	;front top
+	 					sortend
+	 				sortend
+
+	 			sortend
+	 				gvpoly 1,khaki32,<13,20,21,14>,<113,120,121,114>
+					gvpoly 1,khaki32,<20,28,29,25,21>,<108,128,129,125,121> ;right side
+	 				ifhid 8
+	 					shade2 213,grey32
+	 					polyz <66,67,65>
+	 					polyz <69,70,68,67,66>		;right wing bottom
+	 				ifend
+ 	 				sorton 15
+ 	 					fillcol grey1
+ 	 					perfdisc 93,241,964
+ 	 				sortend
+  	 					ifvis 15
+ 	 						shade1 215,grey32
+ 	 						polyz <90,92,91,89>
+  	 					ifnot
+ 	 						shade2 215,grey32
+ 	 						polyz <89,91,92,90>
+ 	 					ifend
+  	 				sortend			  				;right wheel down
+;	 				ifvis ??
+;	 					fillcol grey1
+;	 					polyz <95,96,98,97,94>
+;	 				ifnot
+;	 					fillcol red
+;	 					polyz <94,97,98,96,95>
+;	 				ifend								;right wheel down/flap
+	 				ifvis 8
+	 					shade1 213,grey32
+	 					polyz <65,67,66>
+	 					polyz <66,67,68,70,69>		;right wing top
+	 				ifend
+	 			sortend
+	 
+			sortend
+				gvpoly 2,khaki32,<11,12,19,18>,<111,112,119,118>
+				gvpoly 2,khaki32,<18,19,24,27,26>,<109,119,124,127,126> ;left side
+				ifhid 8
+					shade2 213,grey32
+					polyz <59,61,60>
+					polyz <61,62,64,63,60>		;left wing bottom
+				ifend
+				sorton 14
+					fillcol grey1
+					perfdisc 83,240,964
+				sortend
+					ifvis 14
+						shade1 214,grey32
+						polyz <79,81,82,80>
+					ifnot
+						shade2 214,grey32
+						polyz <80,82,81,79>
+					ifend								;left wheel down
+				sortend
+; 				ifvis ??
+; 					fillcol grey1
+; 					polyz <84,87,88,86,85>
+; 				ifnot
+; 					fillcol red
+; 					polyz <85,86,88,87,84>
+; 				ifend										;left wheel down/flap
+  				ifvis 8
+  					shade1 213,grey32
+  					polyz <60,61,59>
+ 					polyz <60,63,64,62,61>		;left wing top
+  				ifend
+  			sortend
+
+  		sortend 
+  			sorton 26 ;left taper
+  				sorton 25 ;right taper
+  					sorton 0 ;top
+  	 					gvpoly 29,khaki32,<16,52,51>,<116,149,150>			;bottom back
+	 					gvpoly 45,khaki32,<51,52,56,53>,<150,149,156,153>	;air intake back
+	 					fillcol grey1
+	 					perfdisc 100,242,3*128
+	 					linecol grey3
+	 					moveto 99
+	 					zlineto 100					  					;tail wheel down
+	 					gvpoly 46,khaki32,<52,14,56>,<152,114,156>
+	 					gvpoly 47,khaki32,<51,53,12>,<151,153,112>	;air intake back sides
+	 				sortend
+	 					gvpoly 27,khaki32,<15,17,13>,<110,117,113>
+	 					gvpoly 28,khaki32,<15,11,17>,<115,111,117>	;taper top
+	 					ifvis 5
+	 						shade1 212,grey32
+	 						polyz <15,47,48,49>
+	 						polyz <49,50,15>
+	 					ifnot
+	 						shade2 212,grey32
+	 						polyz <49,48,47,15>
+	 						polyz <15,50,49>
+	 					ifend										;tail fin
+	 				sortend
+	 	  				sortend
+	 				sorton 12
+	 					gvpoly 25,khaki32,<15,13,14,16>,<110,113,114,116>	;right side taper
+	 					ifvis 0
+	 						shade1 211,grey32
+	 						polyz <72,76,78,77>
+	 					ifnot
+	 						shade2 211,grey32
+	 						polyz <77,78,76,72>
+	 					ifend									;right tail flap
+	 				sortend
+	 					shade1 212,grey32
+	 					polyz <15,16,46,47>				;right rear tail
+	 				sortend
+	 			sortend
+
+	 		sortend
+	 			sorton 12
+	 				gvpoly 26,khaki32,<15,16,12,11>,<115,116,112,111>	;left side taper
+	 				ifvis 0
+	 					shade1 211,grey32
+	 					polyz <72,74,75,73>
+	 				ifnot
+	 					shade2 211,grey32
+	 					polyz <73,75,74,72>
+	 				ifend										;left tail flap
+	 			sortend
+	 				shade2 212,grey32
+	 				polyz <47,46,16,15>					;left rear tail
+	 			sortend
+	 		sortend
+	 	sortend
+
+	sortend
+		sorton 4
+	 		gvpoly 34,khaki32,<27,29,33,31>,<127,129,133,131>
+	 		gvpoly 4,khaki32,<30,31,33,32>,<130,131,133,132>					
+	 		gvpoly 32,khaki32,<29,28,32,33>,<129,128,132,133>
+	 		gvpoly 33,khaki32,<30,26,27,31>,<130,126,127,131>		;nose case
+		sortend
+			ifvis 4
+				fillcol blue
+				perfdisc 71,42,15*64
+			ifend
+			ifvis 9
+				fillcol blue
+				polyz <37,36,40,42,41>
+			ifnot
+				fillcol blue
+				polyz <41,42,40,36,37>
+			ifend
+			ifvis 5
+				fillcol blue
+				polyz <35,34,38,42,39>
+			ifnot
+				fillcol blue
+				polyz <39,42,38,34,35>
+			ifend										;nose cone
+		sortend
+	sortend
+
+; *************************************
+; F L A T   S H A D E D   V E R S I O N
+; *************************************
+
+	ifnot
+	
+	normals 0
+		face 26,30,32	;body top          0
+		face 13,20,21	;body right        1
+		face 11,12,19	;body left         2
+		face 19,21,25	;body bottom       3
+		face 30,31,33	;body front        4
+		face 15,47,48	;tail fin right    5
+		face 53,56,57	;air intake bottom 6
+		face 54,57,58	;air intake front  7
+		face 59,60,63	;wing top          8
+		face 42,37,36	;nose cone centre  9
+	thatsall
+	normals 14
+		face 80,79,81	;left wheel strut  14
+		face 89,90,92	;right wheel strut 15
+		face 59,61,60	;wing bottom       16
+;		face 16,11,12	;tail bottom       17
+;		face 84,13,11	;left wheel flap
+;		face 94,11,13	;right wheel flap
+	thatsall
+	normals 20
+		face 22,26,28	;top front				20
+		face 20,23,28	;right front/s			21
+		face 22,18,26	;left front/s 			22
+		face 13,17,20	;right centre/s		23
+		face 17,11,18	;left centre/s			24
+		face 15,13,14	;right side taper		25
+		face 15,16,12	;left side taper		26
+		face 15,17,13	;right back/s			27
+		face 15,11,17	;left back/s			28
+		face 16,52,51	;bottom back			29
+		face 12,14,21	;bottom centre			30
+		face 24,25,29	;bottom front			31
+		face 29,28,32	;nose right				32
+		face 30,26,27	;nose left				33
+		face 27,29,33	;nose bottom			34
+		face 43,22,23	;cockpit front			35
+		face 44,23,20	;cockpit front right	36
+		face 43,18,22	;cockpit front left	37
+		face 45,43,44	;cockpit front top	38
+		face 17,44,20	;cockpit right			39
+		face 17,18,43	;cockpit left			40
+		face 17,45,44	;cockpit back right	41
+		face 17,43,45	;cockpit back left	42
+		face 56,14,58	;air intake right		43
+		face 12,53,54	;air intake left		44
+		face 51,52,56	;air intake back		45
+		face 52,14,56	;air intake back rgt 46
+		face 51,53,12	;air intake back lft 47
+	thatsall
+
+	sorton 13 ;front
+
+ 		sorton 10 ;cockpit back
+ 			sorton 2 ;left side
+ 				sorton 1 ;right side
+ 					sorton 0 ; top
+
+ 						sorton 11 
+ 							svpolyz 30,30,khaki32,<12,14,21,19>
+	 						svpolyz 43,43,khaki32,<56,14,58,57>
+	 						svpolyz 44,44,khaki32,<12,53,54,55>
+	 						vpolyz  7,black,<54,57,58,55>
+	 						svpolyz 6,6,khaki32,<53,56,57,54>	;air intake front
+	 					sortend
+	 						svpolyz 3,3,khaki32,<19,21,25,24>
+					 		svpolyz 31,31,khaki32,<24,25,29,27>	;front body bottom
+	 					sortend
+	 				sortend
+	 					sorton 11
+	 						svpolyz 23,23,khaki32,<13,17,20>
+	 						svpolyz 24,24,khaki32,<17,11,18>		;cockpit side
+	 						svpolyz16 38,38,skycols,<45,43,44>
+	 						svpolyz16 39,39,skycols,<17,44,20>
+	 						svpolyz16 40,40,skycols,<17,18,43>
+	 						svpolyz16 41,41,skycols,<17,45,44>
+	 						svpolyz16 42,42,skycols,<17,43,45>	
+	 						ifvis 35
+								svpolyz16 35,35,skycols,<43,22,23,44>
+								linecol white
+								moveto 22
+								zlineto 23
+								zlineto 44
+								zlineto 43
+								zlineto 22
+							ifend
+	 						ifvis 36
+								svpolyz16 36,36,skycols,<44,23,20>
+								moveto 20
+								zlineto 44
+								zlineto 23
+								zlineto 20
+							ifend
+	 						ifvis 37
+								svpolyz16 37,37,skycols,<43,18,22>
+						 		moveto 18
+								zlineto 43
+								zlineto 22
+								zlineto 18
+							ifend													;cockpit
+	 					sortend
+	 						svpolyz 0,0,khaki32,<26,30,32,28>
+	 						svpolyz 21,21,khaki32,<20,23,28>
+	 						svpolyz 22,22,khaki32,<22,18,26>
+	 						svpolyz 20,20,khaki32,<22,26,28,23>	;front top
+	 					sortend
+	 				sortend
+
+	 			sortend
+	 				svpolyz 1,1,khaki32,<13,20,21,14>
+					svpolyz 1,1,khaki32,<20,28,29,25,21> ;right side
+	 				ifhid 8
+	 					shade2 8,grey32
+	 					polyz <66,67,65>
+	 					polyz <69,70,68,67,66>		;right wing bottom
+	 				ifend
+ 	 				sorton 15
+ 	 					fillcol grey1
+ 	 					perfdisc 93,241,964
+ 	 				sortend
+  	 					ifvis 15
+ 	 						shade1 15,grey32
+ 	 						polyz <90,92,91,89>
+  	 					ifnot
+ 	 						shade2 15,grey32
+ 	 						polyz <89,91,92,90>
+ 	 					ifend
+  	 				sortend			  				;right wheel down
+;	 				ifvis ??
+;	 					fillcol grey1
+;	 					polyz <95,96,98,97,94>
+;	 				ifnot
+;	 					fillcol red
+;	 					polyz <94,97,98,96,95>
+;	 				ifend								;right wheel down/flap
+	 				ifvis 8
+	 					shade1 8,grey32
+	 					polyz <65,67,66>
+	 					polyz <66,67,68,70,69>		;right wing top
+	 				ifend
+	 			sortend
+	 
+			sortend
+				svpolyz 2,2,khaki32,<11,12,19,18>
+				svpolyz 2,2,khaki32,<18,19,24,27,26> ;left side
+				ifhid 8
+					shade2 8,grey32
+					polyz <59,61,60>
+					polyz <61,62,64,63,60>		;left wing bottom
+				ifend
+				sorton 14
+					fillcol grey1
+					perfdisc 83,240,964
+				sortend
+					ifvis 14
+						shade1 14,grey32
+						polyz <79,81,82,80>
+					ifnot
+						shade2 14,grey32
+						polyz <80,82,81,79>
+					ifend								;left wheel down
+				sortend
+; 				ifvis ??
+; 					fillcol grey1
+; 					polyz <84,87,88,86,85>
+; 				ifnot
+; 					fillcol red
+; 					polyz <85,86,88,87,84>
+; 				ifend										;left wheel down/flap
+  				ifvis 8
+  					shade1 8,grey32
+  					polyz <60,61,59>
+ 					polyz <60,63,64,62,61>		;left wing top
+  				ifend
+  			sortend
+
+  		sortend 
+  			sorton 26 ;left taper
+  				sorton 25 ;right taper
+  					sorton 0 ;top
+  	 					svpolyz 29,29,khaki32,<16,52,51>		;bottom back
+	 						svpolyz 45,45,khaki32,<51,52,56,53>	;air intake back
+		 					fillcol grey1
+		 					perfdisc 100,242,3*128
+	 						linecol grey3
+	 						moveto 99
+	 						zlineto 100					  					;tail wheel down
+	 						svpolyz 46,46,khaki32,<52,14,56>
+	 						svpolyz 47,47,khaki32,<51,53,12>	;air intake back sides
+	 					sortend
+		 					svpolyz 27,27,khaki32,<15,17,13>
+		 					svpolyz 28,28,khaki32,<15,11,17>	;taper top
+	 						ifvis 5
+	 							shade1 5,grey32
+	 							polyz <15,47,48,49>
+	 							polyz <49,50,15>
+	 						ifnot
+		 						shade2 5,grey32
+		 						polyz <49,48,47,15>
+	 							polyz <15,50,49>
+	 						ifend										;tail fin
+	 					sortend
+	 	  			sortend
+	 				sorton 12
+	 					svpolyz 25,25,khaki32,<15,13,14,16>	;right side taper
+	 					ifvis 0
+	 						shade1 0,grey32
+	 						polyz <72,76,78,77>
+	 					ifnot
+	 						shade2 0,grey32
+	 						polyz <77,78,76,72>
+	 					ifend									;right tail flap
+	 				sortend
+	 					shade1 5,grey32
+	 					polyz <15,16,46,47>				;right rear tail
+	 				sortend
+	 			sortend
+
+	 		sortend
+	 			sorton 12
+	 				svpolyz 26,26,khaki32,<15,16,12,11>	;left side taper
+	 				ifvis 0
+	 					shade1 0,grey32
+	 					polyz <72,74,75,73>
+	 				ifnot
+	 					shade2 0,grey32
+	 					polyz <73,75,74,72>
+	 				ifend										;left tail flap
+	 			sortend
+	 				shade2 5,grey32
+	 				polyz <47,46,16,15>					;left rear tail
+	 			sortend
+	 		sortend
+	 	sortend
+
+	sortend
+		sorton 4
+	 		svpolyz 34,34,khaki32,<27,29,33,31>
+	 		svpolyz 4,4,khaki32,<30,31,33,32>
+	 		svpolyz 32,32,khaki32,<29,28,32,33>
+	 		svpolyz 33,33,khaki32,<30,26,27,31>		;nose case
+		sortend
+			ifvis 4
+				fillcol blue
+				perfdisc 71,42,15*64
+			ifend
+			ifvis 9
+				fillcol blue
+				polyz <37,36,40,42,41>
+			ifnot
+				fillcol blue
+				polyz <41,42,40,36,37>
+			ifend
+			ifvis 5
+				fillcol blue
+				polyz <35,34,38,42,39>
+			ifnot
+				fillcol blue
+				polyz <39,42,38,34,35>
+			ifend										;nose cone
+		sortend
+	sortend
+
+	ifend
+
+; ***************************
+; S H A D O W   V E R S I O N
+; ***************************
+
+	ifnot
+
+	rej3d 0
+		face 26,30,32	;body top          0
+		face 13,20,21	;body right        1
+		face 11,12,19	;body left         2
+		face 19,21,25	;body bottom       3
+		face 30,31,33	;body front        4
+		face 15,47,48	;tail fin right    5
+		face 53,56,57	;air intake bottom 6
+		face 54,57,58	;air intake front  7
+		face 59,60,63	;wing top          8
+		face 42,37,36	;nose cone centre  9
+	thatsall
+	rej3d 14
+		face 80,79,81	;left wheel strut  14
+		face 89,90,92	;right wheel strut 15
+		face 59,61,60	;wing bottom       16
+;		face 16,11,12	;tail bottom       17
+;		face 84,13,11	;left wheel flap
+;		face 94,11,13	;right wheel flap
+	thatsall
+
+	vspolyz 30,<12,14,21,19>
+	vspolyz 43,<56,14,58,57>
+	vspolyz 44,<12,53,54,55>
+	vspolyz 7,<54,57,58,55>
+	vspolyz 6,<53,56,57,54>	;air intake front
+	vspolyz 3,<19,21,25,24>
+	vspolyz 31,<24,25,29,27>	;front body bottom
+	vspolyz 23,<13,17,20>
+	vspolyz 24,<17,11,18>		;cockpit side
+	vspolyz 38,<45,43,44>
+	vspolyz 39,<17,44,20>
+	vspolyz 40,<17,18,43>
+	vspolyz 41,<17,45,44>
+	vspolyz 42,<17,43,45>	
+	ifvis 35
+		polyz <43,22,23,44>
+	ifend
+	ifvis 36
+		polyz <44,23,20>
+	ifend
+	ifvis 37
+		polyz <43,18,22>
+	ifend													;cockpit
+	vspolyz 0,<26,30,32,28>
+	vspolyz 21,<20,23,28>
+	vspolyz 22,<22,18,26>
+	vspolyz 20,<22,26,28,23>	;front top
+	vspolyz 1,<13,20,21,14>
+	vspolyz 1,<20,28,29,25,21> ;right side
+	ifvis 15
+		polyz <90,92,91,89>
+	ifnot
+		polyz <89,91,92,90>
+	ifend
+;	 				ifvis ??
+;	 					fillcol grey1
+;	 					polyz <95,96,98,97,94>
+;	 				ifnot
+;	 					fillcol red
+;	 					polyz <94,97,98,96,95>
+;	 				ifend								;right wheel down/flap
+	ifvis 8
+		polyz <65,67,66>
+		polyz <66,67,68,70,69>		;right wing top
+		polyz <60,61,59>
+		polyz <60,63,64,62,61>		;left wing top
+	ifnot
+		polyz <66,67,65>
+		polyz <69,70,68,67,66>		;right wing bottom
+		polyz <59,61,60>
+		polyz <61,62,64,63,60>		;left wing bottom
+	ifend
+	vspolyz 2,<11,12,19,18>
+	vspolyz 2,<18,19,24,27,26> ;left side
+	ifvis 14
+		polyz <79,81,82,80>
+	ifnot
+		polyz <80,82,81,79>
+	ifend								;left wheel down
+; 				ifvis ??
+; 					fillcol grey1
+; 					polyz <84,87,88,86,85>
+; 				ifnot
+; 					fillcol red
+; 					polyz <85,86,88,87,84>
+; 				ifend										;left wheel down/flap
+	vspolyz 29,<16,52,51>		;bottom back
+	vspolyz 45,<51,52,56,53>	;air intake back
+	moveto 99
+	zlineto 100					  					;tail wheel down
+	vspolyz 46,<52,14,56>
+	vspolyz 47,<51,53,12>	;air intake back sides
+	vspolyz 27,<15,17,13>
+	vspolyz 28,<15,11,17>	;taper top
+	ifvis 5
+		polyz <15,47,48,49>
+		polyz <49,50,15>
+		polyz <15,16,46,47>				;right tail/nose
+		polyz <35,34,38,42,39>
+	ifnot
+		polyz <49,48,47,15>
+		polyz <15,50,49>
+		polyz <47,46,16,15> 				;left tail/nose
+		polyz <39,42,38,34,35>
+	ifend
+	vspolyz 25,<15,13,14,16>	;right side taper
+	ifvis 0
+		polyz <72,76,78,77>
+		polyz <72,74,75,73>
+	ifnot
+		polyz <77,78,76,72>
+		polyz <73,75,74,72>
+	ifend								;tail flap
+	vspolyz 26,<15,16,12,11>	;left side taper
+	vspolyz 34,<27,29,33,31>
+	vspolyz 4,<30,31,33,32>
+	vspolyz 32,<29,28,32,33>
+	vspolyz 33,<30,26,27,31>		;nose case
+	ifvis 9
+		polyz <37,36,40,42,41>
+	ifnot
+		polyz <41,42,40,36,37>
+	ifend
+
+	ifend
+
+	return
+
+mustang_sod			endp
+
+

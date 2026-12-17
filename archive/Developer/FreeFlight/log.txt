@@ -1,0 +1,186 @@
+Loading sidata\scenery1.res
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+IPG type wrong:4 @ 2b3 -->2
+IPG type wrong:4 @ 35d -->2
+IPG type wrong:4 @ 36c -->4
+IPG type wrong:4 @ 42d -->6
+IPG type wrong:4 @ 1a3 -->2
+IPG type wrong:4 @ 3f7 -->2
+IPG type wrong:4 @ 2b9 -->e
+IPG type wrong:4 @ 392 -->6
+IPG type wrong:4 @ 3af -->8
+IPG type wrong:4 @ 3ef -->c
+IPG type wrong:4 @ 400 -->a
+IPG type wrong:4 @ 422 -->2
+IPG type wrong:4 @ 442 -->4
+IPG type wrong:4 @ 25d -->4
+IPG type wrong:4 @ 279 -->6
+IPG type wrong:4 @ 2c5 -->2
+IPG type wrong:4 @ 31e -->a
+IPG type wrong:4 @ 33e -->8
+IPG type wrong:4 @ 279 -->2
+IPG type wrong:4 @ 2fd -->4
+IPG type wrong:4 @ 32c -->6
+IPG type wrong:4 @ 34c -->8
+IPG type wrong:4 @ 222 -->6
+IPG type wrong:4 @ 2e2 -->2
+IPG type wrong:4 @ 2fa -->4
+IPG type wrong:4 @ 22f -->2
+IPG type wrong:4 @ 307 -->4
+IPG type wrong:4 @ 327 -->6
+IPG type wrong:4 @ 229 -->8
+IPG type wrong:4 @ 2b1 -->6
+IPG type wrong:4 @ 2c1 -->a
+IPG type wrong:4 @ 2ee -->2
+IPG type wrong:4 @ 30e -->4
+IPG type wrong:4 @ 294 -->2
+IPG type wrong:4 @ 2b4 -->4
+IPG type wrong:4 @ 431 -->2
+IPG type wrong:4 @ 4cb -->6
+IPG type wrong:4 @ 4cf -->8
+IPG type wrong:4 @ 581 -->4
+IPG type wrong:4 @ 5ec -->a
+IPG type wrong:4 @ 64b -->c
+IPG type wrong:4 @ 316 -->2
+IPG type wrong:4 @ 3c0 -->8
+IPG type wrong:4 @ 443 -->4
+IPG type wrong:4 @ 46f -->6
+IPG type wrong:4 @ 4ef -->c
+IPG type wrong:4 @ 512 -->a
+IPG type wrong:4 @ 1a5 -->2
+IPG type wrong:4 @ 1bd -->4
+IPG type wrong:4 @ 1bc -->2
+IPG type wrong:4 @ 1de -->4
+IPG type wrong:4 @ 204 -->6
+IPG type wrong:4 @ 3e7 -->a
+IPG type wrong:4 @ 4c1 -->4
+IPG type wrong:4 @ 4e1 -->2
+IPG type wrong:4 @ 272 -->4
+IPG type wrong:4 @ 295 -->2
+IPG type wrong:4 @ 2fc -->2
+IPG type wrong:4 @ 319 -->4
+IPG type wrong:4 @ 33f -->6
+IPG type wrong:4 @ 2ee -->2
+IPG type wrong:4 @ 340 -->4
+IPG type wrong:4 @ 36c -->6
+IPG type wrong:4 @ 398 -->8
+IPG type wrong:4 @ 3b8 -->a
+IPG type wrong:4 @ 267 -->e
+IPG type wrong:4 @ 2e2 -->8
+IPG type wrong:4 @ 311 -->6
+IPG type wrong:4 @ 354 -->a
+IPG type wrong:4 @ 3b2 -->c
+IPG type wrong:4 @ 3d5 -->2
+IPG type wrong:4 @ 3f5 -->4
+ERROR:Id not found:fffffdfd
+Loading sidata\scenery2.res
+IPG type wrong:4 @ 83 -->2
+IPG type wrong:4 @ b4 -->2
+IPG type wrong:4 @ ef -->2
+IPG type wrong:4 @ 134 -->2
+IPG type wrong:4 @ 15c -->4
+IPG type wrong:4 @ 41f -->2
+IPG type wrong:4 @ 216 -->2
+IPG type wrong:4 @ 261 -->2
+IPG type wrong:4 @ 751 -->2
+IPG type wrong:4 @ 935 -->2
+IPG type wrong:4 @ 6ed -->2
+IPG type wrong:4 @ 4d8 -->2
+IPG type wrong:4 @ 2d0 -->2
+IPG type wrong:4 @ 1d5 -->2
+IPG type wrong:4 @ 572 -->2
+IPG type wrong:4 @ 1b1 -->2
+IPG type wrong:4 @ 62 -->2
+IPG type wrong:4 @ 65 -->2
+IPG type wrong:4 @ 65 -->2
+IPG type wrong:4 @ cee -->2
+IPG type wrong:4 @ d22 -->4
+IPG type wrong:4 @ d35 -->6
+IPG type wrong:4 @ d39 -->8
+IPG type wrong:4 @ ced -->2
+IPG type wrong:4 @ d21 -->4
+IPG type wrong:4 @ d34 -->6
+IPG type wrong:4 @ d38 -->8
+IPG type wrong:4 @ 2a7 -->2
+ERROR:Id not found:fffffdfd
+Loading sidata\scenery3.res
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+ACK: OP_TAP! Aborting.
+Error loading SOD
+IPG type wrong:4 @ 2fd -->2
+IPG type wrong:4 @ 3f8 -->4
+IPG type wrong:4 @ 43c -->6
+IPG type wrong:4 @ 500 -->8
+IPG type wrong:4 @ 176 -->2
+IPG type wrong:4 @ 179 -->2
+IPG type wrong:4 @ 295 -->2
+IPG type wrong:4 @ 3e3 -->4
+IPG type wrong:4 @ 2f2 -->2
+IPG type wrong:4 @ 205 -->2
+IPG type wrong:4 @ 218 -->2
+IPG type wrong:4 @ bb -->2
+IPG type wrong:4 @ f9 -->2
+IPG type wrong:4 @ 394 -->4
+IPG type wrong:4 @ 3b7 -->2
+IPG type wrong:4 @ 43b -->6
+IPG type wrong:4 @ 1e8 -->2
+IPG type wrong:4 @ 276 -->4
+IPG type wrong:4 @ 215 -->4
+IPG type wrong:4 @ 284 -->2
+IPG type wrong:4 @ 3d3 -->2
+IPG type wrong:4 @ 449 -->4
+IPG type wrong:4 @ 3b8 -->2
+IPG type wrong:4 @ 1c1 -->2
+IPG type wrong:4 @ 2eb -->4
+IPG type wrong:4 @ 3c7 -->4
+IPG type wrong:4 @ 3ed -->2
+IPG type wrong:4 @ 4c1 -->6
+IPG type wrong:4 @ 2d3 -->4
+IPG type wrong:4 @ 31d -->2
+IPG type wrong:4 @ 3a8 -->6
+IPG type wrong:4 @ b6 -->2
+IPG type wrong:4 @ 1d -->2
+IPG type wrong:4 @ 1d -->2
+IPG type wrong:4 @ 1d -->2
+IPG type wrong:4 @ 1c -->2
+ERROR:Id not found:fffffdfd
+Loading sidata\scenery4.res
+IPG type wrong:4 @ 11c -->2
+IPG type wrong:4 @ 378 -->2
+IPG type wrong:4 @ 378 -->2
+ERROR:Id not found:fffffdfd
+Loading sidata\scenery5.res
+IPG type wrong:4 @ 16a -->2
+IPG type wrong:4 @ 381 -->6
+IPG type wrong:4 @ 3d3 -->2
+IPG type wrong:4 @ 3d7 -->4
+ERROR:Id not found:fffffdfd
+Loading sidata\scenery6.res
+IPG type wrong:4 @ 27f -->2
+IPG type wrong:4 @ 19d -->2
+ERROR:Id not found:fffffdfd
+Average Frames per Second 59.716042

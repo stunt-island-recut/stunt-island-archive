@@ -1,0 +1,15 @@
+               "MIG DEATH!"
+           by Rich ùWeedsù Nagel
+           =====================
+
+This is a film for "Stunt Island" about a Mig29 that
+gets his just reward for shooting up a Z Boat. Copy
+the file MIGDEATH.FLM to your \VAULT directory and
+the file USERSND3.SMP to your \RES directory.
+
+As a latecomer to the excellent program "Stunt Island"
+this is my first film. I hope you like it!
+
+                  Enjoy!
+            Rich ùWeedsù Nagel
+               [72672,1460]

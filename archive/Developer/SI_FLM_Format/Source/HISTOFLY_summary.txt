@@ -1,0 +1,397 @@
+File: Sample_Films\HISTOFLY.FLM
+Byte length (payload): 687229
+Slices: 5036
+Max objects: 11
+View object: 4
+Credits: '' | ''
+Event kinds:
+  before           1910  Timing/control opcode (exact semantics still under investigation)
+  create          13277  Create/update object slot definition
+  credits_clear       84  Clear credit text
+  credits_set       248  Set two-line credit text
+  interp          39903  Per-slice interpolated update (move/rotate/animate)
+  max_obj           201  Set highest active object slot index
+  slice_end        5035  End of current slice
+  sound             140  Attach/start sound event marker
+  var_set          7376  Set variable/flag slot (0-15)
+  view_obj          209  Select active view/camera object
+Opcodes:
+    0x00       37
+    0x01        1
+    0x02     1019
+    0x03     1135
+    0x04      867
+    0x05     1487
+    0x06      855
+    0x07     1243
+    0x08      793
+    0x09      755
+    0x0A      655
+    0x0B      716
+    0x0C      706
+    0x0D      488
+    0x0E      486
+    0x0F      502
+    0x10      286
+    0x11      202
+    0x12      196
+    0x13      270
+    0x14       96
+    0x15      104
+    0x16      128
+    0x17      104
+    0x18       94
+    0x19       28
+    0x1A       16
+    0x1B        8
+    0x40     3513
+    0x41     1747
+    0x42     2468
+    0x43     1500
+    0x44     1653
+    0x45     2092
+    0x46     1533
+    0x47     1763
+    0x48     3203
+    0x49     2963
+    0x4A     2973
+    0x4B     2088
+    0x4C     2203
+    0x4D     1820
+    0x4E     1826
+    0x4F     1713
+    0x50      711
+    0x51      640
+    0x52      633
+    0x53      873
+    0x54      279
+    0x55      270
+    0x56      410
+    0x57      382
+    0x58      382
+    0x59      117
+    0x5A       73
+    0x5B       75
+    0x80        1
+    0x81       11
+    0x82      331
+    0x83      178
+    0x84      138
+    0x85      206
+    0x86      106
+    0x87      109
+    0x8A     3838
+    0x8B     1671
+    0x8C       89
+    0x8D       27
+    0x8E      642
+    0x8F       29
+    0x90       16
+    0x91       62
+    0x92       26
+    0x93       14
+    0x94       19
+    0x95       18
+    0x96       16
+    0x97       38
+    0x98       84
+    0x99      248
+    0x9B      201
+    0x9C      140
+    0xA1       10
+    0xA2       62
+    0xA3       52
+    0xA4       46
+    0xA5       63
+    0xA6       44
+    0xA7       37
+    0xAA      537
+    0xAB      895
+    0xAC       23
+    0xAD       27
+    0xAE       92
+    0xAF       22
+    0xFF     5035
+Objects:
+  #00 EDSMR- shape=32564 (Jenny 1) pos=[-441438482, -35838, -289245899] rot=[0, 0, 16295]
+  #01 E--MR- shape=- pos=[-432996945, -29117, -289903921] rot=[0, 160, 55463]
+  #02 E--MR- shape=- pos=[-431123424, -75910, -289358016] rot=[0, 64447, 39643]
+  #03 ED--R- shape=15687 pos=[-448371098, -98304, -290874983] rot=[0, 0, 49152]
+  #04 ED--R- shape=16537 pos=[-445553050, -655360, -287067341] rot=[0, 64177, 44160]
+  #05 ED--R- shape=15688 pos=[-464814080, -98304, -287827559] rot=[0, 65509, 48525]
+  #06 E--MR- shape=- pos=[0, 0, 0] rot=[0, 0, 0]
+  #07 E---R- shape=- pos=[-378581812, -6553600, -290809447] rot=[0, 0, 0]
+  #08 ED-MR- shape=32547 (Messer. BF110) pos=[-360506129, -327680000, -180433716] rot=[0, 0, 49152]
+  #09 ED-MR- shape=32521 (Mirage 2000) pos=[-441460035, -35838, -291591925] rot=[0, 0, 16295]
+Shape usage (create events):
+  14976 x2204  (unknown)
+  16450 x1240  Lifeguard Tower
+  16530 x 702  English Pub
+  32539 x 376  F117A Stealth
+  16537 x 363  (unknown)
+  16411 x 312  Circus Tent
+  15688 x 271  (unknown)
+  15876 x 270  (unknown)
+  15687 x 259  (unknown)
+  16442 x 248  Hanger Door #2
+  16441 x 248  Hanger Door #1
+  16413 x 208  Cocktail Bar
+  16464 x 174  Old West Facade
+    266 x 150  (unknown)
+  15925 x 124  (unknown)
+    257 x 118  (unknown)
+  15150 x 112  (unknown)
+  15141 x 108  (unknown)
+  15124 x 104  (unknown)
+  16467 x 104  Pan Pacific Bldg.
+Timeline (camera/credit/sound/max-object events):
+  slice=    0 off=0x0003 view_obj: {'view_obj': 2}
+  slice=    0 off=0x0004 max_obj: {'max_obj': 3}
+  slice=    2 off=0x0077 sound: {'arg1': 12, 'arg2': 49413}
+  slice=    2 off=0x007B sound: {'arg1': 144, 'arg2': 49950}
+  slice=   18 off=0x0362 credits_clear: {}
+  slice=   19 off=0x0394 credits_set: {'line1': 'Pterodactyl Films...', 'line2': 'PRESENTS...'}
+  slice=   66 off=0x0B15 view_obj: {'view_obj': 2}
+  slice=   67 off=0x0B44 view_obj: {'view_obj': 1}
+  slice=   68 off=0x0B92 credits_set: {'line1': 'Pterodactyl Films...', 'line2': 'PRESENTS...'}
+  slice=   69 off=0x0BFB credits_set: {'line1': 'T H E  H I S T O R Y  O F ', 'line2': 'F L I G H T'}
+  slice=  116 off=0x1729 credits_set: {'line1': 'T H E  H I S T O R Y  O F ', 'line2': 'F L I G H T'}
+  slice=  117 off=0x1795 credits_set: {'line1': '"T H E  H I S T O R Y  O F ', 'line2': 'F L I G H T"'}
+  slice=  118 off=0x1806 credits_set: {'line1': '"T H E  H I S T O R Y  O F ', 'line2': 'F L I G H T"'}
+  slice=  119 off=0x1877 credits_set: {'line1': 'A film by...', 'line2': '         William R. Romig Jr. '}
+  slice=  134 off=0x1C1A sound: {'arg1': 152, 'arg2': 50228}
+  slice=  137 off=0x1CE6 sound: {'arg1': 12, 'arg2': 50195}
+  slice=  155 off=0x2145 view_obj: {'view_obj': 1}
+  slice=  156 off=0x2187 view_obj: {'view_obj': 0}
+  slice=  177 off=0x24F1 credits_set: {'line1': 'A film by...', 'line2': '         William R. Romig Jr. '}
+  slice=  178 off=0x254F credits_clear: {}
+  slice=  191 off=0x279E credits_clear: {}
+  slice=  192 off=0x27D3 credits_set: {'line1': 'FLIGHT!...', 'line2': ''}
+  slice=  193 off=0x281D credits_set: {'line1': 'FLIGHT!...', 'line2': ''}
+  slice=  194 off=0x285B credits_set: {'line1': 'From the beginning...', 'line2': ''}
+  slice=  194 off=0x2873 sound: {'arg1': 140, 'arg2': 50196}
+  slice=  194 off=0x2877 sound: {'arg1': 152, 'arg2': 50252}
+  slice=  202 off=0x29FC credits_set: {'line1': 'From the beginning...', 'line2': ''}
+  slice=  203 off=0x2A42 credits_set: {'line1': "Mans' destiny was to fly...", 'line2': ''}
+  slice=  208 off=0x2B26 credits_set: {'line1': "Mans' destiny was to fly...", 'line2': ''}
+  slice=  209 off=0x2B72 credits_set: {'line1': "MAN'S destiny is to FLY!...", 'line2': ''}
+  slice=  210 off=0x2BBE credits_set: {'line1': "MAN'S destiny is to FLY!...", 'line2': ''}
+  slice=  211 off=0x2C0A credits_set: {'line1': '', 'line2': 'To be one with the birds...'}
+  slice=  214 off=0x2C92 credits_set: {'line1': '', 'line2': 'To be one with the birds...'}
+  slice=  215 off=0x2CDE credits_clear: {}
+  slice=  216 off=0x2D0D credits_clear: {}
+  slice=  217 off=0x2D3C credits_set: {'line1': 'To dance among the clouds...', 'line2': ''}
+  slice=  221 off=0x2DF3 sound: {'arg1': 12, 'arg2': 49416}
+  slice=  222 off=0x2E25 credits_set: {'line1': 'To dance among the clouds...', 'line2': ''}
+  slice=  223 off=0x2E72 credits_set: {'line1': 'To reach for the Heavens...', 'line2': ''}
+  slice=  226 off=0x2EFA credits_set: {'line1': 'To reach for the Heavens...', 'line2': ''}
+  slice=  227 off=0x2F46 credits_set: {'line1': 'To TOUCH what lies...', 'line2': ''}
+  slice=  229 off=0x2FAA credits_set: {'line1': 'To TOUCH what lies...', 'line2': ''}
+  slice=  230 off=0x2FF0 credits_set: {'line1': 'B E Y O N D...', 'line2': ''}
+  slice=  236 off=0x3105 credits_set: {'line1': 'B E Y O N D...', 'line2': ''}
+  slice=  237 off=0x3144 credits_clear: {}
+  slice=  238 off=0x3173 credits_clear: {}
+  slice=  239 off=0x31A2 credits_set: {'line1': '"To go to the sky, like no', 'line2': 'man or bird has attempted"'}
+  slice=  248 off=0x3337 credits_set: {'line1': '"To go to the sky, like no', 'line2': 'man or bird has attempted"'}
+  slice=  249 off=0x33A2 credits_clear: {}
+  slice=  250 off=0x33DA view_obj: {'view_obj': 0}
+  slice=  250 off=0x33DB max_obj: {'max_obj': 3}
+  slice=  251 off=0x3412 view_obj: {'view_obj': 7}
+  slice=  251 off=0x3413 max_obj: {'max_obj': 11}
+  slice=  253 off=0x34B9 sound: {'arg1': 12, 'arg2': 49411}
+  slice=  255 off=0x353D sound: {'arg1': 148, 'arg2': 50218}
+  slice=  260 off=0x3687 credits_clear: {}
+  slice=  261 off=0x36C8 credits_set: {'line1': 'Early attempts were full of', 'line2': '"Hot Air", so to speak...'}
+  slice=  295 off=0x3C0B credits_set: {'line1': 'Early attempts were full of', 'line2': '"Hot Air", so to speak...'}
+  slice=  296 off=0x3C7F credits_clear: {}
+  slice=  298 off=0x3CF7 sound: {'arg1': 20, 'arg2': 49950}
+  slice=  332 off=0x4216 credits_clear: {}
+  slice=  333 off=0x4257 credits_set: {'line1': 'That was until...', 'line2': ''}
+  slice=  354 off=0x4578 credits_set: {'line1': 'That was until...', 'line2': ''}
+  slice=  355 off=0x45C6 credits_clear: {}
+  slice=  356 off=0x4607 view_obj: {'view_obj': 7}
+  slice=  356 off=0x4608 max_obj: {'max_obj': 11}
+  slice=  357 off=0x4656 view_obj: {'view_obj': 0}
+  slice=  357 off=0x4657 max_obj: {'max_obj': 3}
+  slice=  358 off=0x46BB credits_clear: {}
+  slice=  359 off=0x46EA credits_set: {'line1': 'December 17, 1903', 'line2': 'Kitty Hawk, North Carolina'}
+  slice=  361 off=0x4774 sound: {'arg1': 136, 'arg2': 49168}
+  slice=  363 off=0x47D4 sound: {'arg1': 152, 'arg2': 50228}
+  slice=  365 off=0x4834 sound: {'arg1': 148, 'arg2': 50464}
+  slice=  377 off=0x4A30 view_obj: {'view_obj': 0}
+  slice=  377 off=0x4A31 max_obj: {'max_obj': 3}
+  slice=  378 off=0x4A6B view_obj: {'view_obj': 1}
+  slice=  378 off=0x4A6C max_obj: {'max_obj': 4}
+  slice=  380 off=0x4B32 credits_set: {'line1': 'December 17, 1903', 'line2': 'Kitty Hawk, North Carolina'}
+  slice=  381 off=0x4BBB credits_clear: {}
+  slice=  384 off=0x4CB9 sound: {'arg1': 152, 'arg2': 50464}
+  slice=  456 off=0x5EDF view_obj: {'view_obj': 1}
+  slice=  457 off=0x5F38 view_obj: {'view_obj': 2}
+  slice=  485 off=0x6413 view_obj: {'view_obj': 2}
+  slice=  486 off=0x6459 view_obj: {'view_obj': 3}
+  slice=  508 off=0x6881 view_obj: {'view_obj': 3}
+  slice=  509 off=0x68CA view_obj: {'view_obj': 1}
+  slice=  549 off=0x7477 credits_clear: {}
+  slice=  550 off=0x74D0 credits_set: {'line1': "Orville and Wilbur's flight, ", 'line2': 'brings forth a new age...'}
+  slice=  559 off=0x77B0 credits_set: {'line1': "Orville and Wilbur's flight, ", 'line2': 'brings forth a new age...'}
+  slice=  560 off=0x7841 credits_set: {'line1': 'An age of "Powered flight".', 'line2': ''}
+  slice=  564 off=0x795F credits_set: {'line1': 'An age of "Powered flight".', 'line2': ''}
+  slice=  565 off=0x79D5 credits_set: {'line1': 'This new technology however', 'line2': 'is used to conquer the sky,'}
+  slice=  570 off=0x7BA6 sound: {'arg1': 140, 'arg2': 49922}
+  slice=  572 off=0x7C5A sound: {'arg1': 140, 'arg2': 49950}
+  slice=  574 off=0x7CEE credits_set: {'line1': 'This new technology however', 'line2': 'is used to conquer the sky,'}
+  slice=  575 off=0x7D7F credits_set: {'line1': "not to explore Its' wonders...", 'line2': 'Enter World War 1...'}
+  slice=  577 off=0x7E44 credits_set: {'line1': "not to explore Its' wonders...", 'line2': 'Enter World War 1...'}
+  slice=  578 off=0x7ED1 credits_clear: {}
+  slice=  581 off=0x7FBA sound: {'arg1': 140, 'arg2': 49922}
+  slice=  584 off=0x80C6 view_obj: {'view_obj': 1}
+  slice=  584 off=0x80C7 max_obj: {'max_obj': 4}
+  slice=  585 off=0x8125 view_obj: {'view_obj': 0}
+  slice=  585 off=0x8126 max_obj: {'max_obj': 18}
+  slice=  586 off=0x826E view_obj: {'view_obj': 0}
+  slice=  586 off=0x826F max_obj: {'max_obj': 18}
+  slice=  587 off=0x838B view_obj: {'view_obj': 2}
+  slice=  587 off=0x838C max_obj: {'max_obj': 22}
+  slice=  627 off=0x8F26 sound: {'arg1': 140, 'arg2': 49922}
+  slice=  633 off=0x90C7 view_obj: {'view_obj': 2}
+  slice=  634 off=0x9113 view_obj: {'view_obj': 7}
+  slice=  663 off=0x98DA sound: {'arg1': 159, 'arg2': 49947}
+  slice=  665 off=0x999E sound: {'arg1': 31, 'arg2': 49950}
+  slice=  669 off=0x9B12 sound: {'arg1': 159, 'arg2': 49947}
+  slice=  670 off=0x9B8B max_obj: {'max_obj': 22}
+  slice=  671 off=0x9BFE max_obj: {'max_obj': 23}
+  slice=  672 off=0x9C8E max_obj: {'max_obj': 23}
+  slice=  673 off=0x9D14 max_obj: {'max_obj': 24}
+  slice=  674 off=0x9DB7 max_obj: {'max_obj': 24}
+  slice=  675 off=0x9E50 max_obj: {'max_obj': 25}
+  slice=  677 off=0x9FB0 sound: {'arg1': 31, 'arg2': 49950}
+  slice=  681 off=0xA247 max_obj: {'max_obj': 25}
+  slice=  682 off=0xA2F3 sound: {'arg1': 159, 'arg2': 49947}
+  slice=  682 off=0xA2F7 max_obj: {'max_obj': 26}
+  slice=  683 off=0xA3BA max_obj: {'max_obj': 26}
+  slice=  684 off=0xA479 max_obj: {'max_obj': 27}
+  slice=  685 off=0xA555 max_obj: {'max_obj': 27}
+  slice=  686 off=0xA62B max_obj: {'max_obj': 28}
+  slice=  688 off=0xA7D9 sound: {'arg1': 31, 'arg2': 49950}
+  slice=  692 off=0xAB19 sound: {'arg1': 159, 'arg2': 49947}
+  slice=  698 off=0xB031 sound: {'arg1': 31, 'arg2': 49950}
+  slice=  706 off=0xB5F7 sound: {'arg1': 159, 'arg2': 49947}
+  slice=  707 off=0xB6B1 max_obj: {'max_obj': 28}
+  slice=  708 off=0xB76D max_obj: {'max_obj': 25}
+  slice=  710 off=0xB8D9 sound: {'arg1': 31, 'arg2': 49950}
+  slice=  712 off=0xBA38 view_obj: {'view_obj': 7}
+  slice=  713 off=0xBAE9 view_obj: {'view_obj': 4}
+  slice=  729 off=0xC2FF max_obj: {'max_obj': 25}
+  slice=  730 off=0xC367 max_obj: {'max_obj': 22}
+  slice=  731 off=0xC3C0 view_obj: {'view_obj': 4}
+  slice=  732 off=0xC40C view_obj: {'view_obj': 1}
+  slice=  777 off=0xCFC7 view_obj: {'view_obj': 1}
+  slice=  778 off=0xD013 view_obj: {'view_obj': 3}
+  slice=  781 off=0xD0F0 sound: {'arg1': 24, 'arg2': 50190}
+  slice=  833 off=0xDE80 view_obj: {'view_obj': 3}
+  slice=  834 off=0xDECC view_obj: {'view_obj': 1}
+  slice=  884 off=0xEBE1 sound: {'arg1': 159, 'arg2': 49947}
+  slice=  887 off=0xED22 max_obj: {'max_obj': 22}
+  slice=  888 off=0xED95 max_obj: {'max_obj': 23}
+  slice=  889 off=0xEE25 max_obj: {'max_obj': 23}
+  slice=  890 off=0xEEAB max_obj: {'max_obj': 24}
+  slice=  891 off=0xEF4E max_obj: {'max_obj': 24}
+  slice=  892 off=0xEFE7 max_obj: {'max_obj': 25}
+  slice=  893 off=0xF09D max_obj: {'max_obj': 25}
+  slice=  894 off=0xF149 max_obj: {'max_obj': 26}
+  slice=  895 off=0xF212 max_obj: {'max_obj': 26}
+  slice=  896 off=0xF2D1 max_obj: {'max_obj': 27}
+  slice=  897 off=0xF3AD max_obj: {'max_obj': 27}
+  slice=  898 off=0xF485 max_obj: {'max_obj': 28}
+  slice=  900 off=0xF65D sound: {'arg1': 31, 'arg2': 49950}
+  slice=  919 off=0x103F4 max_obj: {'max_obj': 28}
+  slice=  920 off=0x10462 max_obj: {'max_obj': 22}
+  slice=  955 off=0x10D9B view_obj: {'view_obj': 1}
+  slice=  956 off=0x10DE7 view_obj: {'view_obj': 4}
+  slice=  965 off=0x1106A sound: {'arg1': 159, 'arg2': 49947}
+  slice=  969 off=0x1122E sound: {'arg1': 31, 'arg2': 49950}
+  slice=  979 off=0x1166F view_obj: {'view_obj': 4}
+  slice=  980 off=0x116D4 view_obj: {'view_obj': 0}
+  slice= 1017 off=0x11E1E view_obj: {'view_obj': 0}
+  slice= 1018 off=0x11E57 view_obj: {'view_obj': 1}
+  slice= 1026 off=0x12084 view_obj: {'view_obj': 1}
+  slice= 1027 off=0x120D0 view_obj: {'view_obj': 0}
+  slice= 1028 off=0x12115 view_obj: {'view_obj': 0}
+  slice= 1029 off=0x1214E view_obj: {'view_obj': 2}
+  slice= 1032 off=0x12233 sound: {'arg1': 159, 'arg2': 49947}
+  slice= 1035 off=0x12380 max_obj: {'max_obj': 22}
+  slice= 1036 off=0x123F3 max_obj: {'max_obj': 23}
+  slice= 1037 off=0x12483 max_obj: {'max_obj': 23}
+  slice= 1038 off=0x12509 max_obj: {'max_obj': 24}
+  slice= 1039 off=0x125B2 max_obj: {'max_obj': 24}
+  slice= 1040 off=0x1264B max_obj: {'max_obj': 25}
+  slice= 1041 off=0x12701 max_obj: {'max_obj': 25}
+  slice= 1042 off=0x127AD max_obj: {'max_obj': 26}
+  slice= 1043 off=0x12876 max_obj: {'max_obj': 26}
+  slice= 1044 off=0x1293B max_obj: {'max_obj': 27}
+  slice= 1045 off=0x12A17 max_obj: {'max_obj': 27}
+  slice= 1046 off=0x12AEF max_obj: {'max_obj': 28}
+  slice= 1048 off=0x12CC7 sound: {'arg1': 31, 'arg2': 49950}
+  slice= 1066 off=0x13978 max_obj: {'max_obj': 28}
+  slice= 1067 off=0x139E6 max_obj: {'max_obj': 22}
+  slice= 1078 off=0x13CEF view_obj: {'view_obj': 2}
+  slice= 1079 off=0x13D3B view_obj: {'view_obj': 1}
+  slice= 1116 off=0x1474C credits_clear: {}
+  slice= 1117 off=0x1479E credits_set: {'line1': 'Following WW 1... Many flyers', 'line2': 'were told by the Government'}
+  slice= 1121 off=0x14918 max_obj: {'max_obj': 22}
+  slice= 1122 off=0x14997 max_obj: {'max_obj': 16}
+  slice= 1124 off=0x14BBA credits_set: {'line1': 'Following WW 1... Many flyers', 'line2': 'were told by the Government'}
+  slice= 1125 off=0x14D39 credits_clear: {}
+  slice= 1126 off=0x14E7E credits_clear: {}
+  slice= 1127 off=0x14FC3 credits_set: {'line1': 'SEE YA!...', 'line2': ''}
+  slice= 1129 off=0x151AA credits_set: {'line1': 'SEE YA!...', 'line2': ''}
+  slice= 1130 off=0x152FB credits_set: {'line1': 'Many found jobs...', 'line2': ''}
+  slice= 1135 off=0x15808 credits_set: {'line1': 'Many found jobs...', 'line2': ''}
+  slice= 1136 off=0x15961 credits_set: {'line1': "Others' found...", 'line2': ''}
+  slice= 1142 off=0x1605E credits_set: {'line1': "Others' found...", 'line2': ''}
+  slice= 1143 off=0x161B5 credits_set: {'line1': '"B A R N S T O R M I N G"!', 'line2': ''}
+  slice= 1152 off=0x16BDA credits_set: {'line1': '"B A R N S T O R M I N G"!', 'line2': ''}
+  slice= 1153 off=0x16D3B credits_clear: {}
+  slice= 1157 off=0x1726A sound: {'arg1': 143, 'arg2': 49922}
+  slice= 1159 off=0x174FC sound: {'arg1': 143, 'arg2': 49922}
+  slice= 1189 off=0x188A4 sound: {'arg1': 156, 'arg2': 49417}
+  slice= 1216 off=0x199CD view_obj: {'view_obj': 1}
+  slice= 1217 off=0x19B12 view_obj: {'view_obj': 5}
+  slice= 1255 off=0x1B023 view_obj: {'view_obj': 5}
+  slice= 1256 off=0x1B155 view_obj: {'view_obj': 0}
+  slice= 1283 off=0x1C05F view_obj: {'view_obj': 0}
+  slice= 1284 off=0x1C191 view_obj: {'view_obj': 1}
+  slice= 1316 off=0x1D5B7 view_obj: {'view_obj': 1}
+  slice= 1317 off=0x1D6FC view_obj: {'view_obj': 2}
+  slice= 1342 off=0x1E506 view_obj: {'view_obj': 2}
+  slice= 1343 off=0x1E638 view_obj: {'view_obj': 4}
+  slice= 1417 off=0x20F62 view_obj: {'view_obj': 4}
+  slice= 1418 off=0x21094 view_obj: {'view_obj': 1}
+  slice= 1462 off=0x22CFD view_obj: {'view_obj': 1}
+  slice= 1463 off=0x22E42 view_obj: {'view_obj': 4}
+  slice= 1479 off=0x2397C sound: {'arg1': 156, 'arg2': 49950}
+  slice= 1488 off=0x23F9B sound: {'arg1': 28, 'arg2': 49418}
+  slice= 1556 off=0x2668B sound: {'arg1': 140, 'arg2': 49922}
+  slice= 1567 off=0x26DBF sound: {'arg1': 156, 'arg2': 49953}
+  slice= 1580 off=0x27548 view_obj: {'view_obj': 4}
+  slice= 1581 off=0x2767A view_obj: {'view_obj': 1}
+  slice= 1604 off=0x285C9 sound: {'arg1': 24, 'arg2': 49944}
+  slice= 1647 off=0x2A4D5 credits_clear: {}
+  slice= 1647 off=0x2A4D6 view_obj: {'view_obj': 1}
+  slice= 1647 off=0x2A4D7 max_obj: {'max_obj': 16}
+  slice= 1648 off=0x2A631 credits_set: {'line1': "Hydrogen Airships, Germany's", 'line2': 'answer to the future...'}
+  slice= 1648 off=0x2A667 view_obj: {'view_obj': 5}
+  slice= 1648 off=0x2A668 max_obj: {'max_obj': 23}
+  slice= 1650 off=0x2A7D2 sound: {'arg1': 132, 'arg2': 50197}
+  slice= 1656 off=0x2A93C view_obj: {'view_obj': 5}
+  slice= 1657 off=0x2A9C6 view_obj: {'view_obj': 4}
+  slice= 1667 off=0x2ABDC view_obj: {'view_obj': 4}
+  slice= 1668 off=0x2AC69 view_obj: {'view_obj': 7}
+  slice= 1677 off=0x2AE51 credits_set: {'line1': "Hydrogen Airships, Germany's", 'line2': 'answer to the future...'}
+  slice= 1678 off=0x2AF13 credits_clear: {}
+  slice= 1679 off=0x2AFA0 credits_clear: {}
+  slice= 1680 off=0x2B02A credits_set: {'line1': 'Lakehurst N.J., May 6, 1937', 'line2': ''}
+  slice= 1707 off=0x2B784 credits_set: {'line1': 'Lakehurst N.J., May 6, 1937', 'line2': ''}
+  slice= 1708 off=0x2B82B credits_clear: {}
+  slice= 1719 off=0x2BA6C view_obj: {'view_obj': 7}
+  slice= 1720 off=0x2BAF9 view_obj: {'view_obj': 5}

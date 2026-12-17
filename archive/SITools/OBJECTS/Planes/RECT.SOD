@@ -1,0 +1,23 @@
+	objdef	rect,8000,4000,9,0,rect_coll
+
+rect_sod	proc	near
+	ipg	cuboid	8000,4000,0,0
+	perspec	0,8
+	linecol	15
+	moveto	0
+	zlineto	4
+	zlineto	7
+	zlineto	3
+	zlineto	0
+	return
+rect_sod	endp
+
+rect_coll	proc	near
+	c_ifincuboid -8000,8000,-4000,4000,0,0
+		c_collide
+	c_ifend
+	c_return
+rect_coll	endp
+
+
+

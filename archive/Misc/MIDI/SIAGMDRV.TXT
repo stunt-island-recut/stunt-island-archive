@@ -1,0 +1,34 @@
+Alternate Base Address General MIDI Drivers for Stunt Island
+============================================================
+
+1) Copy your choice of one of the following four files to filename
+   "DRIVER1.BIN" (overwriting the original "DRIVER1.BIN" file):
+
+   300.BIN - General MIDI driver, base address 300.
+   310.BIN - General MIDI driver, base address 310.
+   320.BIN - General MIDI driver, base address 320.
+   330.BIN - General MIDI driver, base address 330 (original Stunt Island
+             General MIDI driver file: "DRIVER1.BIN" - 09-06-93 12:00p -
+             10,625 bytes).
+
+2) Run SETUP.BAT and select "Roland MT-32/LAPC-1" for General MIDI music.
+
+
+ENJOY!
+
+Rich ¥Weeds¥ Nagel
+
+richnagel@earthlink.net
+richnagel@simpilot.net
+rfnagel@racesimcentral.com
+rfnagel@juno.com
+
+http://www.richnagel.net
+http://home.earthlink.net/~richnagel
+http://www.geocities.com/rfnagel
+http://www.geocities.com/timessquare/metro/7256
+http://www.simpilot.net/~richnagel
+http://snor.cmoo.com
+http://snor.cmoo.com/weeds
+http://www.cmoo.com/~snor
+http://www.cmoo.com/~snor/weeds

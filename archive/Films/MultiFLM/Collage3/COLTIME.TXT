@@ -1,0 +1,19 @@
+
+Here are the times of the parts done.
+
+        START TIME      END TIME        FILM FILE       USER NAME       E-MAIL
+Part 1:  00:00.00   -   01:37.20       COL3-1.FLM     Rory Johnston   <johnston@digipen.com>
+Part 2:  01:37.20   -   02:33.90       COL3-1.FLM     Todd Robbins    <ELTODDO@Aol.com>
+Part 3:  02:33.90   -   03:22.76       COL3-1.FLM     Bruce           <Yorspecial@aol.com>
+Part 4:  03:22.76   -   04:38.66       COL3-1.FLM     Larry Faubert   <larry@glen-net.ca >
+Part 5:  04:38.66   -   07:15.92       COL3-1.FLM     Fernando Cordoba<marcecba@si.cordoba.com.ar> 
+Part 6:  07:15.92   -   07:44.42       COL3-1.FLM     Neil Halelamien <Neilius1@aol.com>
+Part 7:  07:44.42   -   08:20.58       COL3-1.FLM     Dan             <Dan@mbox308.swipnet.se>
+Part 8:  08:20.58   -   10:13.54       COL3-1.FLM     Joe             <Fintilgin@aol.com>
+Part 9:  10:13.54   -   10:56.44       COL3-1.FLM     Doug Armknecht  <douga@midusa.net>
+Part10:  00:00.00   -   01:29.00       COL3-2.FLM     Josh Horowitz   <falcon@ucla.edu>
+Part11:  01:29.00   -   03:32.84       COL3-2.FLM     Dan Murphy      <NMurphy440@aol.com>
+Part12:  03:34.82   -   04:50.54       COL3-2.FLM     Bill Romig      <Romrod@aol.com>
+Part13:  04:50.54   -   06:56:50       COL3-2.FLM     Ryan Johnston   <nightshade@brunnet.net>
+
+This list was started by Rory Johnston.

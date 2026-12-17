@@ -1,0 +1,14 @@
+	objdef	rocka,6048,4096,12
+
+
+rocka_sod	proc	near
+	cmd	<clrv,putv 0>
+
+	perspec	0,1
+	
+	fillcol	26*8
+	sphere	0,10240
+	return
+rocka_sod	endp
+
+

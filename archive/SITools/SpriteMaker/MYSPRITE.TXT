@@ -1,0 +1,13 @@
+        settemp c:\temp\temp.tmp
+        new     MYSPRITE, 30
+
+FRAME1    bin F0.SPR
+FRAME2    bin DETHSTAR.SPR
+FRAME3    bin MACLOGO.SPR
+
+
+   
+
+
+
+

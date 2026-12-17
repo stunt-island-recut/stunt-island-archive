@@ -1,0 +1,83 @@
+"BARNSTORMERS" by Michael Brunk
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+This is a stunt straight from the golden age of Barnstorming.  It
+consists of two phases, each of which must be completed for the
+stunt to be successful.
+
+PHASE 1
+~~~~~~~
+You begin the stunt in Chase Plane view, I recommend you stay in
+this mode as it is the easiest way to fly this stunt.  You must
+first taxi onto the runway and take off to your right.  You are
+in a Curtiss Jenny and you'll note that there is a second Curtiss
+Jenny to your left.  The second plane is event controlled and
+will taxi and takeoff on it's own.  You can either takeoff before
+or after the second Jenny, just be sure not to hit it!
+
+On takeoff, you must remain over the runway until you pass over
+the pickup truck parked at the opposite end.  This is the signal
+to begin the stunt and if you fly to the right or left, or go
+above around 250 feet the stunt will abort.
+
+After flying over the truck you'll want to bank hard to the right
+and then back to the left to line back up on the runway.
+Sometime during this maneuver the stunt driver in the truck will
+radio you that he is ready to begin, at this time he'll begin
+accellerating down the runway.  You may have noticed as you
+passed over the truck, there is a stunt man standing in the bed.
+He is your target!  After completing your turn, line back up on
+the runway and overtake the truck at a low enough altitude (Hint:
+less than 20 ft) so that the hook the stunt man is holding passes
+between your landing gear.  If this maneuver is successful the
+truck driver will radio you so you'll know.  If you fail the
+first time you have time to loop around for a second pass if
+you're FAST!  If the truck reaches the other end of the runway
+before you've picked up the stunt man the stunt ends.
+
+PHASE 2
+~~~~~~~
+Remember that other Jenny?!  After taking off it banked to the
+left and entered a "racetrack" pattern that will bring it back
+over the runway about 3 minutes after takeoff.  Once you've
+picked up the stunt man you'll have to continue flying on a 270
+degree heading until you see the second Jenny bank around to fly
+back towards the runway.  You'll need to estimate the timing
+necessary for you to bank around behind it at a slightly higher
+altitude.  Overtake it from above and fly so that the feet of the
+stuntman hanging below your airplane come in contact with the
+second Jenny's upper wing.  If successful, the stunt man will
+transfer to the other plane and you'll receive a message that the
+stunt has ended.  You're free to fly around and perform stunts,
+land, etc... the cameras will contine recording so make it look
+good!  If the second Jenny reaches the far end of the runway
+before the transfer takes place, the stunt will end.  Running
+into the ground, truck, other plane and buildings will also end
+the stunt!
+
+TECHNICAL NOTES
+~~~~~~~~~~~~~~~
+I've been playing with this set for a while, trying to figure out
+how to get the stunt man to transfer.  When I finally solved it,
+it was very simple and obvious, which is probably why it took me
+so long!  There are actually three stunt men, each prepositioned
+on the truck, and first and second Jenny's respectively.  Spheres
+on the planes and stunt men hooks simply trigger the stunt men
+figures to be visible or invisible.  Collision windows determine
+whether the Jenny you are flying is "inbounds" during takeoff,
+and whether the truck and second Jenny reach their end marks
+before you complete the stunt.  The second Jenny is completely
+event controlled by a series of TIME statements that trigger the
+takeoff and maneuvers necessary to complete the flight pattern.
+
+I hope you'll not only try to fly this stunt, but also hack
+around with it and maybe improve or modify it.  If you do change
+it, I hope you'll upload it back to the Disney BBS so that I and
+others can try out YOUR new stunt!
+
+THE FILM
+~~~~~~~~
+Even though I designed this stunt, I've had a HECK of a time
+flying it successfully.  The included .FLM file is just to prove
+that it CAN be done!  So go to it...
+

@@ -1,0 +1,28 @@
+
+
+DRUGLORD is a Stunt Island film which requires a Stunt Island player
+program (not included to save file space). I have included the SET
+file for S.I. owners who want to take a crack at it.
+
+THE SCENARIO: You and you wingman are going in to raid a South American
+drug production facility.  Your sponsoring country has provided you with
+the best they have... Refurbished American P-51's.  As you come in low
+over the compound, and anti-aircraft missle takes out your wing-man. Pass
+left of the compound and bank on to the tail of the Druglord who is
+escaping in a Cessna.  Get on his tail and burn him with your machine guns.
+then make a 180 degree turn and line up with the compound at about 750
+feet altitude.  As you pass over the compound, the bomb will drop, elimin-
+ating the bad guys and destroying the facility. Do NOT select the bomb on
+the cockpit panel- The bomb is an OBJECT ATTATCHed to the P-51 which will
+drop automatically when you pass over the compound at 750 ft +/-
+
+I did NOT set out to make a tough stunt- This is tame compared to the
+canned stunts in S.I. I DID want to make something that looked good
+on film.  I hope I succeeded.
+
+I did not build in any camera cuts... I tried to but had too many other
+things going on to fit them in to the event lists. There are only about
+10 events but I used nearly thirty objects.
+
+Brian Lawler  Prodigy/MFWS08A
+

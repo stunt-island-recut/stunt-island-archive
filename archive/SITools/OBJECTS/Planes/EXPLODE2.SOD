@@ -1,0 +1,11 @@
+	include	\stunt\res\fastspr.equ
+	objdef	explosion,16384,16384,10,of_flat
+
+explosion_sod	proc	near
+	cmd	<clrv,putv 0>
+	perspec	0,1
+	animate	0,10000,animatevar,<exp_spr0,exp_spr1,exp_spr2,exp_spr3,exp_spr4,exp_spr5,exp_spr6,exp_spr7,exp_spr12,exp_spr13,exp_spr14,exp_spr15>
+	return
+explosion_sod	endp
+
+

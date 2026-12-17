@@ -1,0 +1,122 @@
+        settemp c:\windows\temp\temp
+        new     egalloc,120
+#names	text	egalloc
+
+	text	1
+	text	2
+	text	3
+	text	4
+	text	5
+	text	6
+	text	7
+	text	8
+	text	9
+	text	10
+	text	11
+	text	12
+	text	13
+	text	14
+	text	15
+	text	16
+	text	17
+	text	18
+	text	Hyperspace
+	text	Nebula
+	text	Stars
+	text	Police Headquarters
+	text	Yoda Body
+	text	Yoda Head
+	text	CNN Logo 1
+	text	CNN Logo 2
+	text	Split Screen
+	text	Kid Body
+	text	Kid Head
+	text	Mounty
+	text	Tv Set
+	text	Button
+        text    Mounty Gun Arm
+        text    Mounty Sit
+        text    Mounty Sit No Hat
+        text    Mounty No Arms
+        text    Mounty No Hat
+        text    Mounty Leg
+        text    Mounty Hat
+        text    Mounty 2 Arms
+        text    Mounty Arm
+        text    Mounty Good Arm
+        text    Mounty Good Gun
+        text    Inside Cab
+	text	PersonS Gun Arm
+	text	Person Gun Arm
+	text	Person No Arm
+	text	Red BG
+	text	MountyS Gun Arm
+	text	PersonS
+	text	Person
+	text	MountyS
+	text	Person Arm
+	text	Person No Sort
+	text	Gun
+	text	Person Leg
+	text	Mounty 1 Arm
+	text	Mounty Stand No Arms
+
+
+TestOb1	object	pikachu.bin
+TestOb2	object	pikachu2.bin
+TestOb3	object	building.bin
+TestOb4	object	cygnus3.bin
+TestOb5	object	rope.bin
+TestOb6	object	rope2.bin
+TestOb7	object	blood.bin
+TestOb8	object	blood2.bin
+TestOb9	object	blood3.bin
+TestOb10 object	blood4.bin
+TestOb11 object	sign.bin
+TestOb12 object	roof.bin
+TestOb13 object	base.bin
+TestOb14 object	space.bin
+TestOb15 object	grey.bin
+TestOb16 object	black.bin
+TestOb17 object	sphere.bin
+TestOb18 object	cygnus4.bin
+TestOb19 object	hyper3.bin
+TestOb20 object	nebula1.bin
+TestOb21 object	stars.bin
+TestOb22 object	police.bin
+TestOb23 object	yodabod.bin
+TestOb24 object	yoda.bin
+TestOb25 object	cnnsm1.bin
+TestOb26 object	cnnsm2.bin
+TestOb27 object	split.bin
+TestOb28 object	kidbody.bin
+TestOb29 object	kidhead.bin
+TestOb30 object	mounty.bin
+TestOb31 object	tv.bin
+TestOb32 object	button.bin
+TestOb33 object armgun.bin
+TestOb34 object mounsit.bin
+TestOb35 object mounsitn.bin
+TestOb36 object mounoarm.bin
+TestOb37 object mnohat.bin
+TestOb38 object mleg.bin
+TestOb39 object mhat.bin
+TestOb40 object 2arms.bin
+TestOb41 object 1arm.bin
+TestOb42 object 1armb.bin
+TestOb43 object 1armgun.bin
+TestOb44 object insideca.bin
+TestOb45 object Blackpgn.bin
+TestOb46 object Parmgun.bin
+TestOb47 object Pnoarm.bin
+TestOb48 object Red.bin
+TestOb49 object Blackgun.bin
+TestOb50 object Blackp.bin
+TestOb51 object Newp.bin
+TestOb52 object Blackm.bin
+TestOb53 object Parm.bin
+TestOb54 object NewPno.bin
+TestOb55 object Gun.bin
+TestOb56 object Pleg.bin
+TestOb57 object Moun1arm.bin
+TestOb58 object Mountyn.bin

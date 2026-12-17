@@ -1,0 +1,834 @@
+	objdef	hanglide,60*128,10*128,14
+
+
+; ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+;                         THE HANGLIDER
+;
+; ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+hanglide_sod	proc	near
+	ipg	cuboid,-80*128,10*128,-20*128,0	;size = 40,320,80
+
+	cmd	<getv 6,intv 1,putv 8>
+	cmd	<getv 4,intv 6,putv 9>
+	cmd	<getv 2,intv 7,putv 10>
+	cmd	<getv 8,shrv 1,putv 201>
+	cmd	<getv 8,shrv 2,putv 202>
+	cmd	<getv 8,shrv 3,putv 203>
+;	cmd	<getv 8,shrv 4,putv 204>
+	cmd	<getv 9,shlv 1,putv 210>
+	cmd	<getv 9,shrv 1,putv 211>
+	cmd	<getv 9,shrv 2,putv 212>
+	cmd	<getv 9,shrv 3,putv 213>
+;	cmd	<getv 10,shlv 2,putv 219>
+	cmd	<getv 10,shlv 1,putv 220>
+	cmd	<getv 10,shrv 1,putv 221>
+	cmd	<getv 10,shrv 2,putv 222>
+	cmd	<getv 10,shrv 3,putv 223>
+	cmd	<getv 10,shrv 4,putv 224>
+	cmd	<getv 10,shrv 5,putv 225>
+	cmd	<getv 10,shrv 6,putv 226>
+;	cmd	<getv 10,shlv 3,putv 230>	;wing vector
+
+	cmd	<getv 4,intv 7,subv 212,putv 11,addv 8,addv 8,putv 12>
+	cmd	<getv 1,intv 5,addv 223,addv 202,putv 13,addv 220,subv 222,putv 14>
+	cmd	<getv 11,intv 13,putv 16,intv 13,putv 17>
+	cmd	<getv 11,intv 16,putv 18>
+	cmd	<getv 11,intv 14,putv 19,intv 14,putv 20>
+	cmd	<getv 11,intv 19,putv 21> 
+	cmd	<getv 12,subv 222,addv 225,addv 203,addv 212,putv 24>
+	cmd	<getv 12,subv 221,addv 224,addv 202,addv 212,putv 23>
+	cmd	<getv 12,subv 221,subv 223,subv 225,addv 201,putv 22>
+	cmd	<getv 13,addv 202,addv 225,addv 212,putv 28>
+	cmd	<getv 22,intv 28,putv 30>
+	cmd	<getv 12,addv 222,subv 225,addv 203,addv 212,putv 27>
+	cmd	<getv 12,addv 221,subv 224,addv 202,addv 212,putv 26>
+	cmd	<getv 12,addv 221,addv 223,addv 225,addv 201,putv 25>
+	cmd	<getv 14,addv 202,subv 225,addv 212,putv 29>
+	cmd	<getv 25,intv 29,putv 31>		 							; main outline
+
+	cmd	<getv 11,addv 203,addv 8,addv 212,putv 32>
+	cmd	<getv 32,intv 16,putv 33>
+	cmd	<getv 32,intv 19,putv 34>								; mid wing points
+
+	cmd	<getv 32,subv 212,putv 78>
+	cmd	<getv 32,subv 202,subv 210,subv 223,putv 35,addv 222,putv 36>
+	cmd	<getv 35,intv 78,putv 79>
+	cmd	<getv 36,intv 78,putv 80>								; hang bar
+
+	cmd	<getv 35,addv 225,putv 38,addv 225,putv 37>
+	cmd	<getv 36,subv 225,putv 40,subv 225,putv 39>
+	cmd	<getv 213>
+	blokadd 37,41,4
+	cmd	<getv 202,subv 212>
+	blokadd 37,45,8
+	cmd	<getv 49,addv 225,putv 71,addv 224,putv 72>
+	cmd	<getv 212>
+	blokadd 71,73,2
+	cmd	<getv 73,addv 203,putv 76,addv 224,putv 77>
+	cmd	<getv 49,addv 203,addv 225,putv 53,addv 212,addv 213,putv 54>
+	cmd	<getv 53,addv 202,subv 213,putv 55,addv 212,addv 213,putv 56>
+	cmd	<getv 56,addv 202,putv 58,subv 212,putv 57>
+	cmd	<getv 226,addv 202,addv 211>
+	blokadd 57,59,2
+	cmd	<getv 59,addv 203,putv 61>
+	cmd	<getv 224>
+	blokadd 53,62,6
+	cmd	<getv 225>
+	blokadd 59,68,3
+	cmd	<getv 73,intv 74,addv 212,putv 75>			; pilot   
+
+	cmd	<getv 54,intv 78,putv 81>
+	cmd	<getv 63,intv 78,putv 82>
+	cmd	<getv 58,intv 78,putv 83>
+	cmd	<getv 67,intv 78,putv 15>						; harness
+
+	perspec 11,73
+
+	rej3d	0
+		face 11,33,18	;							0
+		face 11,32,33	;							1
+		face 32,24,33	;							2
+		face 32,12,24	; left inner wing		3
+		face 63,54,73	; (shoulders top)		4
+		face 33,23,16	;  						5
+		face 33,24,23	; left mid-in wing	6		
+		face 16,23,22	;							7
+		face 16,22,17	; left mid-out wing	8
+		face 17,22,30	;							9
+		face 17,30,28	;							10
+		face 17,28,13	; left outer wing		11
+		face 11,21,34	;							12
+		face 11,34,32	;							13
+		face 32,34,27	;							14
+		face 32,27,12	; right inner wing	15
+		face 58,54,63	; (back to knees)		16
+		face 19,26,34	;							17
+		face 34,26,27	; right mid-in wing	18
+		face 19,20,25	; 							19
+		face 19,25,26	; right mid-out wing 20
+		face 20,31,25	;							21
+		face 20,29,31	;							22
+		face 20,14,29	; right mid-out wing	23 
+		face 35,36,78	; hang bar front		24
+		face 73,76,50	; left arm top			25
+		face 46,50,76	; left arm back		26
+		face 45,46,53	; left arm bottom1	27
+		face 77,74,52	; right arm top		28
+		face 77,52,48	; right arm back		29
+		face 62,48,47	; right arm bottom1	30
+		face 56,54,63	; back					31
+		face 53,55,64	; front					32
+		face 55,57,66	; groin					33
+		face 53,73,45	; left arm bottom2	34
+		face 74,62,47	; right arm bottom2	35
+		face 50,42,41	; forearms top			36
+		face 27,11,24	; kill bastard bar	37
+	thatsall
+
+; ***********************************
+; N O T   S H A D O W   V E R S I O N
+; ***********************************
+
+	iffalse shadowflag
+
+	normals 40
+		face 12,32,78	; bar sheath
+	thatsall
+
+	rejvecs 40
+		face 11,18,21	; right side		40
+		face 58,59,61	; knees down		41
+		face 79,60,59	; mid bar down		42
+		face 16,12,11	; mid front			43
+		face 34,18,21	; inner right		44
+		face 33,21,18	; inner left		45
+		face 37,61,59	; hands				46
+		face 53,59,57	; upper chest	  	47
+		face 38,54,71	; forearms bottom	48
+		face 40,61,70	; right arm right	49
+		face 39,70,61	; right arm left	50
+		face 37,61,70	; left arm right	51
+		face 38,70,61	; left arm left	52
+		face 73,61,59	; fwd shoulders	53
+		face 54,59,61	; shoulders back	54
+		face 63,54,63	; body right		55
+		face 54,63,54	; body left			56
+		face 58,59,60	; bum					57
+		face 57,60,61	; legs bottom		58
+		face 58,61,60	; legs top			59
+		face 61,60,59	; feet bottom		60
+		face 61,58,60	; feet top			61
+		face 60,59,61	; feet back			62
+		face 71,60,59	; the last sort	63
+	thatsall
+
+
+; *****************************
+; G O U R A U D   V E R S I O N
+; *****************************
+
+	iftrue gouraudflag
+
+  gouraud 111
+  vertlist <11,19,34,32,33,16>
+  vertlist <12,24,32,27>
+  vertlist <13,17,28>
+  vertlist <14,29,20>
+  thatsall
+  gouraud 116
+  vertlist <16,11,33,23,22,17>
+  vertlist <17,16,22,30,28,13>
+  thatsall
+  gouraud 119
+  vertlist <19,20,25,26,34,11>
+	vertlist <20,14,29,31,25,19>
+	thatsall
+	gouraud 122
+	vertlist <22,30,17,16,23>
+	vertlist <23,22,16,33,24>
+	vertlist <24,23,33,32,12>
+	vertlist <25,26,19,20,31>
+	vertlist <26,27,34,19,25>
+	vertlist <27,12,32,34,26>
+	vertlist <28,13,17,30>
+	vertlist <29,31,20,14>
+	vertlist <30,28,17,22>
+	vertlist <31,25,20,29>
+	vertlist <32,11,27,12,24,11>	; missing points (33,34)
+	vertlist <33,11,32,23,16,11>	; missing point (24)
+	vertlist <34,11,19,26,32,11>	; missing point (27)
+	thatsall 
+
+	gouraud 137
+	vertlist <37,41,38,45,41>
+	vertlist <38,37,42,46,37>
+	vertlist <39,40,43,47,40>
+	vertlist <40,44,39,48,44>
+	vertlist <41,42,37,49,42>
+	vertlist <42,41,50,38,41>
+	vertlist <43,44,51,39,44>
+	vertlist <44,43,40,52,43>
+	vertlist <45,49,37,71,49>
+	vertlist <46,50,53,45,38,50>
+	vertlist <47,51,72,39,51>
+	vertlist <48,52,40,47,62,52>
+	vertlist <49,41,45,73,71,50,41>
+	vertlist <50,46,42,49,76,46>
+	vertlist <51,43,52,77,74,47,43>
+	vertlist <52,44,48,77,51,44>
+	vertlist <53,46,76,55,62,46>
+	vertlist <54,73,63,56,73>
+	vertlist <55,53,57,64,53>
+	vertlist <56,54,65,58,54>
+	vertlist <57,55,59,66,55>
+	vertlist <58,56,67,60,56>
+	vertlist <59,57,61,68,57>
+	vertlist <60,58,69,61,58>
+	vertlist <61,59,60,70,59>
+	vertlist <62,77,47,72,53,77>
+	vertlist <63,54,74,65,54>
+	vertlist <64,62,55,66,62>
+	vertlist <65,67,56,63,67>
+	vertlist <66,64,57,68,64>
+	vertlist <67,69,58,65,69>
+	vertlist <68,66,59,70,66>
+	vertlist <69,70,60,67,70>
+	vertlist <70,61,69,68,61>
+	vertlist <71,73,45,53,72,73>
+	vertlist <72,74,71,62,47,74>
+	vertlist <73,74,54,76,49,71,74>
+	vertlist <74,73,72,47,77,63,73>
+	thatsall
+
+	sorton 42 ; mid bar down 
+
+		sorton 43 ; mid front
+			sorton 40 ; right side
+				sorton 45 ; inside left
+					ghpoly 2,khaki32,<33,24,32>,<-133,-124,-132>
+					ghpoly 3,grey32,<24,12,32>,<-124,-112,-132>
+					shpolyz 40,40,grey32,<12,78,32>
+					linecol grey3
+					moveto 81
+					zlineto 78
+					zlineto 83 
+					gvpoly 2,khaki32,<32,24,33>,<132,124,133>
+					gvpoly 3,grey32,<32,12,24>,<132,112,124>	; left wing inside back
+				sortend
+					gvpoly 11,khaki32,<17,28,13>,<117,128,113>
+					ghpoly 5,grey32,<16,23,33>,<-116,-123,-133>
+					ghpoly 6,khaki32,<23,24,33>,<-123,-124,-133>
+					ghpoly 7,grey32,<22,23,16>,<-122,-123,-116>
+					ghpoly 8,khaki32,<17,22,16>,<-117,-122,-116>
+					ghpoly 9,khaki32,<30,22,17>,<-130,-122,-117>
+					ghpoly 10,grey32,<28,30,17>,<-128,-130,-117>
+					gvpoly 5,grey32,<33,23,16>,<133,123,116>
+					gvpoly 6,khaki32,<33,24,23>,<133,124,123>
+					gvpoly 7,grey32,<16,23,22>,<116,123,122>
+					gvpoly 8,khaki32,<16,22,17>,<116,122,117>
+					gvpoly 9,khaki32,<17,22,30>,<117,122,130>
+					gvpoly 10,grey32,<17,30,28>,<117,130,128>
+					ghpoly 11,khaki32,<13,28,17>,<-113,-128,-117>	; left outer wing
+				sortend
+			sortend
+				sorton 44 ; inside right
+					ghpoly 14,khaki32,<32,27,34>,<-132,-127,-134>
+					ghpoly 15,grey32,<12,27,32>,<-112,-127,-132>
+					svpolyz 40,40,grey32,<32,78,12>
+					linecol grey3
+					moveto 82
+					zlineto 78
+					zlineto 15
+					gvpoly 14,khaki32,<34,27,32>,<134,127,132>
+					gvpoly 15,grey32,<32,27,12>,<132,127,112>	; right wing inside back
+				sortend 
+					gvpoly 23,khaki32,<20,14,29>,<120,114,129>
+					ghpoly 17,grey32,<34,26,19>,<-134,-126,-119>
+					ghpoly 18,khaki32,<27,26,34>,<-127,-126,-134>
+					ghpoly 19,khaki32,<25,20,19>,<-125,-120,-119>
+					ghpoly 20,grey32,<26,25,19>,<-126,-125,-119>
+					ghpoly 21,khaki32,<25,31,20>,<-125,-131,-120>
+					ghpoly 22,grey32,<31,29,20>,<-131,-129,-120>
+					gvpoly 17,grey32,<19,26,34>,<119,126,134>
+					gvpoly 18,khaki32,<34,26,27>,<134,126,127>
+					gvpoly 19,khaki32,<19,20,25>,<119,120,125>
+					gvpoly 20,grey32,<19,25,26>,<119,125,126>
+					gvpoly 21,khaki32,<20,31,25>,<120,131,125>
+					gvpoly 22,grey32,<20,29,31>,<120,129,131>
+					ghpoly 23,khaki32,<29,14,20>,<-129,-114,-120>	; right outer wing
+				sortend
+			sortend
+		sortend
+			ghpoly 0,grey32,<16,33,11>,<-116,-133,-111>
+			ghpoly 1,khaki32,<33,32,11>,<-133,-132,-111>
+			ghpoly 12,grey32,<34,19,11>,<-134,-119,-111>
+			ghpoly 13,khaki32,<32,34,11>,<-132,-134,-111>	; under wing front
+			linecol white
+			moveto 11
+			zlineto 78
+			zlineto 79
+			moveto 80
+			zlineto 78
+			ifvis 37 ; kill annoying over top bar sorting trace - AGHH!
+				linecol white
+				moveto 16
+				zlineto 78
+				zlineto 19													; hang bar front
+			ifend
+			gvpoly 0,grey32,<11,33,16>,<111,133,116>
+			gvpoly 1,khaki32,<11,32,33>,<111,132,133>
+			gvpoly 12,grey32,<11,19,34>,<111,119,134>
+			gvpoly 13,khaki32,<11,34,32>,<111,134,132>	; over wing front
+		sortend
+			
+	sortend
+		sorton 24 ; hang bar front
+
+			sorton 54 ; shoulders back
+
+				sorton 55 ; body right
+					sorton 56 ; body left
+						sorton 63 ; head/front
+							gvpoly 4,brown32,<73,74,63,54>,<173,174,163,154>
+							fillcol white
+							sphere 75,5*128
+						sortend
+							gvpoly 47,brown32,<53,62,74,73>,<153,162,174,173>
+						sortend
+					sortend
+						sorton 53 ; fwd shoulders
+							gvpoly 56,brown32,<76,73,54>,<176,173,154>
+							gvpoly 25,brown32,<73,76,50>,<173,176,150>
+							gvpoly 26,brown32,<46,50,76,53>,<146,150,176,153>
+							gvpoly 27,brown32,<45,46,53>,<145,146,153>
+							gvpoly 34,brown32,<53,73,45>,<153,173,145>
+						sortend
+							gvpoly 53,brown32,<50,45,73>,<150,145,173>
+							gvpoly 36,brown32,<49,50,42,41>,<149,150,142,141>
+							gvpoly 48,brown32,<37,38,46,45>,<137,138,146,145>			
+							gvpoly 51,brown32,<37,45,49,41>,<137,145,149,141>
+							gvpoly 52,brown32,<46,38,42,50>,<146,138,142,150>
+							vpolyz 46,white,<38,37,41,42>
+						sortend
+					sortend
+				sortend
+					sorton 53 ; fwd shoulders
+						gvpoly 55,brown32,<77,63,74>,<177,163,174>
+						gvpoly 28,brown32,<77,74,52>,<177,174,152>
+						gvpoly 29,brown32,<77,52,48,62>,<177,152,148,162>
+						gvpoly 30,brown32,<62,48,47>,<162,148,147>
+						gvpoly 35,brown32,<74,62,47>,<174,162,147>
+					sortend
+						gvpoly 53,brown32,<47,52,74>,<147,152,174>
+						gvpoly 36,brown32,<52,51,43,44>,<152,151,143,144>
+						gvpoly 48,brown32,<47,48,40,39>,<147,148,140,139>
+						gvpoly 49,brown32,<40,48,52,44>,<140,148,152,144>
+						gvpoly 50,brown32,<47,39,43,51>,<147,139,143,151>
+						vpolyz 46,white,<39,40,44,43>
+					sortend
+				sortend
+
+			sortend
+				sorton 41 ; knees down
+					sorton 16 ; back to knees
+						gvpoly 56,brown32,<54,56,55,53>,<154,156,155,153>
+						gvpoly 56,brown32,<58,57,55,56>,<158,157,155,156>
+					 	gvpoly 55,brown32,<65,63,62,64>,<165,163,162,164>
+					 	gvpoly 55,brown32,<67,65,64,66>,<167,165,164,166>
+						gvpoly 32,brown32,<53,55,64,62>,<153,155,164,162>
+						gvpoly 33,brown32,<55,57,66,64>,<155,157,166,164>
+					sortend
+						gvpoly 31,brown32,<56,54,63,65>,<156,154,163,165>
+						gvpoly 57,brown32,<58,56,65,67>,<158,156,165,167>
+						linecol grey3
+						moveto 54
+						zlineto 81
+						moveto 58
+						zlineto 83
+						moveto 63
+						zlineto 82
+						moveto 67
+						zlineto 15
+					sortend
+				sortend
+					sorton 62 ; feet back
+						gvpoly 58,brown32,<57,59,68,66>,<157,159,168,166>
+						gvpoly 59,brown32,<60,58,67,69>,<160,158,167,169>
+					sortend
+						gvpoly 61,brown32,<61,60,69,70>,<161,160,169,170>
+						gvpoly 60,brown32,<59,61,70,68>,<159,161,170,168>
+					sortend
+						gvpoly 56,brown32,<57,58,60,59>,<157,158,160,159>
+						gvpoly 56,brown32,<59,60,61>,<159,160,161>
+					ifvis 55
+						fillcol blue
+						gvpoly 55,brown32,<69,67,66,68>,<169,167,166,168>
+						gvpoly 55,brown32,<69,68,70>,<169,168,170>
+					ifend
+				sortend
+			sortend
+
+		sortend
+			linecol white
+			moveto 79
+			zlineto 35
+			zlineto 36
+			zlineto 80
+		sortend
+	sortend
+	
+; *************************************
+;	F L A T - S H A D E D   V E R S I O N
+;	*************************************
+
+	ifnot
+
+  normals 0
+		face 11,33,18	;							0
+		face 11,32,33	;							1
+		face 32,24,33	;							2
+		face 32,12,24	; left inner wing		3
+		face 63,54,73	; (shoulders top)		4
+	thatsall
+	normals 5
+		face 33,23,16	;  						5
+		face 33,24,23	; left mid-in wing	6		
+		face 16,23,22	;							7
+		face 16,22,17	; left mid-out wing	8
+		face 17,22,30	;							9
+		face 17,30,28	;							10
+		face 17,28,13	; left outer wing		11
+		face 11,21,34	;							12
+		face 11,34,32	;							13
+		face 32,34,27	;							14
+		face 32,27,12	; right inner wing	15
+		face 58,54,63	; (back to knees)		16
+	thatsall
+	normals 17
+		face 19,26,34	;							17
+		face 34,26,27	; right mid-in wing	18
+		face 19,20,25	; 							19
+		face 19,25,26	; right mid-out wing 20
+		face 20,31,25	;							21
+		face 20,29,31	;							22
+		face 20,14,29	; right mid-out wing	23 
+	thatsall 
+	normals 25
+		face 73,76,50	; left arm top			25
+		face 46,50,76	; left arm back		26
+		face 45,46,53	; left arm bottom1	27
+		face 77,74,52	; right arm top		28
+		face 77,52,48	; right arm back		29
+		face 62,48,47	; right arm bottom1	30
+		face 56,54,63	; back					31
+		face 53,55,64	; front					32
+		face 55,57,66	; groin					33
+		face 53,73,45	; left arm bottom2	34
+		face 74,62,47	; right arm bottom2	35
+		face 50,42,41	; forearms top			36
+	thatsall
+	normals 47
+		face 71,53,62	; upper chest	  	47
+		face 37,38,46	; forearms bottom	48
+		face 44,40,48	; right arm right	49
+		face 47,39,43	; right arm left	50
+		face 41,37,45	; left arm right	51
+		face 46,38,42	; left arm left	52
+		face 74,73,71	; fwd shoulders	53
+	thatsall
+	normals 55
+		face 64,65,63	; body right		55
+		face 54,56,55	; body left			56
+		face 58,56,65	; bum					57
+		face 57,59,68	; legs bottom		58
+		face 58,67,69	; legs top			59
+		face 61,70,68	; feet bottom		60
+		face 61,60,69	; feet top			61
+	thatsall
+
+	sorton 42 ; mid bar down 
+
+		sorton 43 ; mid front
+			sorton 40 ; right side
+				sorton 45 ; inside left
+					shpolyz 2,2,khaki32,<33,24,32>
+					shpolyz 3,3,grey32,<24,12,32>
+					shpolyz 40,40,grey32,<12,78,32>
+					linecol grey3
+					moveto 81
+					zlineto 78
+					zlineto 83 
+					svpolyz 2,2,khaki32,<32,24,33>
+					svpolyz 3,3,grey32,<32,12,24>	; left wing inside back
+				sortend
+					svpolyz 11,11,khaki32,<17,28,13>
+					shpolyz 5,5,grey32,<16,23,33>
+					shpolyz 6,6,khaki32,<23,24,33>
+					shpolyz 7,7,grey32,<22,23,16>
+					shpolyz 8,8,khaki32,<17,22,16>
+					shpolyz 9,9,khaki32,<30,22,17>
+					shpolyz 10,10,grey32,<28,30,17>
+					svpolyz 5,5,grey32,<33,23,16>
+					svpolyz 6,6,khaki32,<33,24,23>
+					svpolyz 7,7,grey32,<16,23,22>
+					svpolyz 8,8,khaki32,<16,22,17>
+					svpolyz 9,9,khaki32,<17,22,30>
+					svpolyz 10,10,grey32,<17,30,28>
+					shpolyz 11,11,khaki32,<13,28,17>	; left outer wing
+				sortend
+			sortend
+				sorton 44 ; inside right
+					shpolyz 14,14,khaki32,<32,27,34>
+					shpolyz 15,15,grey32,<12,27,32>
+					svpolyz 40,40,grey32,<32,78,12>
+					linecol grey3
+					moveto 82
+					zlineto 78
+					zlineto 15
+					svpolyz 14,14,khaki32,<34,27,32>
+					svpolyz 15,15,grey32,<32,27,12>	; right wing inside back
+				sortend 
+					svpolyz 23,23,khaki32,<20,14,29>
+					shpolyz 17,17,grey32,<34,26,19>
+					shpolyz 18,18,khaki32,<27,26,34>
+					shpolyz 19,19,khaki32,<25,20,19>
+					shpolyz 20,20,grey32,<26,25,19>
+					shpolyz 21,21,khaki32,<25,31,20>
+					shpolyz 22,22,grey32,<31,29,20>
+					svpolyz 17,17,grey32,<19,26,34>
+					svpolyz 18,18,khaki32,<34,26,27>
+					svpolyz 19,19,khaki32,<19,20,25>
+					svpolyz 20,20,grey32,<19,25,26>
+					svpolyz 21,21,khaki32,<20,31,25>
+					svpolyz 22,22,grey32,<20,29,31>
+					shpolyz 23,23,khaki32,<29,14,20>	; right outer wing
+				sortend
+			sortend
+		sortend
+			shpolyz 0,0,grey32,<16,33,11>
+			shpolyz 1,1,khaki32,<33,32,11>
+			shpolyz 12,12,grey32,<34,19,11>
+			shpolyz 13,13,khaki32,<32,34,11>	; under wing front
+			linecol white
+			moveto 11
+			zlineto 78
+			zlineto 79
+			moveto 80
+			zlineto 78
+			ifvis 37 ; kill annoying over top bar sorting trace - AGHH!
+				linecol white
+				moveto 16
+				zlineto 78
+				zlineto 19													; hang bar front
+			ifend
+			svpolyz 0,0,grey32,<11,33,16>
+			svpolyz 1,1,khaki32,<11,32,33>
+			svpolyz 12,12,grey32,<11,19,34>
+			svpolyz 13,13,khaki32,<11,34,32>	; over wing front
+		sortend
+			
+	sortend
+		sorton 24 ; hang bar front
+
+			sorton 54 ; shoulders back
+
+				sorton 55 ; body right
+					sorton 56 ; body left
+						sorton 63 ; head/front
+							svpolyz 4,4,brown32,<73,74,63,54>
+							fillcol white
+							sphere 75,5*128
+						sortend
+							svpolyz 47,47,brown32,<53,62,74,73>
+						sortend
+					sortend
+						sorton 53 ; fwd shoulders
+							svpolyz 56,56,brown32,<76,73,54>
+							svpolyz 25,25,brown32,<73,76,50>
+							svpolyz 26,25,brown32,<46,50,76,53>
+							svpolyz 27,27,brown32,<45,46,53>
+							svpolyz 34,34,brown32,<53,73,45>
+						sortend
+							svpolyz 53,53,brown32,<50,45,73>
+							svpolyz 36,36,brown32,<49,50,42,41>
+							svpolyz 48,48,brown32,<37,38,46,45>			
+							svpolyz 51,51,brown32,<37,45,49,41>
+							svpolyz 52,52,brown32,<46,38,42,50>
+							vpolyz 46,white,<38,37,41,42>
+						sortend
+					sortend
+				sortend
+					sorton 53 ; fwd shoulders
+						svpolyz 55,55,brown32,<77,63,74>
+						svpolyz 28,28,brown32,<77,74,52>
+						svpolyz 29,29,brown32,<77,52,48,62>
+						svpolyz 30,30,brown32,<62,48,47>
+						svpolyz 35,35,brown32,<74,62,47>
+					sortend
+						svpolyz 53,53,brown32,<47,52,74>
+						svpolyz 36,36,brown32,<52,51,43,44>
+						svpolyz 48,48,brown32,<47,48,40,39>
+						svpolyz 49,49,brown32,<40,48,52,44>
+						svpolyz 50,50,brown32,<47,39,43,51>
+						vpolyz 46,white,<39,40,44,43>
+					sortend
+				sortend
+
+			sortend
+				sorton 41 ; knees down
+					sorton 16 ; back to knees
+						ifvis 56
+							shade1 56,brown32
+							polyz <54,56,55,53>
+							polyz <58,57,55,56>
+						ifend
+						ifvis 55
+							shade1 55,brown32
+							polyz <65,63,62,64>
+							polyz <67,65,64,66>
+						ifend
+						svpolyz 32,32,brown32,<53,55,64,62>
+						svpolyz 33,33,brown32,<55,57,66,64>
+					sortend
+						svpolyz 31,31,brown32,<56,54,63,65>
+						svpolyz 57,57,brown32,<58,56,65,67>
+						linecol grey3
+						moveto 54
+						zlineto 81
+						moveto 58
+						zlineto 83
+						moveto 63
+						zlineto 82
+						moveto 67
+						zlineto 15
+					sortend
+				sortend
+					sorton 62 ; feet back
+						svpolyz 58,58,brown32,<57,59,68,66>
+						svpolyz 59,59,brown32,<60,58,67,69>
+					sortend
+						svpolyz 61,61,brown32,<61,60,69,70>
+						svpolyz 60,60,brown32,<59,61,70,68>
+					sortend
+					ifvis 56
+						shade1 56,brown32
+						polyz <57,58,60,59>
+						polyz <59,60,61>
+					ifend
+					ifvis 55
+						shade1 55,brown32
+						polyz <69,67,66,68>
+						polyz <69,68,70>
+					ifend
+				sortend
+			sortend
+
+		sortend
+			linecol white
+			moveto 79
+			zlineto 35
+			zlineto 36
+			zlineto 80
+		sortend
+	sortend
+	
+	ifend
+
+; ***************************
+; S H A D O W   V E R S I O N
+; ***************************
+
+	ifnot
+
+	rej3d 47
+		face 71,53,62	; upper chest	  	47
+		face 37,38,46	; forearms bottom	48
+		face 44,40,48	; right arm right	49
+		face 47,39,43	; right arm left	50
+		face 41,37,45	; left arm right	51
+		face 46,38,42	; left arm left	52
+		face 74,73,71	; fwd shoulders	53
+	thatsall
+	rej3d 55
+		face 64,65,63	; body right		55
+		face 54,56,55	; body left			56
+		face 58,56,65	; bum					57
+		face 57,59,68	; legs bottom		58
+		face 58,67,69	; legs top			59
+		face 61,70,68	; feet bottom		60
+		face 61,60,69	; feet top			61
+	thatsall
+
+	vspolyz 2,<33,24,32>
+	vspolyz 3,<24,12,32>
+	ifhid 40
+		polyz <12,78,32>
+	ifnot
+		polyz <32,78,12>
+	ifend
+	moveto 81
+	zlineto 78
+	zlineto 83 
+	vspolyz 2,<32,24,33>
+	vspolyz 3,<32,12,24>	; left wing inside back
+	vspolyz 11,<17,28,13>
+	vspolyz 5,<16,23,33>
+	vspolyz 6,<23,24,33>
+	vspolyz 7,<22,23,16>
+	vspolyz 8,<17,22,16>
+	vspolyz 9,<30,22,17>
+	vspolyz 10,<28,30,17>
+	vspolyz 5,<33,23,16>
+	vspolyz 6,<33,24,23>
+	vspolyz 7,<16,23,22>
+	vspolyz 8,<16,22,17>
+	vspolyz 9,<17,22,30>
+	vspolyz 10,<17,30,28>
+	vspolyz 11,<13,28,17>	; left outer wing
+	vspolyz 14,<32,27,34>
+	vspolyz 15,<12,27,32>
+	moveto 82
+	zlineto 78
+	zlineto 15
+	vspolyz 14,<34,27,32>
+	vspolyz 15,<32,27,12>	; right wing inside back
+	vspolyz 23,<20,14,29>
+	vspolyz 17,<34,26,19>
+	vspolyz 18,<27,26,34>
+	vspolyz 19,<25,20,19>
+	vspolyz 20,<26,25,19>
+	vspolyz 21,<25,31,20>
+	vspolyz 22,<31,29,20>
+	vspolyz 17,<19,26,34>
+	vspolyz 18,<34,26,27>
+	vspolyz 19,<19,20,25>
+	vspolyz 20,<19,25,26>
+	vspolyz 21,<20,31,25>
+	vspolyz 22,<20,29,31>
+	vspolyz 23,<29,14,20>	; right outer wing
+	vspolyz 0,<16,33,11>
+	vspolyz 1,<33,32,11>
+	vspolyz 12,<34,19,11>
+	vspolyz 13,<32,34,11>	; under wing front
+	moveto 11
+	zlineto 78
+	zlineto 79
+	moveto 80
+	zlineto 78
+	moveto 16
+	zlineto 78
+	zlineto 19													; hang bar front
+	vspolyz 0,<11,33,16>
+	vspolyz 1,<11,32,33>
+	vspolyz 12,<11,19,34>
+	vspolyz 13,<11,34,32>	; over wing front
+	vspolyz 4,<73,74,63,54>
+	vspolyz 47,<53,62,74,73>
+	vspolyz 56,<76,73,54>
+	vspolyz 25,<73,76,50>
+	vspolyz 26,<46,50,76,53>
+	vspolyz 27,<45,46,53>
+	vspolyz 34,<53,73,45>
+	vspolyz 53,<50,45,73>
+	vspolyz 36,<49,50,42,41>
+	vspolyz 48,<37,38,46,45>			
+	vspolyz 51,<37,45,49,41>
+	vspolyz 52,<46,38,42,50>
+;	vpolyz 46,white,<38,37,41,42>
+	vspolyz 55,<77,63,74>
+	vspolyz 28,<77,74,52>
+	vspolyz 29,<77,52,48,62>
+	vspolyz 30,<62,48,47>
+	vspolyz 35,<74,62,47>
+	vspolyz 53,<47,52,74>
+	vspolyz 36,<52,51,43,44>
+	vspolyz 48,<47,48,40,39>
+	vspolyz 49,<40,48,52,44>
+	vspolyz 50,<47,39,43,51>
+;	vpolyz 46,white,<39,40,44,43>
+	ifvis 56
+		polyz <54,56,55,53>
+		polyz <58,57,55,56>
+	ifend
+	ifvis 55
+		polyz <65,63,62,64>
+		polyz <67,65,64,66>
+	ifend
+	vspolyz 32,<53,55,64,62>
+	vspolyz 33,<55,57,66,64>
+	vspolyz 31,<56,54,63,65>
+	vspolyz 57,<58,56,65,67>
+	moveto 54
+	zlineto 81
+	moveto 58
+	zlineto 83
+	moveto 63
+	zlineto 82
+	moveto 67
+	zlineto 15
+	vspolyz 58,<57,59,68,66>
+	vspolyz 59,<60,58,67,69>
+	vspolyz 61,<61,60,69,70>
+	vspolyz 60,<59,61,70,68>
+	ifvis 56
+		polyz <57,58,60,59>
+		polyz <59,60,61>
+	ifend
+	ifvis 55
+		polyz <69,67,66,68>
+		polyz <69,68,70>
+	ifend
+	moveto 79
+	zlineto 35
+	zlineto 36
+	zlineto 80
+
+	ifend
+		
+	return
+
+hanglide_sod	endp
+
+	db	30000 dup (?)
+

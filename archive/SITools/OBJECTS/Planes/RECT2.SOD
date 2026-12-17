@@ -1,0 +1,15 @@
+	objdef	rect2,8000,4000,9,0,rect2_coll
+
+rect2_sod	proc	near
+	return
+rect2_sod	endp
+
+
+rect2_coll	proc	near
+	c_ifincuboid -8000,8000,-4000,4000,0,0
+		c_collide
+	c_ifend
+	c_return
+rect2_coll	endp
+
+

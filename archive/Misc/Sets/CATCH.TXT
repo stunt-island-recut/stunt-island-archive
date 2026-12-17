@@ -1,0 +1,37 @@
+                                  CATCH
+
+The baddies are about ready to drop your buddy from their stolen 747 at 
+10000 feet, and he'll fall straight for a landing craft, which will blow 
+itself, yourself, and himself up if he hits! (You'll hear him scream!). 
+Your job: catch him on top of the nice soft balloon you're flying.
+
+The landing craft is moving at about 5 knots, and your friend is falling
+at 1000 mph -- due to special circumstances his speed is not increasing
+by the usual amount. Make your calculations accordingly: get your balloon
+right above the landing craft as he's about ready to explode himself and
+other innocents.
+
+While flying the balloon, you can monitor the 747 with CTRL-F3, and your
+buddy with CTRL-F4. Of course usual pilot's and spot views work, although
+there's no instrument panel on a balloon.
+
+How to fly the balloon:
+
+With either joystick or mouse, press button 1 and push forward to increase
+speed, pull back to decrease speed.
+With no button pushed, pull back to increase altitude, push forward to
+decrease altitude.
+Left and right turn as usual.
+
+If you haven't done this before:
+1. Be sure CATCH.SET is in your /SETS subdirectory.
+2. After entering Stunt Island, choose SET DESIGN and load CATCH.SET.
+3. FLY STUNT, Action, TAKE . . . . 
+4. If you like what you saw, save out the take (CATCH.TKE etc.) with
+PRINT FILM or THAT'S A WRAP.
+5. Just view the CATCH.TKE file in the theatre, or, if you're especially
+pleased with your flying prowess, EDIT it into a film.
+
+Jim Ross 70235,143
+
+

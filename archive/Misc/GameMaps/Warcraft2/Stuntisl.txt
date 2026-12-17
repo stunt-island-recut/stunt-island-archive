@@ -1,0 +1,18 @@
+Stuntisl.pud
+
+
+
+Percent Land:   35.44
+      Arable:   12.51
+   Mountains:   11.49
+     Forests:   2.08
+
+Available Gold: 1372500
+        Lumber: 34100
+           Oil: 1955000
+
+Player	Town	Army	Navy	Air	  AI
+Red	0	2	0	0	* Human
+Blue	0	2	0	0	  Sea Attack
+Yellow	1	11	0	0	* Rescue Passive
+Neutral	10	0	0	0	  Land Attack

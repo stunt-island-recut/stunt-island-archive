@@ -1,0 +1,1414 @@
+wcPRO files listing.  Date: 11/27/95  8:30am
+
+**** Customer Service Information
+
+93WDW.EXE     321K Info: Self-extracting Guide to Walt Disney World Theme park (Windows)
+ABOUT.TXT       4K INFO: Everything you could ever know about the Disney BBS.
+ALLFILES.ZIP   29K INFO: A complete listing of all files on this BBS.
+ANIMINFO.TXT    7K INFO: Animation organizations, schools, and workshops.
+BBSTIPS.TXT    23K INFO: BBSTIPS Information File for BBS related problems.
+DAS_SNDS.ZIP   89K SOUNDS: INS format sound effects for Disney Animation Studio
+DISFILMS.TXT   10K INFO: A listing of the 31 Animated features, and other info.
+DISICONS.ZIP   18K ICON LIBRARY: 92 Icons for various Disney/Buena Vista titles
+DISNEY95.ZIP  210K Disneyland Information Guide. Multi-media guide. (DOS BASED)
+GUIDE10.ZIP   892K The GEnie Guide to Walt Disney World (DOS) and $50 sign up credit!!
+SOUND.TXT       5K INFO: Sound Card Compatibility Issues with Disney Software.
+
+**** Product Information Files
+
+123S.TXT        3K PRODUCT INFORMATION: Mickey's 123's
+ABCS.TXT        3K PRODUCT INFORMATION: Mickey's ABC's
+ALADDIN.TXT     4K PRODUCT INFORMATION: Disney's Aladdin Print Kit
+BBPK.TXT        3K PRODUCT INFORMATION: Beauty & the Beast Print Kit
+C&S.TXT         4K PRODUCT INFORMATION: Mickey's Colors and Shapes
+COAST.TXT       3K PRODUCT INFORMATION: Coaster
+DAS.TXT         3K PRODUCT INFORMATION: Disney Animation Studio
+DTCSA.TXT       2K PRODUCT INFORMATION: Dick Tracy: The Crime-Solving Adventure
+DUCKTALE.TXT    2K PRODUCT INFORMATION: DuckTales: The Quest for Gold
+HEAVEN.TXT      3K PRODUCT INFORMATION: Heaven & Earth (Buena Vista Software)
+MCPM.TXT        2K PRODUCT INFORMATION: Mickey's Crossword Puzzle Maker
+MMC.TXT         3K PRODUCT INFORMATION: Mickey's Memory Challenge
+MMFTPK.TXT      3K PRODUCT INFORMATION: Mickey & Minnie's Fun Time Print Kit
+READER.TXT      4K PRODUCT INFORMATION: Follow The Reader
+ROCKET.TXT      2K PRODUCT INFORMATION: The Rocketeer
+SSCOMPAT.TXT   22K PRODUCT INFORMATION: Sound Source compatible titles list.
+SSOURCE.TXT     3K PRODUCT INFORMATION: The Disney Sound Source
+STUNTISL.TXT    4K PRODUCT INFORMATION: Stunt Island
+
+**** Patch Files & Upgrades
+
+AACFAQ.WRI     57K INFO: Aladdin Activity Center FREQUENTLY ASKED QUESTIONS (FAQ)
+DASWINUP.TXT    3K INFO: Upgrading to Animation Studio Windows Launchable.
+LKASBFAQ.WRI   35K INFO: Lion King Animated Storybook FREQUENTLY ASKED QUESTIONS (FAQ)
+LKPS13.TXT      1K Update info for Lion King Print Studio
+P1-123.EXE     62K PATCH: Mickey's 123's INSTALL.EXE AutoDetect Crash
+P1-ABC.EXE     62K PATCH: Mickey's ABC's INSTALL.EXE Autodetect Crash
+P1-BBPK.EXE   166K PATCH: Beauty & the Beast Print Kit - New Printer Drivers
+P1-C&S.EXE     62K PATCH: Mickey's Colors & Shapes INSTALL.EXE Autodetect Crash
+P1-DAS.EXE    330K PATCH: The Animation Studio 1.1 Patch - READ INFO FIRST!!!
+P1-FTR.EXE     61K PATCH: Follow The Reader INSTALL.EXE AutoDetect Crash
+P1-H&E.EXE     61K PATCH: Heaven & Earth INSTALL.EXE AutoDetect Crash
+P1-HRH.EXE    304K PATCH: Hare Raising Havoc - Sound Blaster MCV/Thunderboard
+P1-ROCK.EXE    55K PATCH: The Rocketeer - Sound Blaster MCV/Thunderboard
+P1-SI.EXE      61K PATCH: Stunt Island INSTALL.EXE AutoDetect Crash
+P2-123.EXE    749K PATCH: Mickey's 123's v1.5 Sound Blaster Patch
+P2-ABC.EXE    711K PATCH: Mickey's ABC's v1.5 Sound Blaster Patch
+P2-C&S.EXE    678K PATCH: Mickey's Colors & Shapes v1.5 Sound Blaster Patch
+P2-MJP.EXE    606K PATCH: Mickey's Jigsaw Puzzles v1.5 Sound Blaster Patch.
+P3-SI.EXE    1189K PATCH: Stunt Island Sound Blaster Patch          File 1 of 5
+P3-SI2.EXE    783K PATCH: Stunt Island Sound Blaster Patch          File 2 of 5
+P3-SI3.EXE    685K PATCH: Stunt Island Sound Blaster Patch          File 3 of 5
+P3-SI4.EXE   1158K PATCH: Stunt Island Sound Blaster Patch          File 4 of 5
+P3-SI5.EXE    375K PATCH: Stunt Island Sound Blaster Patch          File 5 of 5
+PB-FTR-A.EXE  771K PATCH: Follow The Reader v1.1 Sound Blaster Patch.    1 of 3
+PB-FTRB.EXE   748K PATCH: Follow The Reader v1.1 Sound Blaster Patch.    2 of 3
+PB-FTRC.EXE   734K PATCH: Follow The Reader v1.1 Sound Blaster Patch.    3 of 3
+README.TXT     21K PATCH INFORMATION: Sound Blaster Patch Upgrades. DOS programs only.
+SSUPGRDE.TXT    3K INFO: Information on getting the Sound Source Driver Disk
+WIN31DRV.ZIP   22K UPGRADE: The Sound Source Windows Sound Driver.
+WINLNCH.EXE   105K UPGRADE: Windows Launchers for Disney Software's (DOS) based Programs.
+
+**** Hints and Help Files
+
+ARACHINT.TXT    8K HINTS: Arachnophobia.
+ARACSAVE.EXE   14K HINTS: Arachnophobia. Start at the beginning of any town!
+COASTER.TXT    15K HINTS: Hints, Tips and Technical Info for COASTER!
+DAS_RMF.TXT    40K INFO: The Animation Studio. Text for booklet in latest vers.
+DTHINT.TXT      6K HINTS: Hints for Dick Tracy the Crime-Solving Adventure.
+DTSAV1.ZIP      3K HELP: Start Dick Tracy at the Big Boy Caprice level.
+HRHINTS.TXT    37K HINTS: Hare Raising Havoc. Detailed walkthrough for game.
+HRHINTS.ZIP    13K HINTS: Hare Raising Havoc. Detailed walkthrough for game.
+ROCKHINT.TXT    6K HINTS: The Rocketeer. Includes all passwords!
+SIUPDATE.ZIP   70K HINTS: Stunt Island Update.  11/10/93.
+WFRRHNT.TXT    12K HINTS: Who Framed Roger Rabbit hints for all CPU types.
+
+**** Helpful Utility Programs
+
+AREACODE.ZIP   94K A little program to find area codes, for Windows.
+ATSLOW3.EXE    19K UTILITY: Slow down fast processors for older programs.
+BEEP.EXE       26K UTILITY: PC Speaker Tool.  Please read INFO for details.
+BWAVE212.ZIP  311K UTILITY: The Bluewave Offline Mail Reader for .QWK mail.
+DPLAYV.ZIP     47K UTILITY: DPLAYVOC from Montelo Consulting - VOCs to Snd Srce
+DTA18E.ZIP    151K UTILITY: "Dave's .TGA Animation Program"  Makes TGA/FLI
+GRAFWK70.ZIP  523K UTILITY: Graphics Workshop v7.0 by Alchemy Mindworks. (DOS)
+GWSWIN11.EXE 1224K UTILITY: Graphics Workshop for Windows 1.1r by Alchemy Mindworks.
+HOWFAST.ZIP    52K UTILITY: HOWFAST v2.01 - System Speed Detection Tools
+IDCHIP.EXE     16K UTILITY: Will identify the Cirrus Logic chipset in your system.
+K5422-D2.ZIP  704K UTILITY: Cirrus Windows 3.1 drivers 1.43 for GD5422/GD5424 chipset.
+K5426-D2.ZIP  742K UTILITY: Cirrus Windows 3.1 drivers   1.43 for GD5426/GD5428 chipset.
+MSD201.ZIP    155K UTILITY: Microsoft Diagnostics v2.01
+NEKO103.ZIP    16K TOY: "Neko 1.03" A kitten chases your mouse cursor.
+OLX-TD.EXE    224K UTILITY: Off Line Express Test Drive.  .QWK Mail Reader!!
+PF271.ZIP      37K UTILITY: Port Finder 2.71.  Swap COM and LPT ports easily!
+PKAZIP.RUN     70K UTILITY: PKA-ZIP "zip" compression utility for AMIGA's.
+PKZ102-2.EXE  252K UTILITY: PKZIP/PKUNZIP for OS/2 systems.
+PKZ204G.EXE   198K UTILITY: PKZIP/PKUNZIP 2.04G, Latest version of ZIP tools.
+PLASMA.ZIP     54K TOY: "Plasma" A really trippy screen toy.
+QM45TD-1.EXE  325K COMMUNICATIONS: Qmodem 4.5 Test Drive.           File 1 of 2
+QM45TD-2.EXE  354K COMMUNICATIONS: Qmodem 4.5 Test Drive.           File 2 of 2
+QM46TD-1.EXE  377K COMMUNICATIONS: Qmodem 4.6 Test Drive.  File 1 of 2
+QM46TD-2.EXE  378K COMMUNICATIONS: Qmodem 4.6 Test Drive.  File 2 of 2
+QTW11.ZIP     319K QuickTime(TM) for Windows 1.1 runtime copy.
+RMORF.ZIP     289K UTILITY: "RMORF" Take 2 images and morp one into the other!
+SPEAK.EXE      22K UTILITY: Microsoft Windows 3.1 PC Speaker Driver. (Plays .WAV files)
+TCMV01.ZIP    109K UTILITY: The Configuration Manager v1.00B -McAfee Associates
+UUEXE515.ZIP   31K UTILITY: UUEncode/Decode. Binary to Text and back.  NOTES!!!
+VOC2WAV.EXE    50K UTILITY: Convert VOC files to WAV files for Windows!
+WAV2VOC.EXE    19K UTILITY: Convert WAV files to VOC files!
+WAV2VOC.ZIP    42K UTILITY: Conversion tools to make WAVs into VOCs and back.
+WC26TD-1.EXE  448K BBS: Wildcat BBS Software Test Drive v2.6.       File 1 of 2
+WC26TD-2.EXE  350K BBS: Wildcat BBS Software Test Drive v2.6.       File 2 of 2
+WINPOST.ZIP    72K UTILITY: Windows Post It Notes.  A great utility!
+WINZIP55.EXE  278K UTILITY: Windows "Drag and Drop" File compression/decompression.
+ZIPIT1.CPT    127K UTILITY: PKZIP/PKUNZIP for Macintosh systems.
+
+**** Disney Software Demos      IBM
+
+ALADDIN.ZIP   322K DEMO: Disney's Aladdin Print Kit
+BBPKDEMO.EXE  294K DEMO: Beauty & the Beast Print Kit.  IBM only - Self Extract
+D-COAST.EXE   921K DEMO: Coaster program (self-running / interactive) IBM only.
+DAS_DEMO.EXE  409K DEMO: Disney Animation Studio.  Self Extracting-IBM Only.
+FTR_DEMO.EXE 1376K DEMO: Follow The Reader. Complete Demo. IBM Only.
+
+**** Coaster Files              IBM
+
+100.TRA         1K COASTER: "100% Pure Drops" by Jason Wollenberg
+100A.TRA        1K COASTER: "100% Drops" by Jason Wollenberg
+ACCEL.TRA       1K COASTER: "ACCELORATOR" Just Track w/o Lifts by  Bill Fischer
+AHHH.TRA        1K COASTER: "Ahhhhhhh" by David Wilford.
+ALMOSTPR.TRA    1K COASTER: A track by Mike Overell.
+BARF.TRA        1K COASTER: "Barf-O-Rama" by William Nethery
+BARFARAM.TRA    1K COASTER: "Barf-A-Rama" by Scamp Ganter.
+BIGDIP.TRA      1K COASTER: "The Big Dipper" by Brian McClimans.
+BIGPLUNG.TRA    1K COASTER: "The BIG PLUNGE" BY: Joey Cooper "You get the hint."
+BORGNINE.TRA    1K COASTER: "The Ernest Borgnine"-Mammoth coaster by B. Johnson
+BORING.TRA      1K COASTER: "Boring" by David Larson.
+BTMRR2.ZIP      2K COASTER: "Big Thunder Mountain Railroad" by Michael LeBeau
+C-TRACKS.ZIP   14K COASTER: The 49 coolest tracks by Phil Lawrence
+CHRONIC.TRA     1K COASTER: "The Chronic" by Matthew Ziegler
+CLOUD.TRA       1K COASTER: "IT REALLY IS!" by: Joey Cooper
+COASTER.TRA     1K COASTER: "THATS THE NAME." BY: Joey Cooper
+COBRA.TRA       1K COASTER: "Cobra" by Jim Downes (Got a 95!!!>
+COLOSSUS.ZIP    1K COASTER: "The COLOSSUS" by Matthew Ziegler
+CONDOR.TRA      1K COASTER: "Condor" by Jeff Mezger
+COOKIES.TRA     1K COASTER: "Toss 'Yer Cookies" by Chris Todd
+CORKSCRW.TRA    1K COASTER: "Old Knotts Berry Farm Corkscrew" by Eric Ascheri
+CORLEONE.TRA    1K COASTER: "The Vito Corleone" by Greg Weinstein
+CRAZYMAZ.ZIP    1K COASTER: "Crazy Maze" by Glen Greenman.
+CRUSHER.TRA     1K COASTER: "Crusher" by David Larson.
+CRZE_ISL.TRA    1K COASTER: "Crazed Island East" By George Nareewong
+CSTTRK1.ZIP     3K COASTER: A selection of tracks by Steve Park.         1 of 6
+CSTTRK2.ZIP     3K COASTER: A selection of tracks by Steve Park.         2 of 6
+CSTTRK3.ZIP     3K COASTER: A selection of tracks by Steve Park.         3 of 6
+CSTTRK4.ZIP     4K COASTER: A selection of tracks by Steve Park.         4 of 6
+CSTTRK5.ZIP     4K COASTER: A selection of tracks by Steve Park.         5 of 6
+CSTTRK6.ZIP     5K COASTER: A selection of tracks by Steve Park.         6 of 6
+D2.TRA          1K COASTER: "weird coaster track" by Derek Campell
+DAIMOND.TRA     1K COASTER: "The Rich Daimond Track" By Steven Lomibao
+DANRA.TRA       1K COASTER: Unnanmed track by Daniel Leeder.
+DANTEINF.TRA    1K COASTER: "Dante's Inferno" by Matt Riedl.
+DEATH.ZIP       2K COASTER: Three Awsome Coasters by Rick Ulrich
+DEATHTOA.TRA    1K COASTER:"Death to All" by Derek Campbell
+DEJAVU.TRA      1K COASTER: "Deja Vu" by Mike Overell.
+DEMON-IL.TRA    1K COASTER: "Great America's Demon (Chicago)" by Kevin Steele
+DEMON2.TRA      1K COASTER: "Great America Demon 2" by Mike Overell.
+DEMONIC.TRA     1K COASTER: "THE DEMONIC FLIGHT" BY:Joey Cooper
+DESTR.TRA       1K COASTER: "Destroyer's Revenge" by John Keller
+DICIPLE.TRA     1K COASTER: "Disciple" by Robert Stawiarski
+DISABLER.TRA    1K COASTER: "Disabler" by Matthew Ziegler
+DRAGGG.ZIP      1K COASTER: "The Drag Racer" by Matthew Zeigler
+DRAGON.TRA      1K COASTER: "The Dragon"  by Jason Wollenberg
+DREAM.TRA       1K COASTER: "The Dream Maker" by Stu Krasna
+DREAMAKE.TRA    1K COASTER: "The Dream Maker" by David Larson.
+DROPPER.TRA     1K COASTER: "Dropper" By Chris Gegner
+DROPSTER.TRA    1K COASTER: "Original Coaster Track" by Eric Ascheri.
+FIRESKY2.TRA    1K COASTER: "Fire in the Sky" by Christine Bennett.
+FLIGHT13.TRA    1K COASTER: "Flight #13" by Matthew Ziegler.... Awesome!!!
+FLOYD1.TRA      1K COASTER: "Pink Floyd inspired" by William Nethery
+FLYER.TRA       1K COASTER: "THE HIGH FLYER" BY:Joey Cooper
+GA.TRA          1K COASTER: "Graceful Arcs" by Greg Weinstein
+GERMAN.TRA      1K COASTER: "First German Coaster" by Oliver Kropmanns
+GLIDER.TRA      1K COASTER:"THATS THE NAME, GLIDING IS IT'S GAME" By Joey Cooper
+GOFYGORE.TRA    1K COASTER: "Goofy Gore" by Peter Garabetian.
+GOOD.TRA        1K COASTER: "Nearly Perfect Track" by Mike Overell.
+GOOYBARF.TRA    1K COASTER: Un-named track by Jonathan Adams.
+GRAVITY.TRA     1K COASTER: "REALLY STICKS TO IT'S NAME." By Joey Cooper
+GRNBNDT.TRA     1K COASTER: "Green Bandit" by Peter Garabetian.
+GRNMNSTR.TRA    1K COASTER: "The Green Monster" by Mike Overell.
+HACKER.TRA      1K COASTER: "The Hacker" by Johnny Moreno.
+HAUNT.TRA       1K COASTER: "Haunted Mountain" by John Keller
+HURL.TRA        1K COASTER: "Superhurl" by Matthew Ziegler... Top Scoring!
+INFLU.TRA       1K COASTER: "UNDER THE INFLUENCE" BY:Joey Cooper
+IRONMAID.TRA    1K COASTER: "Iron Maiden" by Chris Kopacz
+JAMES.ZIP       2K COASTER: Five track assortment by James Slayton.
+KILLCOAS.ZIP    1K COASTER: Two Coasters by George Nareewong.  One got 84!!!!
+LAUNCH.TRA      1K COASTER: "Launchpad" by Matthew Ziegler
+LEGEND.TRA      1K COASTER: "Legend" by Scamp Ganter. Scored a PERFECT...100!!
+LOOPY.TRA       1K COASTER: "Loopy" by Mike Overell.
+MAGNM-OH.TRA    1K COASTER: "Cedar Points Magnum XL-200" by Kevin Steele
+MEGASHOK.TRA    1K COASTER: "MEGA-Shockwave" by Matt Muench.
+MEGAZOOM.TRA    1K COASTER:  "Mega Zoom" by Matt Riedl.
+MINDBEND.TRA    1K COASTER: "Mindbender" by David Larson.
+MINE.TRA        1K COASTER: "Mine Train at Six Flags over Mid America" Zeigler
+MIXEDUP.TRA     1K COASTER: "Mixed Up" by David Larson.
+MIXMASTE.ZIP    2K COASTER: "MixMaster" by Glen Greenman.
+MOMBASA.TRA     1K COASTER: "Mombasa" by Greg Weinstein
+MSTRBSTR.TRA    1K COASTER: "Master Blaster" by David Larson.
+MTHUNDER.TRA    1K COASTER: "MEGA THUNDER" by Michael Orchekowski
+NECKBREA.TRA    1K COASTER: "Neck Breaker" By Jason Wollenberg
+NEWSHOK.TRA     1K COASTER: "New Shockwave" by Matt Muench
+NIGHT.TRA       1K COASTER: "Nightmare" by Matthew Ziegler
+NINJA.TRA       1K COASTER: "NINJA from the Six Flags parks" by Matthew Zeigler
+NOLIFTS.ZIP     2K COASTER: "No Lifts" by Michael LeBeau
+NOUPSTOP.ZIP    2K COASTER: "No Upstops" by Glen Greenman.
+NOUPSTP2.TRA    1K COASTER: "No Upstops" by Glen Greenman.
+OCHORIOS.TRA    1K COASTER: "Ocho Rios - A Jamaican adventure" by G. Weinstein
+OVERDRIV.TRA    1K COASTER: "Overdrive" by Matt Muench
+PJREALRI.ZIP    3K COASTER: "Collection of Real World Coasters"
+PJTRA.ZIP       5K COASTER: A collection of Coasters By Patrick Jandorf
+POWER.TRA       1K COASTER: "Power House" by Arkadiy Shnayderman
+PYTHON.TRA      1K COASTER: "Python" by Bob Spencer.
+RAT2.TRA        1K COASTER: "Rat 2" by Scott Anderson
+RATRVNG.TRA     1K COASTER: "Rat Revenge" by Scott Anderson
+RAYROSE.ZIP     2K COASTER: A collection of Coasters by Ray Rose Jr.
+RIPSAW.TRA      1K COASTER: "Ripsaw" by Jeff Mezger. Got a 94!
+SATIN.TRA       1K COASTER: "Satin" by Matthew Horowitz
+SCREAMIN.TRA    1K COASTER: "Screamin" by Glen Greenman.
+SCREWY2.TRA     1K COASTER: "Screwey 2" by Mike Overell. Scored a 94!!!!!!!!
+SHOCKER.TRA     1K COASTER: "Shocker" by David Larson.
+SICK.TRA        1K COASTER: "Baarrf!!!" by Mary Overell.
+SIMPLY.TRA      1K COASTER: "Simply Perfect" by Mitch Goodman. Perfect Scores!
+SPECT.TRA       1K COASTER: "Spectacular" by Mary Overell.
+SPEED-TP.TRA    1K COASTER: "Speed Trap" by Matthew Zeigler
+SPINE.TRA       1K COASTER: "Spinesnapper" by Matthew Ziegler.
+STARTER.ZIP     2K COASTER: Starter Tracks for Coaster, can you finish them?
+STEELPH.TRA     1K COASTER: "Kennywood Steel Phantom" by Sara Hage
+STOMACH.TRA     1K COASTER: "Stomach Swirl" by Matthew Ziegler.
+STWISTER.TRA    1K COASTER: "Twister" by Stephen Wenzler.
+T2.TRA          1K COASTER: "Terminator 2" by William Nethery
+TERROR.ZIP      2K COASTER: "Terror on Tracks" by Matthew Zeigler
+TOPGUN.TRA      1K COASTER: "Top Gun" by Aron Graham got a 77 on his system.
+TRACKS.ZIP     17K COASTER: A selection of tracks by Eric Holtzman & friend.
+TRAKPAK1.ZIP    7K COASTER: A selection of tracks by Dan Benge.
+TRIGGER1.TRA    1K COASTER: "TRIGGER" By Chris Gegner
+TTN.TRA         1K COASTER: "Thread-A-Needle" By Stephen Wenzler
+TUSC.TRA        1K COASTER: "The Tusca-Loopa" by Greg Weinstein
+TWISTER.TRA     1K COASTER: "Twister" by Matthew Ziegler
+ULTIMATE.TRA    1K COASTER: "The Ultimate" by Matt Muench
+UNTIMAT.TRA     1K COASTER: A track by David Kane.
+UPST-REM.TRA    1K COASTER: "No Upstops" by Matthew Zeigler
+WINKIND.TRA     1K COASTER: by William Miller
+WLDCT-OH.TRA    1K COASTER: "Wildcat from Idora Park, Youngstown" by Sara Hage
+WRECK.TRA       1K COASTER: "WreckingBall" by Matthew Ziegler. Exhilarating!
+XLT.TRA         1K COASTER: "215 mph rollercoaster" by William Nethery
+YAHOO.TRA       1K COASTER: "Yahoo" by Peter Garabetian.
+
+**** Animation Studio Files     IBM
+
+AL1.ZIP        26K .SEC Animation. "Adventures of Alligabbit" by Andy Stewart.
+AL2.ZIP        36K .SEC Animation. "Al E. Gabbit #2" by Andy Stewart. w/Sound!
+ALIEN.CFT      35K .CFT Animation. "Alien Critter" by James Arnett.
+ANGLFISH.ZIP   77K .SEC Animation. "Angel Fish" by Pete Densmore of AOL.
+ARF.ZIP        98K .SEC Animation. "Abort, Retry, Fail" by Ed Baker
+BALL_PRO.ZIP   14K .SEC Animation. "A Ball" by Richard Detweiler.
+BARFBOY.ZIP    30K .SEC Animation. "Barfboy" by Troy Rodriguez.
+BEACH2.ZIP    488K .SEC Animation. "Beach" by Troy Rodriguez.
+BLIMP.ZIP     103K .CFC Animation. "Blimp" by Tony Siff. Use FLICK.EXE to view
+BLIND.ZIP     107K .SEC Animation. "Roller Blind" by Tammy Jackson.  Sound!
+BLOWDRYR.ZIP   17K .SEC Animation. "Blowdryer" by Michael Rusak.
+BONK.ZIP       70K .SEC Animation. "The Hungry Hunter" by Dave Adams.
+BOOGER.SEC    145K .SEC Animation. "Booger Hunting" by Sam Yousefian.
+BOUNCE.ZIP     19K .SEC Animation. "Bouncing Through A Hoop" by Michael Rusak.
+BUBBLE.ZIP     24K .SEC Animation. "Bubble" by Matthew Sparks.
+BUGGY.ZIP     252K .SEC Animation. "6 Layer Animation" by Darrin Howell
+BULLET.SEC     41K .SEC Animation. "Bullet" by George Fowler.
+BUNGEE.ZIP     20K .SEC Animation. "Bungee Jumper" by Tom Callen.
+BUTT-CAN.SEC  485K .SEC Animation. "Cigarette-Can" by Mickey Whidden.
+CALVIN2.ZIP   196K .SEC Animation. "Calvin" by Don Bedwell. Uses sound blaster.
+CANNON.ZIP     11K .SEC Animation. "Cannon" by Matthew Sparks.
+CASTLE1.ZIP    11K .SEC Animation. "A Castle" Version 1. By Disney SYSOP.
+CASTLE2.ZIP    87K .SEC Animation. "A Castle" Version 2. By Disney SYSOP.
+CATAPULT.SEC   66K .SEC Animation. "CATAPULT" by Matthew Sparks.
+CATDRMS.ZIP    53K .SEC Animation. "Dreams of a Housecat" By Joe Wolf.
+CATWALK.ZIP   251K .SEC Animation. "Catwalk" by Tim Benham.  Contest Winner.
+CHASE2.ZIP      8K .SEC Animation. "Chase" by Mike Olenick.
+CLARENC1.ZIP    9K .SEC Animation. "Robocop - Clarence" by Joey Goss
+CLARENCE.ZIP    7K .SEC Anim. "Robocop/Clarence - Guns,Guns,Guns!" by Joey Goss
+CLINT.ZIP      31K .SEC Animation. "Clint Westwood" by Troy Rodriguez.
+CLINT2.ZIP     67K .SEC Animation. "Clint Westwood - Part 2" by Troy Rodriguez.
+CODY2A.ZIP     58K .SEC Preview. "Commander Cody" (download me first)
+CODY2B.ZIP    546K .SEC Animation. "Commander Cody" by Carl and Hans Raillard.
+COS.ZIP        26K .SEC Animation. "Cos" by Rachel Fjelldal.
+COUCHMAN.CFC    6K .CFC Animation "Couchman" by Daniel Kelley
+CRASH.ZIP      23K .SEC Animation. "Robot Crash" by Mike Olenick.
+CUBBY.ZIP     234K .SEC Animation. "Cubby Gets Away" by Carl & Hans Raillard.
+DANCE.ZIP      57K .SEC Animation. "Grateful Dead 1" by M.E. Carver.
+DASSNDS.ZIP   414K SOUNDS: Additional sound effects for Disney Animation Studio
+DIL&DEL.ZIP   225K .SEC Animation. "Dilbert & Delray" by Tracy Sabin.
+DINGBAT.ZIP    52K .SEC Animation. "Flying Bat" by Troy Rodriguez.
+DOCTOR.ZIP     70K .SEC Animation. "The Doctor" by Steven Mussey, M.D.
+DODGER1.SEC    48K .SEC Animation. "Dodger The Dog" by Derek Warner.
+DOG.SEC       124K .SEC Animation. "Dog Lick" by Sam Yousefian.
+DOGGONE.ZIP    31K .SEC Animation. "Doggone Dog" by Tom Callen.
+DONALDBW.ZIP  146K .SEC Animation. "Donald - B/W" from DAS Demo Reel.
+DONALDC.ZIP   294K .SEC Animation. "Donald" from DAS Demo Reel.  Read INFO!!!
+DOODLE.ZIP     11K .SEC Animation. "Little doodle man that falls apart"
+DRAGON.ZIP     38K .SEC Animation. "Friendly Dragon" by Michael Rusak.
+DRAGON2.ZIP    76K .SEC Animation. "Fire Breathing Dragon" By Sam Yousefian
+DRUGS.ZIP      41K .SEC Animation. "The Effects of Drugs" by Mickey Whidden.
+DSOTMA.ZIP     19K .SEC Animation. "Pink Floyd Album Cover" by J.D. Patterson
+EARS.ZIP       29K .SEC Animation. "Intelligence Falls on Deaf Ears" by Tamara.
+ED209.ZIP      13K .SEC Animation. "Robocop ED209" by Joey Goss
+ED2092.ZIP     44K .SEC Animation. "Robocop ED209 - Freeze" by Joey Goss
+EDDIE.ZIP      81K .SEC Animation. "Eddie's back!" by Ed Baker.
+ELECTRIC.ZIP   36K .SEC Animation. "Electric Shock" by Troy Rodriguez of AOL.
+ELMO-C-S.ZIP  983K .SEC Animation. "Elmo Goes Cruzin' II"  by Mickey Whidden.
+ELMO.ZIP      233K .SEC Animation. "Elmo Goes Cruzin'" by Mickey Whidden.
+ETCHING.ZIP    13K .SEC Animation. "Etching" by Jimmie R. Vestal.
+EXERCISE.SEC  220K .SEC Animation. "Boy doing PUSHUPS!" by Tom Goss.
+EXPO.ZIP       11K UTILITY: EXPO v1.0,  Add/replace exposure sheet to any Cfast
+EXPO2.ZIP      11K UTILITY: EXPO v2.0,  Add/replace exposure sheet to any CFast
+FACE.ZIP       51K .SEC Animation. "Everyone's Inner Being" by Troy Rodriguez.
+FALLING.CFT    76K .CFT Anim. "Can People fall faster than Rocks"- D. Andrecht
+FISH.ZIP       96K .SEC Animation. "Fish Eating Fish" by Sam Yousefian
+FLICK.ZIP      50K UTILITY: FLICK.EXE - DAS Animations player. PIF/ICO Included
+FRISBEE.ZIP    67K .SEC Animation. "Frisbee" by Ed Baker.
+FRISKY.ZIP    126K .SEC Animation. "Frisky Frolic" by Sharon G. Cox
+FROG.ZIP       32K .SEC Animation. "The Frog" by Tammy Jackson.
+FROG1.ZIP      22K .SEC Animation. "Frog Eating Flies" by Troy Rodriguez.
+FROG2.ZIP       9K .SEC Animation. "Frog & Fly" by Troy Rodriguez of AOL.
+GATYVOLC.ZIP  290K .SEC Animation. "Gaty and the Volcano" by Hans Raillard
+GOLF.EXE       61K .SEC Animation. "Golf Ball" by Tom Goss
+GOOBSY.ZIP     24K .SEC Animation. "Goobsy--The Soda Drinkin' Bug" by M. Rusak
+GREAT.ZIP     137K .SEC Animation "Great Moments In Cartoon Hist" -Don Bedwell
+HALFWATT.SEC   24K .SEC Animation. "Halfwatt" by Carl A. Herrmann.
+HALOWEEN.ZIP   31K .SEC Animation. "Happy Halloween!" by Adrian Hammers.
+HATRICK.ZIP    52K .SEC Animation. "The Old Hat Trick" by T.K. Moore
+HICCUP.CFC    215K .CFC Animation. "Hiccup" by Charles Engelhard
+HIPPIE.ZIP     34K .SEC Animation. "Obscure Hippie Joke" by Tamara Hedstrom.
+HOMBORG.ZIP    58K .SEC Animation. "STTNG: Homer of Borg" by Don Bedwell
+HOTDOG.SEC    186K .SEC Animation. "Hot Dog" by Sam Yousefian.
+HUMANCB.ZIP     8K .SEC Animation. "Human Cannonball" by Ed Baker.
+IADN.ZIP       79K .SEC Animation. "Into a Dark Night" by David Nicolosi.
+ILLUMN8.SEC    26K .SEC Animation. "Medieval Illumination" by Matthew Sparks.
+IMPASTAB.ZIP  144K .SEC Animation. "It's Impastable" by Carla Stampora-Kuntz
+INTRO.ZIP     158K .SEC Animation. "Intro" by Michael Hedstrom.
+JAPN.SEC       30K .SEC Animation. "Japanese Style Animation" by Adam Hunter
+JBASS.SEC      64K .SEC Animation. "Adventures of Jack Bass" by Joe wolf
+JUMP.SEC       15K .SEC Animation. "Jump" by George Fowler.
+JUMPER.ZIP     75K .SEC Animation. "Jumper" by Ed Baker.  Eddie Lives!
+KABOOM.SEC     59K .SEC Animation. "Exploding Dynamite" by Darrin Howell.
+LEE.ZIP      1407K .CFC Animation. "Bruce Lee" By Wayne Poe
+LENSATOM.ZIP   21K .SEC Animation. "New Clear Daze" by Leonard D'Ambrosio.
+LIFE.ZIP       27K .SEC Animation. "The Life of the Party" by Michael Hedstrom.
+LILBUD3.SEC    27K .SEC Animation. "Frontal View Walk Cycle" by Carl Herrmann.
+LOONY.EXE      37K .SEC Animation. "Monster w/ Ring In Nose" by Joey Goss.
+LOSEDOS2.ZIP   54K .SEC Animation. "LoseDOS - Part 2" by Troy Rodriguez.
+LOSER1.ZIP     69K .SEC Animation. "The Loser" by Troy Rodriguez.
+LOSER2.ZIP     64K .SEC Animation. "Loser Starting His Car" by Troy Rodriguez.
+LOSER3.ZIP    107K .SEC Animation. "The Loser, Part 3" by Troy Rodriguez.
+MADLAB.ZIP     83K .SEC Animation. "Mad Scientist's Lab" by Ed Baker.
+MADSYSOP.ZIP   70K .SEC Animation. "Disney SYSOP" by Ed Baker.
+MAO&G1.ZIP    261K .SEC Animation. "Mao & Ghandi" by Sam Yousefian.
+MAO&G2.ZIP    217K .SEC Animation. "Mao's Revenge" by Sam Yousefian.  1 of 2
+MAO&G2S.ZIP   244K .SEC Animation. "Mao's Revenge" by Sam Yousefian. Sound 2/2.
+MIKE1.ZIP      38K .SEC Animation. "Mike" by Michael Rusak.
+MIPIKE2.ZIP   122K .SEC Animation. "Canadian Fishing Trip" by Joe Wolf.
+MOONFALL.ZIP  153K .SEC Animation. "Moonfall" by Disney SYSOP.
+MOUSE.ZIP     141K .SEC Animation. "Screaming Mouse" by an unknown artist.
+MOUSEFIN.ZIP   17K .SEC Animation. "Mouse Eating Cheese" by Mike Olenick.
+NEWTON.ZIP    105K .SEC Animation. "For Best Results..." by John Prusinski.
+OLDLADY.ZIP   141K .SEC Animation. "Old Lady" by Sam Yousefian.  See INFO!!
+OPTOMAN.ZIP    16K .SEC Animation. "The Monoptic Menace!" by R.S. Moore
+OVERLAYS.ZIP  217K .SEC Animation. "Six Overlay 3-D Effect" by Sam Yousefian
+OVLAY100.ZIP   81K UTILITY: Overlay Utility For Multiple .LBM Files.
+PHONETAP.ZIP   13K .SEC Animation. "Phonetap" by Mark Ellis.
+PINGPONG.ZIP    9K .SEC Animation. "Pingpong" by Jordan Wyatt
+PINKRTON.SEC   43K .SEC Animation. "Pinkerton Logos" by Matthew Sparks.
+PLANE.ZIP     136K .SEC Animation. "Multiplane Camera Example" by S. Yousefian.
+PLANET.ZIP     49K .SEC Animation. "Planetary Voyage" by Tamara Liden-Hedstrom.
+PROGRAM.ZIP    14K .SEC Animation. "Program Yourself" by Tamara Hedstrom.
+PUMPINGR.ZIP   28K .SEC Animation. "Pumping Rubber" by Judy Rodriguez.
+RIFLEMAN.ZIP   62K .SEC Animation. "The Rifleman" by Ed Baker.
+ROBOCOP1.ZIP   23K .SEC Animation. "Robocop - Dead or Alive" by Joey Goss
+ROBOCOP2.ZIP   29K .SEC Animation. "Robocop - Think it over creep" by Joey Goss
+ROBOCOP3.ZIP   11K .SEC Animation. "Robocop - Thank you..cooperation" - J. Goss
+ROBOCOP4.SEC   40K .SEC Animation. "RoboCop 4" by Tom Goss.
+ROBOCOP4.ZIP   15K .SEC Animation. "Robocop - Thank you..not Smoking" J. Goss
+ROBOCOP5.ZIP   17K .SEC Animation. "Robocop - No loitering!"  by Joey Goss
+ROBOCOP6.ZIP   27K .SEC Animation. "Robocop - Still Scanning 3"  by Joey Goss
+ROCKER.SEC     76K .SEC Animation. "Punk Rocker" by Sam Yousefian.
+ROOM.SEC       44K .SEC Animation. "Ancient Proverb" by Tamara Hedstrom
+RUBBRBND.ZIP    5K .SEC Animation. "Rubberband" by Michael Rusak.
+SANTA.ZIP      63K .SEC Animation. "Santa Claus" by Ed Baker. 640x350VGA/Sound!
+SHEEP.ZIP      37K .SEC Animation. "Bouncing Sheep" by Tammy Jackson.
+SHEIK.ZIP      44K .SEC Animation. "A Not-So-Bold Desert Rider" by
+SHEIK2.ZIP     14K .SEC Animation. "Sheik 2 - The Sequel" by Michael Hedstrom.
+SHIP.ZIP      416K .SEC Animation. "The Ship, The Moon, The Storm & The Sea"
+SLO-MO.ZIP     14K .SEC Animation. "Slo Motion with Fast-food" by Hans Raillard
+SNAPPY.ZIP    223K .SEC Animation. "Snappy - The Movie" by Steven Stanchfield.
+SNOWMAN.ZIP    61K .SEC Animation "Snowman Sneeze" by Don Bedwell.
+SOAR1.ZIP      59K .SEC Animation. "Hot Air Balloon Ride" by Billy Paul.
+SOSCARED.ZIP  121K .SEC Animation. "Oh, I'm so-o scared." by Hans Raillard.
+SOUP.ZIP       33K .FLI Animation "Soup Suprise"(in 3D) By Tim Edmonds
+STEAL.ZIP      29K .SEC Animation. "Grateful Dead 2" by M.E. Carver.
+STOOGES.ZIP    12K .SEC Animation. "The 3 Stooges" by Tamara Liden-Hedstrom.
+STRONG1.EXE   115K .SEC Animation. "Push Ups" by Joey Goss.
+STRONG2.EXE    24K .SEC Animation. "More Pushups" by Joey Goss.
+SUNSTEAL.ZIP    9K .SEC Animation. "Sun Stealer" by M.E. Carver.
+SUPERCAN.ZIP  270K .SEC Animation. "SuperCAN" by Sam Yousefian.
+SWAN.ZIP      333K .SEC Animation. "Swan" by Frank Kocourek. Contest Winner!
+TANKP.SEC     513K .SEC Animation. "Tank Police" by Joey Goss.
+TARGETP2.EXE   45K .SEC Animation. "Bow & Arrow Target Practice" by Joey Goss.
+TEETER.ZIP     20K .SEC Animation. "Teeter-Totter" by Darrin Howell.
+THEBIRD.ZIP    79K .SEC Animation. "The Bird" by Mike Yasko.
+THEFLY.EXE     30K .SEC Animation. "Fly On A Man's Nose" by Joey Goss.
+THETOPS.ZIP    28K .SEC Animation. "The Spinning Tops" by Sherrye Zimmerman.
+TIPS.ZIP       37K .SEC Animation. "He Only Takes Tips" by Michael Hedstrom.
+TOMSERVO.ZIP   25K .SEC Animation. "Tom Servo Baseball" by Tamara Hedstrom.
+TUBES.ZIP       8K .SEC Animation. "Tubes" by Michael Hedstrom
+TURTLE4.SEC   567K .SEC Animation. "Teenage NM Turtles" by Joey Goss
+TURTLE5.SEC    21K .SEC Animation. "Teenage MN Turtle2" by Joey Goss
+TV.ZIP         44K .SEC Animation. "Disgruntled TV Viewer" by Tom Callen.
+UFO.ZIP        47K .SEC Animation. "UFO: Scrolling Backgrounds" by Disney SYSOP
+USER.ZIP       79K .SEC Animation. "User Friendly....NOT!!" by Sam Yousefian
+VAMPTOON.ZIP   98K .CFC Animation "Vamptoon" By Wayne Poe
+VENUS.ZIP      22K .SEC Animation. "Venus Flytrap" by Reichart Von Wolfshield.
+VOLCANO.ZIP    27K .CFC Animation. "Volcano Explosion" by Tony Siff.
+WALKER.SEC     25K .SEC Animation. "Walker" by Carl A. Herrmann.
+WINDS.ZIP      29K .SEC Animation. "Wind Surfer" by Tom Callen.
+WOLF.ZIP       36K .SEC animation. "Howling Wolf" by Troy Rodriguez.
+YINYANG.ZIP    24K .SEC Animation. "Yin and Yang" by Adrian Hammers.
+YOYO.ZIP      107K .SEC Animation. "Bad YoYoer" by Troy Rodriguez.
+
+**** Animation Studio Files   AMIGA
+
+BALL_PRA.ZIP   15K AMIGA Animation. "A Ball" by Richard Detweiler.
+BONK_COL.ZIP  289K AMIGA Animation. "Bonk the Caveman" by Dave Adams. COLOR!
+BWDON.ARC     208K AMIGA Animation.  Donald Duck Demo in Black & White.
+CFH1.ZIP      345K AMIGA Animation. "A Cry For Help" by J.P. Beaulieu.
+COSMO.ZIP     497K AMIGA Animation. "Cosmo" by Keith Egan. ANIM Format.
+DONALD.ARC    412K AMIGA Animation. Donald Duck Demo in Color.
+FLICK_AM.ZIP   19K UTILITY: FLICK Animation Player for AMIGA DAS Animations.
+MUSSEY1.ZIP   380K AMIGA Animation. "A Day In The Office" by Steven Mussey.
+OJ_A.ZIP      367K AMIGA Animation. "Breakfast With O.J." by Gary Wendell.
+SKATERS.ZIP   177K AMIGA Animation. "Streetskaters" by Bob Biestek.
+SMOKEY.ZIP    337K AMIGA Animation. "Smokey The Bear" by Bob Svihovec.
+
+**** Stunt Island Films         IBM
+
+001.FLM       111K .FLM File. "Clash of the Sabre" by George Dean.
+2000AD.ZIP     84K .FLM File. "2000 AD" by Yen Chen.
+AFS.FLM        46K .FLM file. "Adventures of Frank & Scott" by James Slayton.
+AIRHEAD.ZIP   107K .FLM/.ALL Files. "Airhead Films Logo" by David Southwood.
+AIRPORT.ZIP   151K .FLM/.ALL Files. "Airport Mishap" by Danny Rosenbaum.
+AIRSALL.ZIP   276K .FLM/.ALL Files. "F-18 Airshow" by Brian Lawler.
+AIRSFLM.ZIP    43K .FLM File. "F-18 Airshow" by Brian Lawler
+AIRWAR.ZIP    206K .FLM File. "Air War" by Shogo Iwai.
+APERNSTY.ZIP  903K .FLM/.ALL Files. "Pterodactylmen of Pern" by Edward Reno.
+APES.ZIP      240K .FLM File. "Apes" by Wayne Poe.
+APESALL.ZIP   236K 241K .FLM/.ALL ".all file for apes.zip"
+APPROACH.ZIP  324K .FLM/.ALL Files. "Final Approach" by Gene Davis.
+AQUA_JET.ZIP   15K .FLM/.SET Files. "Aquaduct Jet Chase" by Jeremy Reaban.
+ARMYATTK.ZIP   87K .FLM/.ALL files. "Army Attack" by Paul Underwood.
+ATA.ZIP        25K .FLM File. "ATA" by Shogo Iwai.
+ATTACK.ZIP    272K .FLM/.ALL Files. "P-38 Attack" by Eric Moody.
+AUTOMATE.ZIP    9K INFO: .TKE\.SET files. Tutorial on automated props.
+BACKSTB1.ZIP  247K .FLM File. "Back Stab" by Lance Micklus.  20 minute movie!
+BACKSTB2.ZIP  924K .ALL File. "Back Stab" by Lance Micklus. (for BACKSTB1.ZIP)
+BADLAND.ZIP    42K .FLM File. "No Place To Land" by Ikbal Bliss
+BALANCE.ZIP   209K .FLM/.ALL Files. "Balance" by Rafael Tiffany.
+BALOON-A.ZIP  342K .FLM/.ALL/.SET Files. "WWI Ballon Buster" by Edward Reno.
+BALOON-F.ZIP  124K .FLM/.SET Files. "WWI Ballon Buster" by Edward Reno.
+BANDIT.ZIP     24K .FLM File. "Highway Bandit" by Ikbal Bliss.
+BANK.ZIP       13K .FLM File "Film of Bank Robbery" By Patrick Hartman
+BARN.ZIP      101K .FLM/.ALL Files. "Barnyard" by Danny Rosenbaum.
+BATHROOM.FLM   13K .FLM File. "When You Gotta Go..." by Patrick Di Panni.
+BATTLE.FLM     79K .FLM File. "Attack on a fleet of P38s" by Seth Norman
+BEAR.ZIP       57K .FLM File. "Tupolev Bombing Run" by James Frymire.
+BEARSALL.ZIP 1202K .ALL File. "Dances With Bears" by Shawn Jipp. File 2 of 2.
+BEARSFLM.ZIP  160K .FLM/.SET Files. "Dances With Bears" by Shawn Jipp.  1 of 2.
+BEAR_SET.ZIP    2K .SET File. "P-51 Shooting Down Two Bears" By Kurt Frymire.
+BHCHASE.ZIP    54K .FLM File. "Blackhawk Chase" by Joshua Rothman.
+BIGFOOT.ZIP     4K .FLM File. "Bigfoot" by Craig Weinman.
+BIGMAN.ZIP    205K .FLM File "The Bigman" by Steve St.John
+BILLY1.ZIP    105K .FLM/.ALL Files. "Billy Bulldozer" by Dan Schwemlein.
+BLOODY.ZIP     48K .FLM File. "Messy Escape from Alcatraz" by Barry Johnson.
+BOMBCITY.ZIP   14K .FLM File. "Terrorist Bombing" by Axel Guiloff.
+BOMBING.ZIP    23K .FLM/.SET Files. "Bombing Tutorial" by Dave & Leonard
+BOMBRUN.ZIP   229K .FLM File. "Bombing Run Tutorial" by Rafael Tiffany.
+BOMRUN.ZIP    441K .FLM/.ALL Files. "Way Cool A-10 Mission" by Pete Paglia.
+BOMRUN1.ZIP    87K .FLM File. "Bombing Run" by Pete Paglia.
+BONDO.ZIP     262K .FLM File. "Jimmy Bondo" by George White.
+BRNSTRM.ZIP   225K .FLM/.ALL/.SET Files. "Barnstormers" by Michael Brunk.
+BRNTRI.ZIP     91K .FLM/.ALL/.SET Files. "Barn To the Future" by Phil "BW" Camp
+BUSDRIVR.ZIP   90K .FLM/.ALL Files. "Insane Bus Driver" by Lance Micklus.
+BUSMAN.ZIP     30K .FLM File. "Bus Man" by Max Shantar.
+BUSMAN2.ZIP    24K .FLM/.SET Files. "The Return of Busman" by Evan Thompson
+BUSMAN3.ZIP    85K .FLM/.SET Files. "Busman is back again" by Steven Whitacre
+CAN.ZIP       144K .FLM/.ALL File. "F18A Canyon Flying" by Marc Sipe.
+CARRIER.FLM    45K .FLM File. "F-18 Hornet Carrier Landing" by Adam Soloway
+CARRIER.ZIP    27K .FLM File. "Carrier" by Kurt Frymire.
+CATCH.ZIP      16K .FLM/.SET Files. "Catch That Guy" by Jim "Jimbo" Ross.
+CHASE.ZIP     188K .FLM File. "The Chase" by Larry Schneider.
+CNTRSTRK.ZIP  141K .FLM File. "COUNTERSTRIKE" by Brian Key
+COLISEUM.ZIP  261K .FLM/.SET/.TKE Files. "Save the Coliseum" by Scott Stephens
+COLLECTN.ZIP  124K .FLM File. "The Kurt Frymire Collection" by Kurt Frymire.
+COLLISN.FLM    14K .FLM File. "Airliner Collision at LAX" by James Slayton.
+COPTER.ZIP     74K .FLM/.ALL Files. "A Helicopter Landing" by J.D. Bamboo.
+CORSAIR.FLM    17K .FLM File. "Corsair Carrier Takeoff" by Tim Edmonds
+COW.ZIP        87K .FLM File "One Angry Cow" by Brad Simpson - Great Film
+COWS.ZIP       31K .FLM File. "Cows" by Randy Lockwood.
+COWSRVNG.ZIP  101K .FLM File. "A cow's revenge...." by Dave Hansen.
+DAGS09.ZIP    268K .FLM/.ALL File. "The Last Warbird" by Dave Goodwin.
+DC10.ZIP      299K .FLM/.ALL Files. "Disaster on Flight 289" by J.D. Bamboo.
+DEMO01.ZIP     66K .FLM File. "UFO Demo" by Unknown.  Text is in German.
+DESPERAT.ZIP 1103K .FLM/.SMP Files. A film by Barry Johnson.
+DESTR.ZIP      19K .FLM File. "Destruction On The Bridge" by Jeff Haas.
+DHIWAY.ZIP    169K .FLM/.ALL File. "The Highway" Stunt Island Film, Dig. Vers.
+DING.ZIP      433K .FLM/.ALL Files. "Dingead and Dollface" by Bob Dence.
+DING2.ZIP     885K .FLM/.ALL Files. "Dinghead and Dollface II" by Bob Dence.
+DING3.ZIP     447K .FLM/.ALL Files. "Dinghead and Dollface III" by Bob Dence.
+DINTRO.ZIP    353K .FLM/.ALL Files. "Stunt Island Intro"  Digital Music Version
+DOGFITE.ZIP    36K .FLM File. "F-18/Mig-29 Dogfight" by Kurt Frymire.
+DPLANES.ZIP   382K .FLM/.ALL Files. "The Planes" Digital Music Version.
+DRIVING.ZIP    25K .FLM/.SET Files. "Making Cars Turn Corners" Tutorial by Dave
+DRUGALL.ZIP   286K .FLM/.ALL/.SET Files. "Drug Wars" by Brain Lawler.
+DRUGSET.ZIP    47K .FLM/.SET Files. "Drug Wars" by Brian Lawler.
+DUCKHUNT.ZIP  120K .FLM File. "Duck Hunting Trip" by Mike Cornelius.
+EAGLE.ZIP     193K .FLM File. "Eagle" by Charles Hamilton
+ELECTRO.ZIP   199K .FLM File. "Electro Man" by Ikbal Bliss (12+ minute film)
+ESCAPE.ZIP     15K .FLM File. "The Escape" by Chris Brook.
+ESCDTH.ZIP     56K .FLM File. "Escape from Death" by Greg McLeod & Mark O'Byrne
+F15.ZIP       321K .FLM/.ALL Files. "F-15 EAGLE" by Steve Brundler.
+F162.ZIP      237K .FLM/.ALL Files. "F16" by Axel Guiloff.
+FIELD.ZIP       9K .FLM File. "The Bad Field Trip" by Craig Weinman
+FIGHT.ZIP     116K .FLM File. "Billy vs Jeff" by Billy Benson.  9 minutes!
+FILMS.ZIP      90K .FLM File. "Ghost of a Warbird" by Bill Lock.
+FIND&HIT.ZIP   12K .FLM/.SET Files. "Tutorial #5: Intercept & Collide"
+FISHTRIP.ZIP   29K .FLM File. "A Fishing Trip" by Mike Cornelius.
+FLYARCH.ZIP   143K .FLM/.ALL Files. "A Short Film" by Myles Villoria.
+FLYBY.ZIP      27K .FLM/.SET Files. "Flyby" by Eric Moody.
+FLYTHRU.ZIP    15K .FLM/.SET/.TKE Files. "Stunt Island Film" by Brad Elliot.
+FREEWAY.ZIP    79K .FLM/.ALL Files. "Wrong Place, Wrong Time" by J.D. Bamboo.
+FUGITIVE.FLM   93K .FLM File. "Man Escaping Alcatraz" by David Chung.
+FUTURE.ZIP     23K .FLM/.SET Files. "Back To The Future" by Larry Schneider.
+HAHA.ZIP      207K .FLM/.ALL Files. "Horsing Around" by TTMY.
+HANG.ZIP       10K .FLM File "Hang gliding on STUNT ISLAND By Tim Edmonds
+HANGIN.ZIP    362K .FLM/.ALL Files. "Hang In There" by Chris McNulty.
+HAUNTED.ZIP    19K .FLM/.SET files. "Nightmare on Stunt Island" by Tim Edmonds
+HAWK.ZIP       31K .FLM File. "Hawk Destroys Football Field" by Bryce Penberthy
+HELPCK.ZIP      3K .SET File. "Get The Towel Stunt" by Jim Ross.
+HENGE.FLM      14K .FLM File. "No Name Suplied" FROM JOE PENA PRODUCTIONS
+INCOMMIN.ZIP  537K .FLM/.ALL Files. "Incomming" by Tom Minton.
+INSANE.ZIP    146K .FLM/.ALL Files. "The Insane Cameraman" by Bryce Penberthy.
+INSANEFL.ZIP   27K .FLM File. "The Insane Cameraman" by Bryce Penberthy
+INSURE1.ZIP   242K .FLM/.ALL files.  "Insurance Commercial #1" by D. Southwood
+INSURE2.ZIP   178K .FLM/.ALL Files.  "Insurance Commercial #2 by D. Southwood.
+INTRO.FLM       5K .FLM File. "My intro for Stunt Island!!" by Wizard.
+JASON.FLM      90K .FLM File. "Barnstorming" by Tim Edmond's son!
+JEEPFALL.ZIP   33K .FLM File. "Hit the Jeep" by Barry Johnson.
+JOYRIDE1.ZIP   50K .FLM File. "Joyride" by Kevin Day & Jeff Rahn.  1 of 2
+JOYRIDE2.ZIP  296K .ALL File. "Joyride" by Kevin Day & Jeff Rahn.  2 of 2
+JURASIC1.ZIP   29K .FLM File. "Jurassic Park II-preview" by Mark O'Byrne.  1of2
+JURASIC2.ZIP  348K .ALL File. "Jurassic Park II-Preview" by Mark O'Byrne.  2of2
+LAND.ZIP        2K .SET File. "Landing on the Yorktown" by Kurt Frymire.
+LAXCRACH.ZIP   21K .FLM File. "LAX Crash" by Unknown.
+LEAP.ZIP      148K .FLM/.ALL Files. "Leap of Faith" by Michael Brunk.
+LIBERTY.ZIP    49K .FLM File. "Liberty" by Barry Johnson.
+LIMITS.ZIP     21K .FLM File. "Limitations" by Ikbal Bliss.
+MACIDENT.ZIP    7K .FLM File. "The Missile Accident" by David Chrismas.
+MAXX1.ZIP     562K .FLM/.ALL Files. "Meet Maxx Stunt" by Courtney Jackson.
+MICROSFT.ZIP  112K .FLM File. "MicroSoft Takes Over The World" by Quarex Osis
+MIGDEATH.ZIP  127K Mig Death! A FLM for Stunt Island about a MIG29 and an F18. My 1st FLM
+MISSION.ZIP   120K .FLM File. "This Mission" by Michael Bay
+MISSLE1.ZIP    11K .FLM File. "A Missile Test" by David Chrismas.
+MOTOR1.ZIP    175K .FLM/.ALL Files. "Motor Stunt #1" by Rafael Tiffany.
+MOVIE.FLM      16K .FLM File. "Cafe crash" by Seth Norman.
+MOVIE.ZIP      98K .FLM File. "The UFO" by Yen Chen.
+PARAES.ZIP     31K .FLM File. "Parachute Escape" by Paul Rydell/Tom Scharfeld.
+PEARL.ZIP     676K .FLM/.ALL File: "Pearl Harbor" by Don Cameron
+PETRO.ZIP     114K .FLM File. "Ze Petrol Intercept" By Tom Minton
+PHALYNX.ZIP     7K .FLM File. "Navy Phalynx Gun in Action" by Adam Soloway.
+PICKUP.ZIP    203K .FLM/.ALL/.SET Files. "Revenge of the Ptery" by D. Willens.
+PITTS.FLM      37K .FLM File. "stunt flying pitt special" by Tim Edmonds
+PKACKTUS.ZIP  502K .FLM/.ALL/.TKE/.SET Files. "Desert Escape" by Lance Micklus.
+POE3.ZIP      226K .FLM File. "The Enterprise Incident" by Wayne Poe.
+POE3ALL.ZIP   845K 854K .FLM/.ALL ".all file for Stunt Island film poe3.zip"
+POE4.ZIP       10K .FLM File. "Delorean Test 1" by Wayne Poe.
+POE4ALL.ZIP   334K 341K .FLM/.ALL ".all file for Stunt Island film, Poe4.zip"
+POE5.ZIP      291K .FLM File. "Fartman" by Wayne Poe.
+POE5ALL.ZIP   834K 854K .FLM/ALL ".all file for Stunt Island film Poe5.zip"
+POE6.ZIP      141K 144K .FLM/.ALL "stunt island film"
+POE6ALL.ZIP   404K 414K .FLM/.ALL ".all file for stunt island film, poe6.zip"
+POLICE.ZIP     38K .FLM File. "Super Police Car" by Yen Chen.
+POST.FLM        1K .FLM File "Disgruntled Postal Workers Convention"
+PRE-MTK.ZIP    14K .FLM File. "Preview of Mission to Kill" by Philip Choi
+PSYBUS.ZIP      9K .FLM File. "Psycho Bus Driver Redone" by Rafael Tiffany.
+RAID.ZIP      121K .FLM/.ALL files. "City Raid" By Paul Underwood.
+REALISM.ZIP   351K .FLM/.ALL/.SET/.TKE Files. SIUPDATE Tutorial #4: Set Realism
+REDALRT1.ZIP   61K .FLM File. "Red Alert" by Keith Heitmann. File 1 of 2.
+REDALRT2.ZIP  316K .ALL File. "Red Alert" by Keith Heitmann.  File 2 of 2.
+REMOTE.ZIP     14K .FLM/.SET Files.  "Radio Control Flying DEMO" by SYSOP.
+REMOTE3.ZIP     8K .FLM File. "RC Flying in REMOTE.SET" by Tim Edmonds.
+RENEGADE.ZIP   25K .FLM File: "Truck On The Rampage" by Glenn Highcove.
+RETURN.ZIP    249K .FLM/.SMP Files. "Mickey's Return" by Christian Zane
+REV2PREV.ZIP   49K .FLM File. "Mickey's Revenge 2-PREVIEW" by Christian Zane.
+REVENGE.ZIP   168K .FLM file. "Mickey's Revenge" by Christian Zane.
+REVFIGHT.ZIP   88K .FLM File.  "Dogfight!" by Christian Zane.
+REVSAV.ZIP     37K .FLM File. "Savages" by Christian Zane.
+REVTIPS.ZIP     8K Stunt Island Tips & Tricks by Christian Zane
+RGC10.ZIP       5K .FLM File. "Preview" by Dick Campbell.
+ROD.FLM        13K .FLM File. A film done by Seth Norman
+ROSWELL.FLM    90K .FLM File. "UFO Crash In Roswell, NM" by Bob Menikheim.
+ROSWELL.ZIP   234K .FLM/.ALL Files. "UFO Crash In Roswell, NM" by Bob Menikheim
+SCENE4.ZIP     76K Stunt Island Scene 4 Stunt--FLM and ALL files
+SCENE5.ZIP     79K .FLM File. "Save the Governor--Stunt 5" by Dick Campbell.
+SCOUT.ZIP      62K .FLM File. "Scout" by Shogo Iwai.
+SHIWAY.ZIP    112K .FLM/.ALL Files. "The Highway" Synthesized Music Version
+SHOOTER.ZIP    32K .FLM file. "Shooter" by Tim White
+SHUTTL.ZIP     36K .SET/.TKE Files. "Shuttle Landing" by Randy Lockwood.
+SHUTTLE.ZIP    34K .FLM File. "Shuttle Takeoff" by Unknown.
+SI-CAR.ZIP    344K .FLM/.ALL/.SET Files. "Save The Stealth" by Scott Stephens.
+SICON.TXT      29K INFO: Compuserve Stunt Island Formal Conference text.
+SICR1.ZIP     482K .FLM/.ALL Files. "Carrier Strike" by Glen "Wiley" Wilson.
+SIDEM1D.ZIP   950K .FLM/.ALL Files. "Demo #1: Scouting Locations" Digital Music
+SIDEM1S.ZIP   529K .FLM/.ALL Files. "Demo #1: Scouting Locations" Synth Version
+SIDEM2D.ZIP   650K .FLM/.ALL Files. "Demo #2: The Aircraft" Digital Music Vers.
+SIDEM2S.ZIP   402K .FLM/.ALL File. "Demo #2: The Aircraft" Synthesized Music.
+SIDEM3D.ZIP  1156K .FLM/.ALL Files. "Demo #3: Our Movie" Digital Music Version.
+SIDEM3S.ZIP   970K .FLM/.ALL Files. "Demo #3: Our Movie" Synthesized Music Vers
+SIDM3AD.ZIP   806K .FLM/.ALL Files. "SI Demo #3 - Section A"  Digital Music
+SIDM3BD.ZIP   363K .FLM/.ALL Files. "SI Demo #3 - Section B"  Digital Music
+SIDM3CD.ZIP   482K .FLM/.ALL Files. "SI Demo #3 - Section C"  Digital Music
+SILPLAY.EXE   193K Demo: Stunt Island Looping Player Utility for Stores.
+SINTRO.ZIP    249K .FLM/.ALL Files. "Stunt Island Intro" Synthesized Music.
+SIPIC1.GIF     15K .GIF File. "Stunt Island" Preview Shot for Compuserve.
+SIPLAY.EXE    196K DEMO: Stunt Island Film Player.
+SIPREV.ZIP     22K .FLM File. "Jimmy Bondo" by George White.
+SITIPS.TXT      7K INFO: Hints for first time film maker by David Plesic.
+SITUTOR1.TXT   24K INFO: Keith Heitmann's Stunt Island Tutorial #1
+SITUTOR2.TXT   16K INFO: Keith Heitmann's Stunt Island Tutorial #2
+SMASH.ZIP       4K .FLM File. "Smash" by Billy Benson.
+SMUGGL.ZIP    127K .FLM/.ALL/.SET Files. "Get Those Smugglers" by Jim Ross.
+SPDKLS_1.ZIP  355K .FLM/.ALL Files. "Speed Kills - Part 1" by Michael Brunk
+SPLANES.ZIP   318K .FLM/.ALL Files. "The Planes" Synthesized Music Version.
+SPY1.ZIP       54K .FLM File. "Spy Planes" by Unknown.
+SR71.ZIP       14K .FLM File. "SR-71s Under the Golden Gate" By Craig Weinman.
+SR71FLM.FLM    78K .FLM File. "SR-71 Recon Mission" by Scott Chrismas.
+SR71GGX2.ZIP  152K .FLM/.ALL Files. "SR71 Under Golden Gate x 2" by J.D. Bamboo
+SR71UNDR.ZIP  121K .FLM/.ALL Files. "SR-71 Under Golden Gate" by Craig Weinman.
+STALK.ZIP      24K .FLM File. "STALKED Sneak Preview" by Adam Soloway.
+STEALTH.ZIP   311K .FLM/.ALL Files. "Your Worst Nightmare" by J.D. Bamboo.
+STEALTHY.ZIP  311K .FLM/.ALL Files. "Stealth Fighter" by Jean Ladue.
+STORMDX.ZIP    18K .FLM File "Desert Storm A-10 mission" By Patrick Hartman
+STUNT1.ZIP      4K .SET File. "Aircraft and Objects Shoot Back" by Jim Wynn.
+STUNT2.ZIP      3K .SET File. "Escape from the Tanks" by Jim Wynn.
+SUNDRIVE.ZIP   46K .FLM File. "Sunday Drive" by James Blanck.
+T2.ZIP         30K .FLM File. "T2" by Wayne Poe
+T2ALL.ZIP     477K 488K .FLM/.ALL ".all file for Stunt Island film, T2.zip"
+TAJMHALL.ZIP    2K .SET File. "Taj Mahall" by Edward Reno.
+TAKEADIP.ZIP   35K .FLM File. "Take A Dip" by Chuck Kadish.
+TAKELEAD.ZIP  499K .FLM/.ALL Files. "Take Me To Your Leader" by Lance Micklus.
+TAKEOFF2.SET    2K .SET File. New take off set for stunt island by Seth Norman.
+TARGDC10.FLM   10K .FLM File. "Target: DC-10" by Matt Cantrell.
+TAXI-OFF.ZIP   22K .FLM file. "727 taxi to takeoff" by James Slayton.
+TERMIN.ZIP     89K .FLM/.ALL Files. "The Terminator Redone" by Eric J. Floehr.
+TERROR1.ZIP   146K .FLM File. "Terror of the Mausoleum" by Mark & Greg.
+TERROR2.ZIP   404K .ALL File. "Terror of the Mausoleum" by Mark & Greg.
+THE-TRIP.ZIP  183K .FLM File. "A Train Trip" by Tom Minton.
+THECHASE.ZIP   55K .FLM File. "Police Chase" by James Blanck.
+THEUFO.ZIP     59K .FLM File. "The UFO Encounter" by Kurt Frymire.
+TIMINTRO.ZIP   17K My intro .flm, some of my stuff and some of yours from the demo.
+TLL.ZIP        24K .FLM File. "Tim Loves Linda" by Tim.
+TOPGUN.ZIP     29K .FLM File. "Top Gun" by Jimbo Barber.
+TOPGUN2.ZIP   178K .FLM File. "Top Gun 2" by Tim Edmonds.
+TOWER.ZIP      16K .FLM File. "The Devils Tower" by Kurt Frymire.
+TOXO.ZIP       74K .FLM File. "Toxo-zombies" by David Plesic.
+TRAILER.ZIP   605K .FLM/.ALL Trailer for "The Mediocre Facist Dictator of Boz"
+TRAINA.ZIP    135K .FLM File. "Train Attacker" by James Slayton.
+TRAINESC.ZIP   41K .FLM File. "Train Escape from The Fugitive" by R. Cheung.
+TRAINKIL.ZIP   26K .FLM File. "A-10 Train Killer" by Barry Johnson.
+TUTORIAL.FLM   24K .FLM File. Tutorial on how to do the barn storming stunt.
+UFO.FLM        13K .FLM File "Ufo across the ocean"
+UFOCRASH       35K "The End of the Alien Menace"- a stunt island film by Stacy Rasgon
+UFO_1.ZIP      98K .FLM File.  "UFO" by Yen Chin.
+ULTRA.ZIP      49K .FLM File. "ULTRA" by Shogo Iwai.
+UNDERBRG.ZIP  124K .FLM/.ALL Files. "Flying Under Golden Gate" by Lance Micklus
+UNIFORM.ZIP   104K .FLM file. "Uniform" 11 minutes of mayhem. By Kieko Watanabe
+VIETWAR.FLM    45K .FLM File. "The Vietnam War" by LynxJ from America OnLine
+WAR.ZIP       140K .FLM File. "First Day Of The War" by James Frymire.
+WARTHOG.ZIP    37K .FLM File. "A-10 Nightmare Commercial" by Steve Goode.
+WINGWLK.ZIP    13K .FLM File. "Wing Walker" by Terry Day.
+WOW#1ALL.ZIP  722K .ALL File. "Winds Of War" by Keith Heitmann.     File 5 of 8
+WOW#1FLM.ZIP  177K .FLM File. "Winds of War" by Keith Heitmann.     File 1 of 8
+WOW#2ALL.ZIP  543K .ALL File. "Winds Of War" by Keith Heitmann.     File 6 of 8
+WOW#2FLM.ZIP  136K .FLM File. "Winds of War" by Keith Heitmann.     File 2 of 8
+WOW#3ALL.ZIP  614K .ALL File. "Winds Of War" by Keith Heitmann.     File 7 of 8
+WOW#3FLM.ZIP   97K .FLM File. "Winds Of War" by Keith Heitmann.     File 3 of 8
+WOW#4ALL.ZIP  460K .ALL File. "Winds Of War" by Keith Heitmann.     File 8 of 8
+WOW#4FLM.ZIP  113K .FLM File. "Winds of War" by Keith Heitmann.     File 4 of 8
+WW1.ZIP       194K .FLM/.ALL Files. "WW1: The Zeppelin Attack" by Gene Davis.
+X.ZIP         327K .FLM/.ALL Files. "X Marks The Spot" by J.D. Bamboo.
+XMAS.ZIP       41K .FLM File. "Christmas Card" by James Blanck.
+XXX.ZIP       496K .FLM/.ALL Files. "Suicidal Killer Cars" by G. Richardson.
+ZEPPELIN.ZIP  123K .FLM File. "Zeppelin" by Tim Grey.
+ZERODALL.ZIP  506K .ALL File. "ZEROFILM.ZIP" Digital Sound by Shogo Iwai.
+ZEROFILM.ZIP   51K .FLM File. "Zero Stunt" by Shogo Iwai.
+ZEROSALL.ZIP  257K .ALL File. "ZEROFILM.ZIP" MT-32 or AdLib by Shogo Iwai.
+
+**** Disney Related .GIF Files
+
+MOUSE-CA.GIF  244K .GIF: Even nature honors "The Mouse"...an actual cactus. Andy Duplay
+
+**** Other Animations          .FLI
+
+8MMINTRO.ZIP   44K .FLI Animation. "8 Millimeter Projector"
+8STEEL.ZIP     59K .FLI Animation. "8 Steel Balls"
+AAPLAY10.ZIP   48K UTILITY: AAPLAY Player Utility for .FLI Animations.
+ADESK.ZIP      86K .FLI Animation. "Autodesk Desktop Video"
+ADOGFITE.ZIP   49K .FLI Animation. "Two Jets Dogfighting"
+ALIEN2.ZIP    101K .FLI Animation. "Alien Futuristic Motorbike"
+ATOM.ZIP       48K .FLI Animation. "The Atom"
+BACKHOE.ZIP   127K .FLI Animation. "A Backhoe"
+BART.ZIP       26K .FLI Animation. "Bart Simpson Shooting Rocks At Your Screen"
+BARTBORD.ZIP  131K .FLI Animation. "Bart Simpson on his Skateboard"
+BBOOP.ZIP     158K .FLI Animation. "Cooking With Betty"
+BBOTTOMS.ZIP   57K .FLI Animation. "DIGITAL BELLBOTTOMS AD" by Bryce Penberthy.
+BBS_AD.ZIP    152K .FLI Animation. "A BBS Ad"
+BIKES.ZIP      46K .FLI Animation. "Motorbikes on a Speedway"
+BIRD.ZIP      218K .FLI Animation. "A 3D Bird"
+BLOB.ZIP      156K .FLI Animation. Blob primitive of Pov-Ray
+BOING.ZIP      46K .FLI Animation. "Two Balls Go Boing"
+BOOM.ZIP      117K .FLI Animation. "Boom" by Steven Mussey.
+BOSSTALK.ZIP   19K .FLI Animation. "Boss Talk"
+BOT.ZIP       206K .FLI Animation. "A robot goes thru inspection"
+BUZ.ZIP       157K .FLI Animation. "Buz In & Out of His Fishbowl"
+CANYON.ZIP    113K .FLI Animation. "A Trip Through Red Rock Canyon"
+CAR2GIRL.ZIP  275K .FLI Animation. "Car Morphs Into A Girl"
+CATNAP.ZIP    371K .FLI Animation. "ATARI Xmas Card - Catnap"
+CHASERS.ZIP    47K .FLI Animation. "Paper Airplane Chase"
+CHERRIES.ZIP   93K .FLI Animation. "Cherries"
+CHESHIRE.ZIP  205K .FLI Animation. "A Cheshire Cat"
+CLOWNS.ZIP    164K .FLI Animation. "Two Clowns"
+COASTER.ZIP   314K .FLI Animation. "A Roller Coaster"
+COLA_WAR.ZIP  141K .FLI Animation. "Cola War!"
+DINO.ZIP       56K .FLI Animation. "Dinosaur Meets WWII Bomber"
+DISNEY1.ZIP   598K .FLI Animation. "Disney BBS Promo #1" by Glenn Campbell.
+DISNEY2.ZIP   749K .FLI Animation. "Disney BBS Promo #2" by Glen Campbell.
+DISNEY3.ZIP   318K .FLI Animation. "Disney BBS Promo #3" by Glenn Campbell.
+DISNEY4.ZIP   305K .FLI Animation. "Disney BBS Promo #4" by Glenn Campbell.
+DOGSURG.ZIP    15K .FLI Animation. "Dog Surgery"
+DOMINOS.ZIP    78K .FLI Animation. "The Domino Principle"
+EMBOLUS3.ZIP  121K .FLI Animation. "Embolus"
+F16C.ZIP      113K .FLI Animation. "The F-16C Fighting Falcon"
+FIREGIRL.ZIP   38K .FLI Animation. "Viking Warrior Woman by a Fire"
+FLI2EXE.ZIP    48K UTILITY: FLI2EXE, convert your FLI animations to EXE files.
+FLIVIEW.ZIP    39K UTILITY: Player Program for .FLI Animations.
+FLOWER.ZIP    272K .FLI Animation. "Woman With A Flower"
+FLY.ZIP        17K .FLI Animation. "Fly On The Wall"
+FOREMAN.ZIP    21K .FLI Animation. "The Foreman"
+FRAYED02.ZIP   84K .FLI Animation. "FRAYED"
+GEORGE3B.ZIP   89K .FLI Animation. "George Washington Never Sleeps"
+GLOBE-GO.ZIP  215K .FLI Animation. "The Earth Spinning In Space"
+GOBLET2.ZIP   149K .FLI Animation. "A Rotating Goblet"
+GUILLOTI.ZIP   24K .FLI Animation. "A Guillotine"
+H&S.ZIP       109K .FLI Animation. "Heart & Sole"  Awesome Animation!!
+H20CUBE.ZIP  1638K .FLI Animation. "Cube in Motion"
+INVOKE.ZIP    552K .FLI Animation. "Invoke"                    Great Animation!
+JABBER.ZIP     10K .FLI Animation. "Jabber"
+JELLO.ZIP       9K .FLI Animation. "J-E-L-L-O" By Bill Cosby?  Who knows! <G>
+KLING.ZIP      34K .FLI Animation. "Klingon Battle Cruiser"
+LANDER.ZIP    802K .FLI Animation. "Alien Lunar Lander" 3-D Fractal Landscape.
+MARILYN.ZIP    16K .FLI Animation. "Marilyn Monroe Blows You a Kiss"
+MIGCRASH.ZIP  750K .FLI Animation. "Mig 25 Crashing at 1989 Paris Airshow"
+MOON1A.ZIP     58K .FLI Animation. "A View of the Moon"
+OWL.ZIP        24K .FLI Animation. "An Owl"
+PASS.ZIP      674K .FLI Animation. "Surface Ship being Attacked" M. Borregales
+PATIOFUR.ZIP  237K .FLI Animation. "Patio Furniture"
+PEN&GI02.ZIP   33K .FLI Animation. "Pens and Girls" This is gross!
+POPEYE.ZIP   1226K .FLI Animation. "Eyes Popping Out"  Great 3D work!
+RAISINS.ZIP   102K .FLI Animation. "The California Raisins"
+REVOLVE.ZIP    43K .FLI Animation. "Revolve"
+ROBODOG.ZIP   105K .FLI Animation. "Robot Dog"
+ROBOTRK.ZIP  1195K .FLI Animation. "Robo Truck"
+RRHOOD.ZIP    185K .FLI Animation. "Red Hot Riding Hood Dancing"
+SHINER.ZIP     28K .FLI Animation. "Shiny Animation"
+SHOWER.ZIP    309K .FLI Animation. "Pan of Girl" by Marcos Borregales.
+SKELLY.ZIP     67K .FLI Animation. "Skeleton Walking Through A Graveyard"
+SKULL.ZIP      47K .FLI Animation. "Human Skull"  3-d rotating image.
+SQUIRREL.ZIP  149K FLI of a cartoon squirrel running & eating a nut.
+STRETCH.ZIP    33K .FLI Animation. "Stretch and Break"
+TERMIN2.ZIP    75K .FLI Animation. "The Terminator" MULTIFLI Player w/ Sound!!!
+TESTANIM.ZIP   57K .FLI Animation. "Mirrored Cube Around A Wooden Pole"
+TIEFGHTR.ZIP   25K .FLI Animation. "TIE Fighter"
+TIGERCAT.ZIP   47K .FLI Animation. "A Tiger Cat"
+TIMEDEMO.ZIP  199K .FLI Animation. "Time Traveller"
+TREKIE.ZIP    106K .FLI Animation. "Star Trek Meets Star Wars"
+TUT.ZIP        27K .FLI Animation. "King Tut's Revenge"
+U&N_ANIM.ZIP   41K .FLI Animation. "U&N BBS Ad"
+VENDMILO.ZIP  235K .FLI Animation. "Venus De Milo Statue in Rotation"
+WALK.ZIP      103K .FLI Animation. "Walking"
+WALKER1.ZIP  1068K .FLI "AT-AT walks the desktop"
+WARP.ZIP       80K .FLI Animation. "The Enterprise Warps Past"
+WICKED.ZIP    124K .FLI Animation. "The Wicked Witch from Wizard of Oz"
+X29-2A.ZIP    135K .FLI Animation. "X29-2A Experimental Fighter"
+
+**** Other Animations          .ANM
+
+UFOS.ZIP       30K .ANM Animation. "Animation of ufo" by Glenn O'Brien.
+
+**** Other Animations          .MOV
+
+AFEGA10.ZIP   113K UTILITY: Player program for Autodesk .MOV files. See NOTES!!
+
+**** Other Animations          .FLC
+
+MMHELM.ZIP    205K .FLC Animation. "Mickey Mouse Saints Helmet" by Rich Koster
+SCENE17.ZIP   476K .FLC Animation. "The SuperCan Cartoon" by Sam Yousefian.
+SCENE20.ZIP  1004K .FLC Animation. "More SuperCAN cartoons" by Sam Yousefian.
+TONYA.ZIP    1565K .FLC Animation. "Tonya Harding Commercial" by Sam Yousefian.
+
+**** Other Animations          .AVI
+
+BAJUS.ZIP     566K AVI: "Bajus"
+ROCKET.ZIP   2545K .FLI Animation. "Fly along the path of a guided missile"
+
+**** Bonsai Entertainment
+
+GBOY_MAN        3K SNES Manule changes to make it GAMEBOY MAUI... 1st pass!
+MAU0802.ZIP  8091K File from Chip Vollers
+MAUI.DOC       65K Maui Manual for editing
+MAUI0815.ZIP 1464K File from Chip Vollers
+MAUI0915.ZIP 1547K Latest Maui genesis build + Mjo Stronghold Map
+MAUI1011.ZIP   76K maui 10-11 gameboy new ninja stuff level 2
+MAUI816.ZIP    32K maui mojo stage 1 & 3 walk through 8/16/95 ver.
+MAUI828.ZIP    39K maui 8/28/95 work in progress from bonsai for gameboy
+MAUI905.ZIP    50K maui 9-5 version
+MAUI908.BIN   257K maui 9-08 BIN file (not zipped) for show...
+MAUI911.ZIP    52K maui 9-11 version !play MOJO!
+MAUI914.ZIP    36K maui 9-14-95 am GAMEBOY ROM
+MAUI918.ZIP    64K slightly pre-alpha MAUI gameboy 9-18-95 (monday)
+MAUI921.ZIP    70K Maui GB 9-21-95 version "Alpha"
+MAUI925.ZIP    72K maui 9-25 gb
+MAUI927.ZIP    72K maui 9-27 "FALL" frames and "HOT LAVA" and much more!!!
+MAUI_A04.ZIP   74K maui 10-04 version looking good!
+MAUI_A05.ZIP   75K maui A-05 (10-05-95) version look for the ninja! hold select to switch
+TITLEART.ZIP   21K Here it is including DI logo
+TUME.ZIP      960K File from Chip Vollers
+
+**** THQ
+
+MKO0927.ZIP   137K Meeko Anims, Flit to follow
+POC1018A.ZIP 2382K No description left by CHIP VOLLERS, press I for information.
+POCA0817.ZIP 4278K File from Chip
+POCA0822.ZIP 4418K Latest Pocahontas build
+POCA0905.ZIP 1541K Latest Poca Build
+POCA0907.ZIP 1541K No description left by CHIP VOLLERS, press I for information.
+POCA1013.ZIP 1455K No description left by CHIP VOLLERS, press I for information.
+POCA1115.ZIP  154K Pocahontas Gameboy Milestone 5 from THQ
+POCADEM2.ZIP   55K Pocahontas Gameboy Demo from THQ for Chip Vollers.
+POCAGB.ZIP    286K This is for Chip Vollers...Pocahontas Demo for Game Boy...
+TEST.TXT        1K Test file of THQ area
+THQ0830.ZIP   565K No description left by CHIP VOLLERS, press I for information.
+TOY0814.ZIP   893K TOY STORY DEMO 08/14/95
+TOY0823S.ZIP  955K No description left by CHIP VOLLERS, press I for information.
+TOY0828.ZIP  1080K No description left by CHIP VOLLERS, press I for information.
+
+**** Nintendo Europe
+
+NCLICTS.ZIP  3841K File from Jeff Blattner
+NEWAREA.TXT     1K Test File of Nintendo Area by Clarence Roberts
+NOE.ZIP      3868K File from Jeff Blattner
+
+**** Feature Animation
+
+PIN0509.ZIP  3209K Latest Pinocchio Builds
+PIN3108.ZIP  3228K No description left by CHIP VOLLERS, press I for information.
+POCA0905.ZIP 1541K No description left by CHIP VOLLERS, press I for information.
+
+------------------------ NEXT SECTION ---------------------------------------
+-
+
+@07@@CLS@@0F@Disney@0B@ @0F@Interactive BBS Rules-----
+
+1.  Have Fun!  (This is Disney after all, so enjoy yourself!)
+
+2.  Be Nice! (The Golden Rule applies here, not the "He Who Has The Gold
+    Makes The Rules" version, we use the "Do Unto Others As You Would Have
+    Done Unto You" version! <G>)
+
+3.  Don't upload pirated software of any kind.  If you do, Mickey will
+    contact the proper authorities, he doesn't like pirates (unless they
+    are from the Carribean of course! <G>)  Shareware or Public Domain
+    software only please!
+
+4.  Please UPLOAD files in the .ZIP format.  We currently support version
+    2.04G of PKZIP.
+
+    If you don't have the utilties to create them, we have the following
+    files for IBM (DOS and OS/2) and AMIGA users in self extracting archives:
+
+         PKZ204G.EXE  - The PKWare ZIP Utilities for DOS
+         PKZ102-2.EXE - The PKWare ZIP Utilities for OS/2
+         PKAZIP.RUN   - The PKWare ZIP Utilities for AMIGA (May not work
+                        with ZIPs created by the IBM 2.04 versions.)
+
+5.  Only official Disney Interactive demos or information can
+    be mailed to you.  Any other files on this BBS must be downloaded.
+
+6.  Do not post ANY ideas for games on this BBS.  Any ideas that are placed
+    on this BBS can be claimed as property of Disney Interactive.  For your@0E@
+@0E@   @0F@ own legal protection, please DO NOT post any ideas here!
+
+The operators of this system reserve the right to suspend or delete the
+account of any users who they feel are exhibiting conduct of an improper
+nature.  Threatening messages of any sort will be referred to the proper
+authorities.
+
+@PAUSE@
+@CLS@@0F@PRIVACY NOTICE@0E@
+
+
+@0E@Pursuant to the Electronic and Communications Privacy Act of 1986, 18
+USC 2510 et. seq., Notice is Hereby Given that there are NO FACILITIES
+PROVIDED BY THIS SYSTEM for SENDING or RECEIVING PRIVATE OR CONFIDENTIAL
+ELECTRONIC COMMUNICATIONS.  DO NOT use this system for ANY communication
+for which the SENDER intends ONLY the SENDER and the INTENDED RECIPIENT(s)
+to read.  Notice is Hereby Given that all messages are read by the operators
+of this system (SYSOP) WHETHER OR NOT they are the INTENDED RECIPIENT(s).
+
+By your use of this system, you agree to HOLD HARMLESS the Operators Therof
+against ANY and ALL CLAIMS arising out of said use NO MATTER THE CAUSE OR
+FAULT.
+
+@PAUSE@
+@CLS@@0E@WARNING!!!  California Penal Code 502(8)d in part, states:
+
+Any person who maliciously ACCESSES, ALTERS, DELETES, DAMAGES, DESTROYS or
+DISRUPTS the operation of any computer system, computer network, computer
+program or data is guilty of a public offense.  Any violation is punishable
+by a fine not exceeding $10,000, or by imprisonment in the STATE PRISON for
+18 months.  In addition to any civil remedy available and for purposes of
+actions authorized by this subdivision, the conduct of unemancipated minors
+shall be imputed to the parent or legal guardian having control or custody
+of the minor.
+
+@CLS@@0F@
+@0F@--NOTICE--@0A@
+@0A@By your use of the system you are agreeing with all of the above terms.  If
+you do not understand and agree with all of the above terms please disconnect
+now by typing +++ and pressing ENTER.  All signup information is confidential
+and will only be seen by authorized Disney Interactive personnel.
+
+If you have any questions regarding these rules, please feel free to call
+our Customer Service department at (800) 228-0988, and ask to speak to
+@SYSOP@, available from 8:00 a.m. to 5:00 p.m. Pacific Standard Time,
+Monday through Friday.  If you wish to read this file again, it is Bulletin
+#1 on the@0E@ @0A@bulletin menu, or it can be downloaded as part of the BBSTIPS.TXT
+file@0E@ @0A@available in file area #1.@0C@
+
+@0C@------------
+END OF RULES@07@
+
+
+
+------------------------ NEXT SECTION ---------------------------------------
+-
+
+@07@@CLS@@0F@BBSTIPS.TXT
+-----------
+
+This document will be updated regularly to cover any issues that seem to
+be a problem for users when using this BBS system.  Please feel free
+to make suggestions for other topics to cover in this file.
+
+Connecting to the Disney BBS Properly
+-------------------------------------
+
+Many users call and complain that they are seeing lots of garbage
+characters on their screens when they call the Disney BBS.  While in
+some cases this can be attributed to line noise or a bad connection,
+often it is due to improperly set up communications software.  During
+your signup for this BBS, you were asked some questions about Color
+and Lines.  If your answer was Yes to those questions, and you are still
+seeing garbage around the menus on this BBS, then your software is still
+not set properly.
+
+To properly connect with the Disney BBS, your computer system and
+communications software should have the following options set.
+
+ 1. Your communications program should be set up for 8 data bits.
+
+ 2. Your communications software should be set for 1 stop bit.
+
+ 3. Your communications software should be set for NO Parity.
+
+ 4. Your communications software should be set to ANSI-BBS or ANSI Terminal
+    Emulation, if it does not support this emulation, use VT-100.
+
+ 5. If you have an error-correcting modem, set AUTO RELIABLE to ON, and set
+    CTS/RTS Flow Control to ON in both the Modem, and in the Communications
+    software.  Please consult the manuals of your modem and communications
+    software for directions on how to do this.
+
+ 6. If you are able to change the screen font of your communications program,
+    select one that will display the extended ASCII character set.  You
+    will know when you have the right font, since the garbage characters
+    will suddenly become lines instead of gibberish.
+
+ 7. ANSI.SYS may need to be loaded in the CONFIG.SYS file.  You need to
+    look in the manuals of your communications software to find out if
+    it's required.  If you are not sure, add it in anyway. (Consult your
+    DOS manuals for how to set up ANSI.SYS)  Non IBM (AMIGA, Macintosh)
+    users who are not able to do this or emulate the ANSI mode should
+    therefore select No for Color Menus.
+
+    If you have already selected Yes and are getting garbage on the screen,
+    go to the Main Menu and select Y for Your Settings, and change option 6
+    to No to turn off the color menus.  You will then see only the plain
+    text menus that should display properly.
+
+If you are still having trouble setting up your modem and communications
+software after trying these options, consult your manuals or contact the
+manufacturers of your modem and/or communications software for details on
+setting them up.
+
+
+Helpful Hints for the Disney Interactive BBS
+--------------------------------------------
+
+Q: You advertise this BBS as a FREE BBS, but when I call it from Oklahoma,
+   I get charged on my phone bill.  Why is that?
+A: There are varying concepts of the word FREE.  Many people prefer the
+   "I won't pay for any of it" version.  Others understand it as "Nothing
+   is truly FREE".  We here at the Disney BBS like to look at it as "You
+   don't have to pay for the Disney parts".  To explain this further, we
+   don't charge you anything to use the services here on our computers in
+   the form of this BBS.  The phone companies on the other hand will charge
+   you to use their phone lines to call our BBS.  We do not have any control
+   on that.  We post a phone number that is not a 1-800 number, so any tolls
+   or long distance charges incurred by calling our BBS are up to you.  We
+   will go into some cost cutting measures later in this document.
+
+Q: Why don't you have a 1-800 BBS?
+A: Simply because 1-800 BBS systems tend to get used and abused by people
+   because they are FREE.  We allow anyone who is interested in Disney
+   Software or the Disney company in general to access the information
+   on this BBS.  We also have one or two areas that are of general interest,
+   but we mainly want our customers and possible future customers to have a
+   method to contact us and get important files for their games.  If we
+   had a 1-800 BBS, we would have to spend too much time and money regulating
+   it to keep people off of it who wanted to use it for other purposes
+   because it is FREE.  I have seen many 1-800 BBS' shut down for this very
+   reason.
+
+Q: It costs me too much to call and look at all the messages and lists of
+   files, can't you make it easier for me to get what I need so I don't
+   spend so much money calling the BBS?
+A: This is a common complaint from users, and we have always had the means
+   to save you time and money.  From day 1 on this BBS, there has been a
+   file called ALLFILES.ZIP.  It contains several things.  A copy of the
+   BBS rules and this help information, a copy of the BBS Newsletter and
+   a complete list of all of the files currently available on the BBS.  It
+   is archived in the EXE self extracting format for fast downloading and
+   viewing.  You can use this list to save you time and money online by
+   reading it and deciding ahead of time which files you want to download.
+   When you login the next time, you can simply go to the files menu,
+   press D for Download, and type in the names of the files you want.  Start
+   your download and choose to log off automatically.  Please see the next
+   Q&A for another time saving techinque.
+
+Q: There are so many interesting message on this BBS, but I call from New
+   York, and I can't afford to stay online to read and reply to them.
+   What can I do?
+A: Many people ask us about this, and with the switch to the current Wildcat
+   BBS software, we have a solution.  On the Message Menu there is an option
+   T for Tomcat.  Tomcat is what is referred to as an OLMR, or Off Line
+   Mail Reader.  You can use this option to download a .QWK (Quick) Mail
+   Packet.  You would then use whatever off line mail reader you have on
+   your end to read the notes and write replies.  The next time you visit
+   our BBS, you would upload your replies in a .REP file that your OLMR
+   automatically creates for you.  This is a great time saving technique,
+   especially now that we are adding other message network to our message
+   base.  The number of messages will be increasing quite a bit!
+
+   One of the other advantages of our OLMR is that it also provides you with
+   copies of the system Newsletter and Bulletins whenever they have been
+   updated, and a list of any new files on the BBS.  If you are not down-
+   loading any large files, you could complete a session on the BBS in
+   under 5 minutes and enjoy all of the features of this BBS.
+
+   For your convenience, we have copies of several OLMR programs like
+   Off Line Express Test Drive, Blue Wave and WinQWK in file area 1.
+
+Q: I can't find any of the files I am looking for.  I only see three or
+   four file areas, where are the rest of them?
+A: Another common problem.  We have many different conferences available
+   here on the BBS.  Topics, like Disney Software, Buena Vista Software,
+   Animator's Conference, Stunt Island, All Things Disney and the new
+   FIDOnet Disney Conference.   Some of these conferences have access to
+   only a few of our file areas.  For instance, the Animator's Conference
+   only has access to file areas related to Animation, so if you wanted
+   Stunt Island files while you were in the Animator's Conference, you
+   would not see that file area.  Here's how to fix that.
+
+   Go to the Message Menu or the File Menu and look in the upper right
+   corner to see which conference you are currently in.  Press J to bring
+   up the Join Conference option.  If you don't know the number of the
+   conference you want to join, press L at the option that will appear when
+   you pressed J.  A list off all the conferences you can access will appear.
+   Simply type in the number of the Conference you want to join, and then
+   take another look at the file lists.  You will see a big difference.
+
+   The Private E-Mail, General Public Messages and Disney FIDO conferences
+   have access to ALL of the files available on the BBS.  If you want to see
+   a list of everything we have to download, please use these conferences.
+
+Some other tips we will flesh out in the next few days.
+
+ 1. If you wish to post public messages to ALL users, use a conference
+    other than Private E-Mail.
+
+ 2. If you have never been on this BBS before, DO NOT use the Search option
+    to find files.  The List option will display a complete listing of all
+    the files on this system.  If you only want to see files in a certain
+    area, after you press L to list the files, press L again to List File
+    Areas (these options appear right there onscreen to remind you), and then
+    select the number of the area you want to see.  The list of files will
+    then scroll by one screen at a time.
+
+ 3. When listing the files available on this system, you can use the Mark
+    option to mark the files you want to download.  When you see a file you
+    want, press M.  A new message will appear asking for the number of the
+    files you want, each file has a number to the left of it's description.
+    Simply type each of the numbers you want separated by a space, and press
+    ENTER.  You will see the numbers you selected are now marked with an
+    asterisk.  When you select Download, these files will be listed for you
+    in case you change your mind about any of them.  If you still want them
+    all, select your download options, and the BBS will start sending them
+    to you!
+
+ 4. If you want help from Disney or Buena Vista Software directly, do not
+    post public messages to ALL, rather, post them to DISNEY SUPPORT or SYSOP.
+    That way we will see the notes when we check them first thing in the
+    morning.  Public messages to ALL can take as much as a week before
+    I see them on occasion!
+
+ 5. If you upload a file, please post a short description of what the file
+    contains.  If you don't, I have to figure it out, and I might just delete
+    the file.  Please also try to use the format we use here to describe
+    your files.  It makes things easier for other users!
+
+ 6. Make suggestions!  I can't make the BBS better without your suggestions!
+
+ 7. TOMCAT Off-Line Mail is available here.  Selecting this option will allow
+    you to download a packet of information from this BBS containing new
+    Messages, Bulletins, The Newsletter and File Descriptions.  If your
+    communications software supports an Off-Line Mail Reader, this is a
+    great time saving option!  You can answer notes and plan your next session
+    off-line, and save yourself some time the next time you log in!  This will
+    be especially useful when the FIDOnet areas go online.
+
+ 8. QMODEM 4.5 Test Drive is available here in the file areas in two separate
+    files.  This communications software is the sister program to the
+    Wildcat BBS software that we use here.  It supports most popular
+    protocols and allows you to add others.  It has an Off-Line Mail Reader,
+    and is easily set up!  If you download this and you like it, you may
+    want to consider upgrading to the full 5.0 or Pro versions which
+    offer even better features!
+
+More help information will be available soon!
+
+-----------
+END OF TEXT@07@
+
+
+
+------------------------ NEXT SECTION ---------------------------------------
+-
+
+@07@@CLS@@0F@How To Contact Disney Software Customer Service
+-----------------------------------------------@0E@
+@0E@@CLS@@07@
+
+
+
+
+@07@             @0E@     @07@  @8D@ATTENTION!! 800 number for support.@0E@
+
+
+@0E@      @0B@Disney Interactive Customer Support now has an 800 number for your@0E@
+@0E@      @0B@convenience: 1-800-228-0988. Technical support hours are Monday-@0E@
+@0E@      @0B@Friday 7am-7pm PST and Saturday 8am-5pm PST. To help us provide@0E@
+@0E@      @0B@better service, please be ready with information about the program@0E@
+@0E@      @0B@causing the problem and your computer specifications.@0E@
+
+
+
+
+
+@0E@@PAUSE@@07@
+@07@Great customer service depends on how easily your customers can reach you.
+To that end, Disney Software and Buena Vista Software want you to be aware
+of all the ways you can contact us for Customer Service and Technical
+Support.
+
+You can always write to us!  We can be reached at the following addresses.
+
+For Disney Software and Buena Vista Software for PC, MACINTOSH, AMIGA, C-64
+and Apple II titles, our address is:
+
+     Disney Interactive
+     c/o Customer Support
+     500 South Buena Vista Street
+     Burbank, CA  91521-8460
+
+You can call us Monday through Friday from 7:00 a.m. to 7:00 p.m. and
+Saturday from 8:00 a.m. to 5:00 p.m. all times are Pacific Standard Time at:
+
+     (800) 228-0988 Disney Interactive Customer Support
+     (818) 846-0454 FAX (Please address FAXes to Customer Support)
+
+     FAXes are accepted 24 hours a day.  Messages can be left in Voice
+     Mail 24 hours a day.  Please be patient, due to the volume of calls
+     we receive, it can take up to three business days to respond to
+     messages.
+
+You can find support on our Bulletin Board System (BBS) 24 hours a day!
+
+     (818) 567-4027 Disney Software/Buena Vista Software Support BBS
+                    Settings are 8 data bits, No Parity and 1 stop bit.
+                    VT-100 or ANSI Terminal Emulation.  Please see Bulletin
+                    #2 for more information or download BBSTIPS.TXT.
+
+     BBS INFO:      Running Wildcat BBS Software on eight lines with Supra
+                    V32bis. 14.4 fax/modems.  Running since
+                    1990.  We currently have @TUSER@ active users,
+                    many file areas and message conferences to choose from.
+                    Echomail links to FIDOnet, with other message systems
+                    like DisneyNET, RIME, Internet and Compuserve to be
+                    added soon.
+
+We can also be reached on many other information services for your
+convenience.  Here is a listing of all our service I.D.'s on national
+information services.  You can send us E-Mail at any of these addresses:
+
+SERVICE             I.D.
+------------------------------------------------------------------------------
+America On-Line     DisneySoft
+
+You can leave private E-mail for our Customer Service Representatives or
+leave a public message in the Disney Software area of this service
+(CTRL-K: DISNEY SOFTWARE).  We now have a support area available on this
+service with a library of files related to our products, as well as a
+message area for support.
+
+Compuserve          71333,14
+
+You can leave private E-Mail for our Customer Service Representatives, or use
+our public Disney Software/Buena Vista Software support area on Compuserve in
+the Game Publishers B+ Forum (GO GAMBPUB).  We have a library of files related
+to our products, as well as a message area for support.
+
+
+GEnie               DisneySoft
+
+You can leave private E-Mail for our Customer Service Representatives, or
+post public messages in either the Games Bulletin Board (M805 - Category 3,
+Topic 28) or Disney RT (M195 - Category 31, Topic 1).
+
+Internet            71333.14@COMPUSERVE.COM
+                    DisneySoft@AOL.COM
+                    sysop@disneysoft.com
+
+You can leave E-Mail for our Customer Service Representatives.  Any of the
+addresses shown can be used to contact us.  The first and last IDs are the
+best ones to use since it comes straight to our BBS.
+
+Prodigy             BWBF40A (Public Bulletin Board ID of Disney SYSOP)
+
+You can leave private E-Mail for our Customer Service Representatives by
+posting messages in the PC Connections (JUMP: SOFTWARECONNEX) area or posting
+private Email from the Communications area.  The Disney SYSOP also covers the
+Game Club, Computer Club, Arts Club and Education Bulletin Boards. Use our
+public I.D (shown above) to get a response in the Bulletin Boards.
+
+We hope you will find this information useful.
+
+-----------
+END OF TEXT
+
+
+------------------------ NEXT SECTION ---------------------------------------
+-
+
+@0E@Internet 101 - How to use Internet Email on the Disney BBS
+----------------------------------------------------------
+
+Q: I want someone to write to me from another system connected to
+   the Internet, where do I tell them to write?
+A: We have very simple addresses here at the Disney Software BBS.  You
+   are required to login to this BBS with your real name.  Your Internet
+   ID on this system is a combination of your login name and a special
+   extension that identifies this BBS.  The special extension is
+   @0C@disneysoft.com@0E@.
+
+   Here is an example of how it works:
+
+   You login here as              : @0A@Tom Slick@0E@
+
+@0E@   Your Internet ID here would be : @0A@tom.slick@disneysoft.com@0C@
+
+@0C@Make sure you put a period where the space normally goes in your full name.@0E@
+
+@0E@Also make sure to type your address in lowercase letters.  Some systems can't
+use Uppercase characters, so to be on the safe side, always use lower case.
+
+@PAUSE@
+@CLS@@0E@
+@0E@Q: How do I send email to someone on another system connected to the
+   Internet?
+A: If you want to send email to someone on another system, follow these
+   steps.  You will need to know the Internet ID you are going to write to.
+   These steps are useless if you do not know the other persons Internet
+   address.
+
+   1. Press M at the Main Menu to go to the Message Menu.
+
+   2. Press J to join a new conference.  When you are asked which conference
+      to join, select 2 for the UUCP Email Conference.
+
+   3. When you are back at the Message Menu press A to Add a Message.
+
+   4. The prompt should say:
+
+        Add to: "002 - UUCP Email     Internet" or [L]ist Conferences [   ]
+
+      Press ENTER to send a note via Internet, or type 2 and press ENTER
+      if you are not in the UUCP Email Conference to make sure you message
+      is going to the Internet.
+
+   5. Now the prompt should say:
+
+        To [ENTER] = Abort
+
+      Type in the Internet ID of the person you wish to send email to.  If
+      it does not fit in the 25 spaces provided, just type their real name
+      and you will put their Internet ID in the first line of the message
+      later in these steps (See Step 8).  Press ENTER.
+
+      The BBS may tell you that the name was not found in the User file.
+      Ignore this and press C to continue.
+
+   6. The Subject? prompt will now appear.  Type in your subject for this
+      note.  If you prefer a more descriptive subject that can be put in the
+      25 provided spaces, then type a . (period) and press ENTER.  You can
+      put a longer subject on line 2 of your message (See Step 8).
+
+   7. You will now be at the message editing screen as shown below.  If you
+      do not see such a screen, you may want to choose Y at the Main Menu and
+      select the Full Screen Editor for messages.
+
+   From: Tom Slick                                   [ESCAPE] Save/Edit Menu
+     To: dudley.dooright@mounties.com                [CTRL-Z] Display Help
+Subject: Snidely Whiplash's Mustache                 [CTRL-V] Insert Mode: On
+   (----+----1----+----2----+----3----+----4----+----5----+----6----+----7--)
+ 1:
+ 2:
+ 3:
+ 4:
+ 5:
+
+  8.  At this point, you can start typing in your message.  However, if you
+      could not fit the Internet address of the person you are writing to
+      in the To field in step 5 above, you need to make the first line
+      of your message as follows to ensure it will get sent to them. I have
+      also shown how you can put a longer subject on line 2 of your message.
+      As you can see, the real name of the person I am writing to is in the
+      To: field, and their Internet ID, which was longer than 25 characters,
+      is on the first line of the message.  This is very important if you
+      expect to get your message to the proper person.
+
+   From: Tom Slick                                   [ESCAPE] Save/Edit Menu
+     To: Dudley DooRight                             [CTRL-Z] Display Help
+Subject: .                                           [CTRL-V] Insert Mode: On
+   (----+----1----+----2----+----3----+----4----+----5----+----6----+----7--)
+ 1: TO: dudley.dooright@mounties.com
+ 2: Subj: Snidely's unbearable waxed mustache!
+ 3:
+ 4:Dear Dudley,
+ 5:
+
+
+That's it for Internet 101 for now.  I hope these tips will make it easy for
+you to use our system for Internet Email.  We will be adding more information
+to this section soon!@07@
+
+
+
+------------------------ NEXT SECTION ---------------------------------------
+-
+
+
+----------------- END OF FILE ------------------------------------------------

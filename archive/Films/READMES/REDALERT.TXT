@@ -1,0 +1,12 @@
+Red Alert is more of an excercise in sound effects than in story line. 
+I may add more to this story later on as time passes, but for now I wanted
+to create a larger illusion using sound and to get familiar with this part
+of the program first. This file comes with the "FLM" segment of REDALERT.ZIP.
+For those that don't have Stunt Island I have created REDALRT2.ZIP that 
+contains the "ALL" files and everything you will need to view this film.
+Other files I have created are two text tutorials: SITUT#1.TXT and SITUT#2.TXT
+that I originally posted on Prodigy and you will also find here on the 
+Disney BBS and in the January 25, 1993 SIUPDATE. I hope they helped someone 
+out somewhere.                     
+
+                                   Keith Heitmann, Prodigy GVXV90A

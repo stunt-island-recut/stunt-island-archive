@@ -1,0 +1,25 @@
+Stunt Island: Lesson #1
+-----------------------
+
+Howdy y'all!  OK, someone was buggin me about R/C flying, which I think
+I understand as Remote Control flying.  Bear in mind that I am not a pilot.
+What these people wanted was a way to watch their plane from a static 
+ground location as they flew it, or at least I think that's what they wanted.
+
+The enclosed .SET and .FLM file demonstrate a way to do this.  I set a Camera
+in prop slot 3, and turned on it's watch attribute, and made it watch prop
+1 which is the plane I am flying.  I also changed it's method to SEEK Prop 1.
+
+When I fly the stunt, all I have to do is press CTRL-F3 to see from the view
+of the camera in prop slot 3, and I have my remote control view for flying.
+
+You can expand on this idea and place cameras in several locations for 
+multiple remote views of your flight.  As you move out of range of one, you
+can switch to the next, and never have to even use the pilot view.
+
+I hope this helps some of you out.  I will try to do more of these in the 
+future if you enjoy this one.
+
+Dave Arnspiger
+Disney SYSOP
+

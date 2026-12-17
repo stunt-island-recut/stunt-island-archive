@@ -1,0 +1,13 @@
+	settemp	d:\temp
+
+	new	res\myplanes,126
+#names	text	My Objects
+
+	text	Object 1
+	text	Object 2
+
+	setdir	objects\
+
+object1	object	object1.bin
+object2	object	object2.bin
+

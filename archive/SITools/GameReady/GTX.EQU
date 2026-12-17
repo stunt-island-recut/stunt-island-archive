@@ -1,0 +1,8 @@
+TestOb1	equ	07E02h
+TestOb2	equ	07E03h
+TestOb3	equ	07E04h
+TestOb4	equ	07E05h
+TestOb5	equ	07E06h
+TestOb6	equ	07E07h
+TestOb7	equ	07E08h
+TestOb8	equ	07E09h

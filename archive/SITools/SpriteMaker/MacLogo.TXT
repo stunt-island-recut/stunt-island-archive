@@ -1,0 +1,10 @@
+        settemp c:\temp\temp.tmp
+        new     MacLogo, 30
+
+FRAME1    bin MacLogo.SPR
+
+   
+
+
+
+

@@ -1,0 +1,99 @@
+Terminus Controls
+
+
+Joystick and Mouse 
+Pitch  Joystick A, Axis 1 
+Yaw  Joystick A, Axis 0 
+
+Flight Controls 
+Pitch Up  Down 
+Pitch Down  Up 
+Yaw Left  Left 
+Yaw Right  Right 
+Roll Left  End 
+Roll Right  PgDn 
+Increase Thrust Level  E 
+Decrease Thrust Level  D 
+Toggle Inertia Compensator  C 
+Flight Lock Toggle  F 
+Thruster Forward  A 
+Thruster Reverse  Z 
+Thruster Left  Q 
+Thruster Right  W 
+Thruster Up  S 
+Thruster Down  X 
+Stop Ship  Tab 
+
+Weapons and Targeting 
+Fire Weapon  Space 
+Fire Weapon  Joystick A, Button 0 
+Select Weapon  Enter 
+Select Weapon  Joystick A, Button 1 
+Toggle Multifire  M 
+Fire Flare  / 
+Increase Scanner Range  = 
+Decrease Scanner Range  - 
+Next Target  K 
+Closest Target  J 
+Target Closest to Center  U 
+Target Incoming Missile  I 
+Target Next Missile  N 
+Target Next Earth Military Ship  L 
+Target Next Mars Military Ship  ; 
+Target Next Marauder Ship  ' 
+Target Next Other Ship  O 
+Return to Previous Targets H 
+Cycle Target Subsystems  G 
+Clear Target Subsystem  B 
+Target Nearest Turret  Y 
+Target Communicating Ship  0 
+
+Miscellaneous Ship Functions 
+Main Power  <Ctrl>-P 
+Dock  <Ctrl>-D 
+Transmit Audio  R 
+Chat  T 
+Enter Command  / 
+Comm Command Menu  ` 
+Navigation  <Ctrl>-N 
+Engineering  <Ctrl>-E 
+Communications  <Ctrl>-C 
+Personal Info  <Ctrl>-I 
+Activate Vortex Gates  V 
+Self Destruct  <Ctrl>-delete 
+Request Assistance  <Ctrl>-H 
+Cycle First MFD  , 
+Cycle Second MFD  . 
+Send comm signal: Destroy my target  1 
+Send comm signal: Destroy target subsystem  2 
+Send comm signal: Disable my target  3 
+Send comm signal: Cover me  4 
+Send comm signal: Protect my target  5 
+Send comm signal: Target jettison cargo  6 
+Send comm signal: Ignore previous orders  7 
+Aux Device 1  <Ctrl>-1 
+Aux Device 2  <Ctrl>-2 
+Aux Device 3  <Ctrl>-3 
+Aux Device 4  <Ctrl>-4 
+Aux Device 5  <Ctrl>-5 
+
+View Controls 
+Front  F1 
+Left  F3 
+Right  F4 
+Rear  F2 
+Up  F5 
+Down  F6 
+Chase  F7 
+Weapon  F8 
+Target  F9 
+External Padlock  <Ctrl>-F7 
+Increase Zoom  ] 
+Decrease Zoom  [ 
+
+Game Controls 
+Escape  Esc 
+Pause  P 
+Screenshot  F11 
+Demo Record Toggle  F12 
+Server Diagnostic Screen  <Ctrl>-S 
