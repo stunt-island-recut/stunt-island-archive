@@ -25,6 +25,8 @@ def main():
     files.mkdir(parents=True)
     shutil.copyfile(root / "index.html", output / "index.html")
     shutil.copyfile(source / "SI_Archive_Readme.txt", files / "SI_Archive_Readme.txt")
+    shutil.copyfile(root / "catalog.json", files / "catalog.json")
+    shutil.copytree(root / "thumbs", files / "thumbs")
     index = {}
     for path in source.rglob("*"):
         if (path.suffix.upper() not in {".FLM", ".TKE", ".ALL", ".SET"}

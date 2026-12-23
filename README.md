@@ -38,6 +38,14 @@ loads a small index and requests individual files during playback.
 286 of 566 films have matching ALL packs. Two takes share these packs.
 The remaining films and takes need a local game folder.
 
+`catalog.json` and `thumbs/` hold each film's length and thumbnail, plus
+the title, director, year and description from Doug's
+[film list](archive/Films/SI_Films_Feb_2026.xlsx). Both are generated.
+After archive changes, build the native player in the
+`stunt-island-recut` checkout and run
+`python3 catalog.py --film-player ../stunt-island-recut/result/bin/stunt-film ../StuntIsl`
+with Pillow installed. Finished pictures are kept. Pass `--redraw` to replace them.
+
 For local playback, run `python3 library.py --symlink` here once, then
 `nix run .#film-player-wasm` from a sibling `stunt-island-recut` checkout.
 Move the generated `public/` aside and regenerate it after archive changes.

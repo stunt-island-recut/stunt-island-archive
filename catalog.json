@@ -1,0 +1,4347 @@
+{
+ "sha256-+2zJIb0E38KBhgISnOHj1jzBhR02lYW9Va8RHVgersE=": {
+  "description": "Cow goes on rampage",
+  "director": "Brad Simpson",
+  "seconds": 268.5,
+  "thumb": "fb6cc921bd04dfc2.webp",
+  "title": "One Angry Cow",
+  "year": "1995"
+ },
+ "sha256-+3nkC4axStUNA8nnsk8hv1cixxYrBqlD6jFYShs87UI=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "J",
+  "seconds": 227.6,
+  "thumb": "fb79e40b86b14ad5.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-+PMtvv5ifSOedEfNgdXh66GGWkuCZ8620TQvnlcKd6c=": {
+  "description": "Boba Fett character animation",
+  "director": "Chris Hagerthy",
+  "seconds": 36.0,
+  "thumb": "f8f32dbefe627d23.webp",
+  "title": "Boba Fett Skiing",
+  "year": "1997"
+ },
+ "sha256-+V+P5I0TZJX14BDUwXTrweZJZh7Yojx5v4abARlW7n8=": {
+  "description": "Mockumentary-style film about the third part of the Labor Day trilogy",
+  "director": "Josh Horowitz",
+  "part": "FLAGDAY1",
+  "seconds": 522.6,
+  "thumb": "f95f8fe48d136495.webp",
+  "title": "Flag Day",
+  "year": "1999"
+ },
+ "sha256-+eFhZL8ZGfDhI14Jo4MDVWC1k2X2ERRpu+wXmbK9WdE=": {
+  "description": "R2D2 scene from Star Wars",
+  "director": "Dean Newbury",
+  "seconds": 85.3,
+  "thumb": "f9e16164bf1919f0.webp",
+  "title": "Star Wars: Jundland Waste trailer",
+  "year": "1999"
+ },
+ "sha256-+gr/UVE5LjqDnqK+BnCOwN/C1TfdzsTWiSnOe44z5JM=": {
+  "description": "Creative prop use. Post-apocalyptic",
+  "director": "Wayne Poe",
+  "seconds": 86.9,
+  "thumb": "fa0aff5151392e3a.webp",
+  "title": "Reece's Requiem",
+  "year": "1994"
+ },
+ "sha256-+zS2OKg/usVWeHk5yIH6nyJ/ZjBOOtljUsVImLW5e/8=": {
+  "description": "Monster truck drunken rampage",
+  "director": "Kevin Day & Jeff Rahn",
+  "seconds": 234.1,
+  "thumb": "fb34b638a83fbac5.webp",
+  "title": "Joyride",
+  "year": "1992"
+ },
+ "sha256-/5zAqRiceALqlPORznYGTKjMPkRrxY55AmVvGO/mibk=": {
+  "seconds": 14.1,
+  "thumb": "ff9cc0a9189c7802.webp"
+ },
+ "sha256-/6Z88y7UOcxj2LeNpwSf8kL3xh08nZEO9L8BxhfTeJg=": {
+  "description": "Weird, people smashed with rocks",
+  "director": "Billy Benson",
+  "seconds": 35.8,
+  "thumb": "ffa67cf32ed439cc.webp",
+  "title": "Smash",
+  "year": "1993"
+ },
+ "sha256-/70sAAgPrcnL6Ff//WZPyhRNRG3dEgjsbLWjqOZlyvw=": {
+  "description": "Corsair vs. boats and jeeps",
+  "director": "Barry Johnson",
+  "seconds": 82.0,
+  "thumb": "ffbd2c00080fadc9.webp",
+  "title": "Jeep Fall",
+  "year": "1993"
+ },
+ "sha256-/RT7EAfGd7TVMK4tAFYuKPlnplwEJbe4Jf3IHgoY2Mc=": {
+  "description": "Planes attack fleet, ships retaliate",
+  "director": "Paal A. Woje and Eirik Wilkinson",
+  "seconds": 445.5,
+  "thumb": "fd14fb1007c677b4.webp",
+  "title": "Attack on the USS Nimitz",
+  "year": "1994"
+ },
+ "sha256-/YKPPJcyHz2qbnI6XOXTh/b0ECQgKnyWkPKDdx7TLF0=": {
+  "seconds": 23.0,
+  "thumb": "fd828f3c97321f3d.webp"
+ },
+ "sha256-/juZ8Ym2WNDAL2r101LrELhWw305ufR7srcanBr48s0=": {
+  "description": "SR-71 takes off and spies on Russia",
+  "director": "Scott Crismas",
+  "title": "SR-71 Recon Mission"
+ },
+ "sha256-/oDPnlpxdl97byYNejrg+fobbnUe7lonJvIOGFIcquM=": {
+  "seconds": 19.3,
+  "thumb": "fe80cf9e5a71765f.webp"
+ },
+ "sha256-/ruwMqFi1tOvR1xs2BJ4g5LRdqCBaZfIW0XgmLJb17U=": {
+  "seconds": 11.7,
+  "thumb": "febbb032a162d6d3.webp"
+ },
+ "sha256-/tyTGGzuFZB+/20gBZlnjxQ0dGstOOoCJl03mHnlInM=": {
+  "seconds": 11.6,
+  "thumb": "fedc93186cee1590.webp"
+ },
+ "sha256-01KhiITn3bltNgkA8tnOJ7mT+G8hm47zc55Lol04jOE=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "SZ4",
+  "seconds": 152.5,
+  "thumb": "d352a18884e7ddb9.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-0Akb4AEfK4W0bydpFjRMibNjrlCqqsmgRm6csCKO/3c=": {
+  "description": "Based on a sketch by Les Luthiers",
+  "director": "Fernando Cordoba",
+  "seconds": 283.4,
+  "thumb": "d0091be0011f2b85.webp",
+  "title": "El Asesino Misterioso",
+  "year": "1997"
+ },
+ "sha256-0FKBB0QLzwZEWB0G51wQu7YvPZOAU8n7woJfl98dQxk=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-5",
+  "seconds": 147.0,
+  "thumb": "d0528107440bcf06.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-0FiDB0pIwF0g8ccBHDJVh/sbKUU4cyzgbqVPms1YkGI=": {
+  "description": "Trailer for Windstorm",
+  "director": "Andrew Morganroth",
+  "seconds": 39.9,
+  "thumb": "d05883074a48c05d.webp",
+  "title": "Windstorm Preview",
+  "year": "2000"
+ },
+ "sha256-0RbmSizgqJvR7mbVU9E6a4fHKE+cy56ax5i7xxrwep0=": {
+  "description": "Weird",
+  "director": "Tim Edmonds",
+  "seconds": 109.3,
+  "thumb": "d116e64a2ce0a89b.webp",
+  "title": "Nightmare on Stunt Island",
+  "year": "1994"
+ },
+ "sha256-0Xvn73fXJDi7l6JaakgIXzKRvE1SiQCt6tv7GLH3/kM=": {
+  "description": "Music video based on Rush song",
+  "director": "Wayne Poe",
+  "seconds": 309.4,
+  "thumb": "d17be7ef77d72438.webp",
+  "title": "Red Barchetta",
+  "year": "1997"
+ },
+ "sha256-0wYmrXmo9Lmhgk0mbAoKd/oitP3o4gZCNoRXsm7Kr/Q=": {
+  "description": "Documentary style",
+  "director": "William R Romig Jr.",
+  "seconds": 1127.7,
+  "thumb": "d30626ad79a8f4b9.webp",
+  "title": "The History of Flight",
+  "year": "1996"
+ },
+ "sha256-0zqgaULUHJCbaYdzvBAOnaS9MiftC11rTBZ1Ozo+uzk=": {
+  "description": "Tupolev vs. military base, slow but great sets",
+  "director": "Tom Minton",
+  "seconds": 293.1,
+  "thumb": "d33aa06942d41c90.webp",
+  "title": "IN-COMMING",
+  "year": "1992"
+ },
+ "sha256-19Qv9BjvdhYqH3tSJ3ycdjsDLVOTTqONRO6Cyc/SZg8=": {
+  "seconds": 5.1,
+  "thumb": "d7d42ff418ef7616.webp"
+ },
+ "sha256-1Afmm4VdCuqtHHN77EYSguCyEARQPhRYELpXg1iqZfQ=": {
+  "seconds": 6.5,
+  "thumb": "d407e69b855d0aea.webp"
+ },
+ "sha256-1EhMD3WL/GzvvkxQbqNX9+PlsNBPyHrAJOh/kYC7yXU=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "SZ2",
+  "seconds": 250.9,
+  "thumb": "d4484c0f758bfc6c.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-1KuVx8ssJpe7dSd/4M9YsEu3s6WekRZPHZYr4Cr2CmM=": {
+  "description": "Humorous ad for vehicle destruction game",
+  "director": "Dean Newbury",
+  "seconds": 241.0,
+  "thumb": "d4ab95c7cb2c2697.webp",
+  "title": "Vigilante 5",
+  "year": "2000"
+ },
+ "sha256-1KwZUUJrNRVkHegqKbPq8Q4s1LsHQiCBjjYZMzP1q+s=": {
+  "description": "Star Wars parody with trucks and cows",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "TW1-1",
+  "seconds": 488.0,
+  "thumb": "d4ac1951426b3515.webp",
+  "title": "Truck Wars",
+  "year": "1997"
+ },
+ "sha256-1QRPqgq2ml6NzsJ/vt0RNQL+apYLiqXT0gnEK0vUt2A=": {
+  "description": "Well-produced, chasing the Unknown Soldier",
+  "director": "Brian Gardiner",
+  "part": "SOLDIER",
+  "seconds": 437.4,
+  "thumb": "d5044faa0ab69a5e.webp",
+  "title": "The Unknown Soldier",
+  "year": "1997"
+ },
+ "sha256-1Yh+ZerK6NHyMtb05byVQLdpxNOq1oZttV0nvTcUkeM=": {
+  "seconds": 12.7,
+  "thumb": "d5887e65eacae8d1.webp"
+ },
+ "sha256-1kLrQ52d+9XVwmrD8G3agRjfZkGYkKcuNOxGBdHDhSE=": {
+  "seconds": 10.5,
+  "thumb": "d642eb439d9dfbd5.webp"
+ },
+ "sha256-1mL4RELb2UW4tAk7UAbgVtaRYMy1N8NQFBvURlX87gU=": {
+  "seconds": 21.1,
+  "thumb": "d662f84442dbd945.webp"
+ },
+ "sha256-22Y1jhUweSrdYcje+nmAF0659Z9Q5IOhoojVULgQRuU=": {
+  "seconds": 8.7,
+  "thumb": "db66358e1530792a.webp"
+ },
+ "sha256-24yUXudahAvqivab3bnOK9GsTvleVTnMAWpj1H4C3V4=": {
+  "description": "Middle East Israel/Iraq conflict",
+  "director": "Brian Key",
+  "seconds": 478.6,
+  "thumb": "db8c945ee75a840b.webp",
+  "title": "Counterstrike",
+  "year": "1993"
+ },
+ "sha256-28Qcj/YdTHp8yaPc7jbgC+5gPy03U+1BeHemH8kyBRI=": {
+  "seconds": 13.6,
+  "thumb": "dbc41c8ff61d4c7a.webp"
+ },
+ "sha256-2EFdzt16g/gtBZUCGuXoohhyo71KOU6Er8HZReLPrOg=": {
+  "description": "Fire animation effect",
+  "director": "Dave Palmowski",
+  "seconds": 50.4,
+  "thumb": "d8415dcedd7a83f8.webp",
+  "title": "Fire effect",
+  "year": "2001"
+ },
+ "sha256-2OZhLTe/QidfyA0deVnxIAeaPe5PXvFk5JPexfGoFhI=": {
+  "seconds": 7.1,
+  "thumb": "d8e6612d37bf4227.webp"
+ },
+ "sha256-2b9aA3iUaFlz5ueIB7oiTsT8v9tr/ua/1FI0XUNjmmY=": {
+  "description": "Jets in aqueduct, includes set",
+  "director": "Jeremy Reaban",
+  "seconds": 56.2,
+  "thumb": "d9bf5a0378946859.webp",
+  "title": "Aqueduct Chase",
+  "year": "1992"
+ },
+ "sha256-2hEelbps1IY1ICV25M4UhflDeXqiUz7e+0O2yaxv250=": {
+  "description": "How it could have happened",
+  "director": "Simon Partridge",
+  "seconds": 168.6,
+  "thumb": "da111e95ba6cd486.webp",
+  "title": "Tango & Cash: A Stunt Island Film",
+  "year": "1995"
+ },
+ "sha256-2lueBC8dU5xDgIlGl+5lgO1QtibMngCIrWaNxYe0OH8=": {
+  "description": "Amazing props & enhancements",
+  "director": "Dave Palmowski",
+  "seconds": 157.9,
+  "thumb": "da5b9e042f1d539c.webp",
+  "title": "UFO Command Act II Trailer",
+  "year": "2000"
+ },
+ "sha256-3/Mvve/Ja7I1Gto/xoVev3vDvlZtnzL414gKxpq292U=": {
+  "seconds": 6.6,
+  "thumb": "dff32fbdefc96bb2.webp"
+ },
+ "sha256-32tIm+gP+ZvZP+zxirzoBv+w31hkwmY+zHdGioTlX+o=": {
+  "description": "Based on Howard Stern character",
+  "director": "Wayne Poe",
+  "seconds": 276.9,
+  "thumb": "df6b489be80ff99b.webp",
+  "title": "Fartman",
+  "year": "1994"
+ },
+ "sha256-34arNYBexOdBZePm7F3YKV4wHdzVtl0I6v2CAUYbHkU=": {
+  "description": "A-10s vs. Tanks",
+  "director": "Patrick Hartman",
+  "seconds": 46.9,
+  "thumb": "df86ab35805ec4e7.webp",
+  "title": "Desert Storm A-10 mission",
+  "year": "1994"
+ },
+ "sha256-39eCLrXeNk8XVikIrylcw4XsGI4eIsKxY51R5u35VKI=": {
+  "seconds": 346.5,
+  "thumb": "dfd7822eb5de364f.webp"
+ },
+ "sha256-3A2BeOT46wSCSQuIycgClYDOmQreXy8ka78L4ZjFVvI=": {
+  "description": "Planes landing in different locations",
+  "director": "Bill Lock",
+  "seconds": 172.3,
+  "thumb": "dc0d8178e4f8eb04.webp",
+  "title": "Ghost of a Warbird",
+  "year": "1993"
+ },
+ "sha256-3UjJwFkBT38y3Nqd7vKG5J7AAHdaY0Ts3RvEt5pLzmo=": {
+  "description": "Ruins and air combat, weird",
+  "director": "Tim White",
+  "seconds": 96.5,
+  "thumb": "dd48c9c059014f7f.webp",
+  "title": "Shooter",
+  "year": "1993"
+ },
+ "sha256-3VrzoAdtp5am7tkay7EglGdinwtwrB5LLvxcnLipNVk=": {
+  "description": "Cessna/737 crash on runway",
+  "director": "Gene Davis",
+  "seconds": 89.7,
+  "thumb": "dd5af3a0076da796.webp",
+  "title": "Final Approach",
+  "year": "1992"
+ },
+ "sha256-3c16ptaKRVvtRZzcsd+V9iecvHbhvyRwJ+Sm2A5J9e8=": {
+  "seconds": 29.1,
+  "thumb": "ddcd7aa6d68a455b.webp"
+ },
+ "sha256-3xmWqJHkapvYbXUbP+Sz+Ur0AZyr6HQusdhTk/T9x6U=": {
+  "description": "F/A-18 vs. MIG-29 dogfight",
+  "director": "Kurt Frymire",
+  "seconds": 119.9,
+  "thumb": "df1996a891e46a9b.webp",
+  "title": "F-18/Mig-29 Dogfight",
+  "year": "1992"
+ },
+ "sha256-43VDbCXtgaxJcZUDE9WkiC+YzMBWz+kUS3IkHQSjjEc=": {
+  "description": "Man being hanged, Pitts vs. Cows",
+  "director": "Chris McNulty",
+  "seconds": 80.2,
+  "thumb": "e375436c25ed81ac.webp",
+  "title": "Hang in There",
+  "year": "1992"
+ },
+ "sha256-44j3Du6QyB3V0FzlqnYxzCy7wF8xYZAo7GovWrFauws=": {
+  "description": "747 explodes, shuttle lands",
+  "director": "Unknown",
+  "seconds": 156.0,
+  "thumb": "e388f70eee90c81d.webp",
+  "title": "Shuttle Takeoff",
+  "year": "1993"
+ },
+ "sha256-49gyxOZgu9Ovk641otKiWusGauLDGXfMOU6Qkxprnf4=": {
+  "description": "Trailer for The American Crisis",
+  "director": "Meatbomb",
+  "seconds": 86.8,
+  "thumb": "e3d832c4e660bbd3.webp",
+  "title": "The American Crisis Promo",
+  "year": "1998"
+ },
+ "sha256-4Bz2AkrkhqmCxpJey/3crXqp00jrzokLas4eHtovaCg=": {
+  "seconds": 26.0,
+  "thumb": "e01cf6024ae486a9.webp"
+ },
+ "sha256-4Fxyv5/MkT8VoTbYipU+Fd1zfcPZW3TRwqasPzfYZeo=": {
+  "seconds": 3.8,
+  "thumb": "e05c72bf9fcc913f.webp"
+ },
+ "sha256-4J73sejExdUisu0V0oWJhzD3feM6riFCwphAykG/e2U=": {
+  "description": "Built in film",
+  "director": "Disney",
+  "seconds": 23.8,
+  "thumb": "e09ef7b1e8c4c5d5.webp",
+  "title": "Balloon Stunt",
+  "year": "1992"
+ },
+ "sha256-4JC6azJWlSRw1m4hMF4oPQ7JjQKSOhGTCxxbkRg6kDU=": {
+  "description": "Police car aerial chase",
+  "director": "Yen Chen",
+  "seconds": 171.6,
+  "thumb": "e090ba6b32569524.webp",
+  "title": "Super Police Car",
+  "year": "1992"
+ },
+ "sha256-4Qfr5pHFIhHBglj3thWm0c5ffobjLdy3YT5vgPT9rQc=": {
+  "description": "Air combat",
+  "director": "Shogo Iwai.",
+  "seconds": 79.7,
+  "thumb": "e107ebe691c52211.webp",
+  "title": "F-16 vs Mirage 2000",
+  "year": "1994"
+ },
+ "sha256-4SOpobKvDl3ph4+ZoMn8GILnWMnKJ/h4BRyB+/2Vh/U=": {
+  "description": "Demonstration of Phalanx gun in action",
+  "director": "Adam Soloway",
+  "seconds": 52.4,
+  "thumb": "e123a9a1b2af0e5d.webp",
+  "title": "Phalanx Gun",
+  "year": "1993"
+ },
+ "sha256-4X7vkMS+iLnoO0hvvDr/yuWDVhWXny23WdKjWWMEteI=": {
+  "description": "Dad stunts: Hit the target with your wing",
+  "director": "Thomas R.S. Savage",
+  "seconds": 42.4,
+  "thumb": "e17eef90c4be88b9.webp",
+  "title": "You Can't Touch This",
+  "year": "2002"
+ },
+ "sha256-4c322qdyELKNLp2vtIZU80KGqi+K12YD6Tc1aMBn8nU=": {
+  "description": "Crime film with nice stunts, Acts 2-4 missing",
+  "director": "Matthew Muhl",
+  "seconds": 300.0,
+  "thumb": "e1cdf6daa77210b2.webp",
+  "title": "The Common Ground",
+  "year": "1999"
+ },
+ "sha256-4dkbUD4CAuIGxjtJRoeACWqpQkKNVFAGO6sbwSNZU9c=": {
+  "description": "Barnstormer stunt with music",
+  "director": "Dan Rosenbaum",
+  "seconds": 39.4,
+  "thumb": "e1d91b503e0202e2.webp",
+  "title": "Flying Through the Barn",
+  "year": "1993"
+ },
+ "sha256-4pGEoqkCC27hggkXlOnHLrvRojKw11M+Eu8cLUV7Ogk=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "S",
+  "seconds": 277.7,
+  "thumb": "e29184a2a9020b6e.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-59bqGYqXmPfL1wddsvpADlySI6rYRYMXodDyPLMvI5c=": {
+  "description": "Cessna under Bridge",
+  "director": "Lance Micklus",
+  "seconds": 65.6,
+  "thumb": "e7d6ea198a9798f7.webp",
+  "title": "Flying Under Golden Gate",
+  "year": "1992"
+ },
+ "sha256-5AqLqVpggpcwx7MUbxhHtSDm0/fWJFh2W0pc4V+vWlw=": {
+  "description": "A-10 shoots 747 and pilot ejects",
+  "director": "Scott Stephens",
+  "seconds": 111.1,
+  "thumb": "e40a8ba95a608297.webp",
+  "title": "Save the Coliseum",
+  "year": "1992"
+ },
+ "sha256-5rbuMmBOF7yXfHBKjtlovsuXI5HsOWrVJ4KihFPb5u0=": {
+  "seconds": 48.9,
+  "thumb": "e6b6ee32604e17bc.webp"
+ },
+ "sha256-5w5Rv0yyy5Cvrbf9oPkGqh0ipBRlwaNiimPpF3gqPKY=": {
+  "seconds": 11.7,
+  "thumb": "e70e51bf4cb2cb90.webp"
+ },
+ "sha256-6+eFcDAdEcD7x/EVCBHRrrmPsf6LW+EQZ6fG160I3+g=": {
+  "seconds": 22.5,
+  "thumb": "ebe78570301d11c0.webp"
+ },
+ "sha256-6+p+6YdxA3MKbuB4pEX18yaUnqs1CyJDikmDstwbBJk=": {
+  "description": "Weird Stonehenge film",
+  "director": "Joseph A Pena",
+  "seconds": 26.7,
+  "thumb": "ebea7ee987710373.webp",
+  "title": "The Meaning of Life"
+ },
+ "sha256-61Ss1vWVkYCTunWZPs3D6wPJDS4uHoVVY+oIPHq/nTQ=": {
+  "seconds": 10.7,
+  "thumb": "eb54acd6f5959180.webp"
+ },
+ "sha256-6F4rYLPe8VbySItixZkpJZaILCcG2TZfKEufVCGEWoI=": {
+  "seconds": 2.0,
+  "thumb": "e85e2b60b3def156.webp"
+ },
+ "sha256-6I7d9qvkTXfGG6vOQ8Jurl0Fay2fJ6qEkm8HMNq3DcE=": {
+  "description": "Alternate game intro",
+  "director": "Unknown",
+  "seconds": 44.9,
+  "thumb": "e88eddf6abe44d77.webp",
+  "title": "Tim Intro",
+  "year": "1994"
+ },
+ "sha256-6RADlMfc9FN2FhVlOfDqQdISdFzFVnASEFzxkd7izzc=": {
+  "seconds": 45.2,
+  "thumb": "e9100394c7dcf453.webp"
+ },
+ "sha256-6adE/5n8Fk/dl/IYatC+5/GeVMYOnXYMS/rEdG4jmIY=": {
+  "seconds": 9.7,
+  "thumb": "e9a744ff99fc164f.webp"
+ },
+ "sha256-6apI0L1t5PHqOEerdotaut6pXs9TZiMnOyGGiv0h87M=": {
+  "description": "Bus driver vs. People",
+  "director": "Rafael Tiffany",
+  "seconds": 62.4,
+  "thumb": "e9aa48d0bd6de4f1.webp",
+  "title": "The Homicidal Bus Driver",
+  "year": "1993"
+ },
+ "sha256-6elC1AyoqdaeM9ypzKnE1/IJ+92cMAuSMJeYPa3o9to=": {
+  "seconds": 42.6,
+  "thumb": "e9e942d40ca8a9d6.webp"
+ },
+ "sha256-6mZuuSdvdlsbtIDgkecEuC6HPSN8iLvK1H7A2iwrFiU=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "O",
+  "seconds": 367.7,
+  "thumb": "ea666eb9276f765b.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-6rnFzqa1iauo5EieVOwphj3j1VubN4tmiDXj92DWFJM=": {
+  "seconds": 27.0,
+  "thumb": "eab9c5cea6b589ab.webp"
+ },
+ "sha256-6taMRm44pQ7eq7CaX+Z4AZ6iFL/PA9TcFCVua3xBucI=": {
+  "description": "F-15 vs MIG-29. Slow",
+  "director": "Rich Nagel",
+  "seconds": 414.9,
+  "thumb": "ead68c466e38a50e.webp",
+  "title": "MiG death",
+  "year": "1994"
+ },
+ "sha256-6u44K3pzw8Ik7rJc2I/OfPJ7B+J7rXhLf136HNW5P2U=": {
+  "description": "Tutorial, plane ramming plane",
+  "director": "Dave Arnspiger",
+  "seconds": 68.0,
+  "thumb": "eaee382b7a73c3c2.webp",
+  "title": "Find & Hit Tutorial",
+  "year": "1993"
+ },
+ "sha256-6vctTuODpZJN4IEBtPxVbsvrN9OWW1V3MG42J7ZCrCg=": {
+  "seconds": 6.0,
+  "thumb": "eaf72d4ee383a592.webp"
+ },
+ "sha256-6vjLlcIrXiDskd+NkhX0dPyM/4vreSS2d0fru3Yj+IE=": {
+  "description": "P-51 vs. Traffic",
+  "director": "J.D. Bamboo",
+  "seconds": 49.6,
+  "thumb": "eaf8cb95c22b5e20.webp",
+  "title": "Wrong Place, Wrong Time",
+  "year": "1993"
+ },
+ "sha256-776OsLm5uiiY8LYXVhZXaYdy5tLHpqsOjNQaaaHKNU0=": {
+  "seconds": 80.1,
+  "thumb": "efbe8eb0b9b9ba28.webp"
+ },
+ "sha256-7ALqaym9OUViBTGIGKgmlY2TD2qr8XwG6zgnv3OcW/Y=": {
+  "description": "SI built in movie",
+  "director": "Disney",
+  "seconds": 28.3,
+  "thumb": "ec02ea6b29bd3945.webp",
+  "title": "Time of Day",
+  "year": "1992"
+ },
+ "sha256-7Fucw7cQSp0yX8auv9BY8neMk3GT9jytdH42SNahcOM=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC5",
+  "seconds": 239.0,
+  "thumb": "ec5b9cc3b7104a9d.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-7OaWsVZUXQdjpcf9DyXA1ByqmEo1K7mjRQI3INZZCE0=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "N",
+  "seconds": 126.4,
+  "thumb": "ece696b156545d07.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-7VF3h7tDu2ou+v3J4bJWAzpEA7va0nCMu8lV9iJZ444=": {
+  "seconds": 25.4,
+  "thumb": "ed517787bb43bb6a.webp"
+ },
+ "sha256-7VXZpU8PsncoV59JIA1XGMwYmj60IRciGLKGYqRGM+w=": {
+  "seconds": 19.3,
+  "thumb": "ed55d9a54f0fb277.webp"
+ },
+ "sha256-7VYwJPu1fnL/f4zz4PvA18jIkm3G0E2c6mqyrFw/THg=": {
+  "seconds": 40.9,
+  "thumb": "ed563024fbb57e72.webp"
+ },
+ "sha256-7d8jQqcceLaTjsHWHAdbf7z2TSGIEIYzkWencym7cyA=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-2",
+  "seconds": 197.7,
+  "thumb": "eddf2342a71c78b6.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-7db+b/lrplqvgTArC4KYbi8V+1vpYxEyznZ2I9ZrV9E=": {
+  "seconds": 14.0,
+  "thumb": "edd6fe6ff96ba65a.webp"
+ },
+ "sha256-7fmtacNUprUwv0dn0J6bkGIlFP03XX0bNWjsj8fWCoI=": {
+  "description": "Preview about being stalked, film never finished",
+  "director": "Adam Soloway",
+  "seconds": 114.2,
+  "thumb": "edf9ad69c354a6b5.webp",
+  "title": "STALKED Preview",
+  "year": "1993"
+ },
+ "sha256-7kaAqSuPp2KQglZSg9OgGmt9ra3ItIGvPg6bNRp3TGE=": {
+  "seconds": 5.5,
+  "thumb": "ee4680a92b8fa762.webp"
+ },
+ "sha256-7qY8T/bsESEp+AexZCol/yc8hWjxOR1hYEc8u6v6oIs=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "E3TEASER",
+  "seconds": 183.4,
+  "thumb": "eea63c4ff6ec1121.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-8D9GQFn9Z7UNLNTpNojOT5rWCeDdb2lttn3KeAWsNF4=": {
+  "description": "Dad stunts: Catering truck",
+  "director": "Thomas R.S. Savage",
+  "seconds": 113.6,
+  "thumb": "f03f464059fd67b5.webp",
+  "title": "The Making of a Movie",
+  "year": "2002"
+ },
+ "sha256-8Fvtm+HYlcGhxHc+LqoPOBtPlEN1/9RZSxphm2x1PMk=": {
+  "description": "SI built in movie",
+  "director": "Disney",
+  "seconds": 22.7,
+  "thumb": "f05bed9be1d895c1.webp",
+  "title": "F-16 Landing",
+  "year": "1992"
+ },
+ "sha256-8HcVhFcdCt6rOjml233p5B1EJVBWS5PmOC/84mK39XA=": {
+  "seconds": 10.3,
+  "thumb": "f0771584571d0ade.webp"
+ },
+ "sha256-8JXnKspEOI6pMLxCJ4slRdZPEf5Pa6Ms7IKN1YNqFrg=": {
+  "description": "USERSND missing",
+  "director": "Chuck Kadish",
+  "seconds": 125.4,
+  "thumb": "f095e72aca44388e.webp",
+  "title": "Take a Dip",
+  "year": "1993"
+ },
+ "sha256-8P7dIl5axym/WpJlzuZgGDUH6Zw1QwrQFbffZJiMawA=": {
+  "seconds": 11.9,
+  "thumb": "f0fedd225e5ac729.webp"
+ },
+ "sha256-8TUmubLerXslv0ThK2GaZHUA0BYfqNcAK1ZyNjtFRv4=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "B",
+  "seconds": 292.6,
+  "thumb": "f13526b9b2dead7b.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-8WP8i3BHRZIJFAqteMWaAJt6QRA9HddDUwbV4MYqJ/U=": {
+  "description": "Disney Demo, Movie (Part 1)",
+  "director": "Disney",
+  "seconds": 172.3,
+  "thumb": "f163fc8b70474592.webp",
+  "title": "Demo #3 Movie A",
+  "year": "1992"
+ },
+ "sha256-8XzF3A485LKFNaf5DspgC96UIn7AgX7uJ31TrlMPMXI=": {
+  "seconds": 11.2,
+  "thumb": "f17cc5dc0e3ce4b2.webp"
+ },
+ "sha256-8bK8KIYemSkUIuAFzM5cjlaJIT7ghcYJV9HYpICl79Q=": {
+  "seconds": 17.3,
+  "thumb": "f1b2bc28861e9929.webp"
+ },
+ "sha256-8hWZPmnBtRpss4xLhXivF3EKxAwqzFRcC04D5GHWCkY=": {
+  "description": "Explosion effect demo",
+  "director": "Dean Newbury",
+  "seconds": 22.0,
+  "thumb": "f215993e69c1b51a.webp",
+  "title": "Explosion Effect",
+  "year": "2001"
+ },
+ "sha256-8i/otgu+dyZojtMotYmY4X3b5VKbBA3H/xFYGWgImXc=": {
+  "description": "Humorous film about teacher's motorcycle crash",
+  "director": "Bobby Allaire",
+  "seconds": 447.3,
+  "thumb": "f22fe8b60bbe7726.webp",
+  "title": "Mr. Resciniti's Motorcycle Crash",
+  "year": "1996"
+ },
+ "sha256-8jO/7RmEzb4nPY6gPN1f38fukM3gjflJMSio3Ql1PSY=": {
+  "seconds": 9.2,
+  "thumb": "f233bfed1984cdbe.webp"
+ },
+ "sha256-8kA9zS2oc75HyJbnflTJPa0mbd3ZxdPHUB1j6aTMvc4=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLO10",
+  "seconds": 83.0,
+  "thumb": "f2403dcd2da873be.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-9Gmax0vFf3Gnx4MF8IeDFPAgK1J+pLDBkQK/AKgfO9A=": {
+  "seconds": 22.5,
+  "thumb": "f4699ac74bc57f71.webp"
+ },
+ "sha256-9GrPlDozbGNf3fZUimMyFC0eC0YYmsjxsvLoEgoZuBQ=": {
+  "seconds": 48.7,
+  "thumb": "f46acf943a336c63.webp"
+ },
+ "sha256-9I1W2RNzoTWWc8j/Q00eMErfnRSGW1FHfYY8EZM4HbE=": {
+  "seconds": 5.1,
+  "thumb": "f48d56d91373a135.webp"
+ },
+ "sha256-9JgipCagh5XRIvv38zzOYUyUa4FHKqhezsNkNIKYJTk=": {
+  "seconds": 14.9,
+  "thumb": "f49822a426a08795.webp"
+ },
+ "sha256-9Psv0zY6XOaVvIq8pzeg3LAkyy3SH3w9iijxPlQWn7A=": {
+  "seconds": 8.1,
+  "thumb": "f4fb2fd3363a5ce6.webp"
+ },
+ "sha256-9TwZWnWHU0Glybp22ucG3ghVLiowJYcI7A+lrVuZTgg=": {
+  "seconds": 14.6,
+  "thumb": "f53c195a75875341.webp"
+ },
+ "sha256-9VF0SZ3mKlJ8AONBqjI2PsRUCIjssp6e9sRkyiM0968=": {
+  "description": "Plane crash. Very slow",
+  "director": "Unknown",
+  "seconds": 182.4,
+  "thumb": "f55174499de62a52.webp",
+  "title": "LAX Crash",
+  "year": "1992"
+ },
+ "sha256-9Z/u0lL+BAKZDs0qet35huJ0SHCe72vs5nu8FJoqpMg=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC1",
+  "seconds": 247.9,
+  "thumb": "f59feed252fe0402.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-9biawANqfUG806qLxz6sleepjW+ISa8SfFAL9RQJKPI=": {
+  "description": "Flying Mausoleum",
+  "director": "Mark O'Byrne",
+  "seconds": 973.8,
+  "thumb": "f5b89ac0036a7d41.webp",
+  "title": "Terror of the Mausoleum",
+  "year": "1993"
+ },
+ "sha256-9cZK37inbmTAOccL1LfxiJYLMy3ZT5p72Q1wEN5fGDw=": {
+  "seconds": 4.4,
+  "thumb": "f5c64adfb8a76e64.webp"
+ },
+ "sha256-9gXtKCSL2DRts294MaRSCNjhoet42gNgj8YG/M1x40c=": {
+  "description": "Not complete, a stunning cinematic experience about UFOs invading earth",
+  "director": "Dave Palmowski",
+  "part": "PART02B",
+  "seconds": 172.7,
+  "thumb": "f605ed28248bd834.webp",
+  "title": "UFO Command Act II",
+  "year": "2001"
+ },
+ "sha256-9lTnZO6W9h5vcbioBf+0ccM7OKcX2Q3MCd0bTG1MOhU=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "K",
+  "seconds": 143.2,
+  "thumb": "f654e764ee96f61e.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-9ogq57aEF7wLpYcdl84tLUrJQuOenF+0RD10WdW73Sw=": {
+  "seconds": 15.7,
+  "thumb": "f6882ae7b68417bc.webp"
+ },
+ "sha256-9yVIqsT19G/way8ecvAE5q8mcQMvZMOXod9PfxOCvxM=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "SZPROMO",
+  "seconds": 34.3,
+  "thumb": "f72548aac4f5f46f.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-9ygYKK4a8WcenU07h0GUYI45fMV4oNi2z1EpXn9+F3k=": {
+  "description": "Cow shoots planes. Very slow",
+  "director": "Axeman",
+  "seconds": 663.7,
+  "thumb": "f7281828ae1af167.webp",
+  "title": "A Cow's Revenge",
+  "year": "1994"
+ },
+ "sha256-A13TKlQbcoNG1u7Pfn0V953AsPezamW7w0kQbY0YJzU=": {
+  "description": "Arms deal, slow",
+  "director": "Steve St.John",
+  "seconds": 1140.9,
+  "thumb": "035dd32a541b7283.webp",
+  "title": "The Bigman",
+  "year": "1995"
+ },
+ "sha256-A2nzerfDJjukIgYeMl0aSI4ngj6apnIrbWUSjE+RnPs=": {
+  "seconds": 24.2,
+  "thumb": "0369f37ab7c3263b.webp"
+ },
+ "sha256-A6QHPCUe00+6OtSFtAPV2hiK3D0bIMFTlBVmz9S9ohI=": {
+  "description": "Preview for Mickey's Return",
+  "director": "Christian Zane",
+  "seconds": 153.7,
+  "thumb": "03a4073c251ed34f.webp",
+  "title": "Mickey's Return Preview",
+  "year": "1993"
+ },
+ "sha256-A6V9iqQpLMmmTf8Ts9kKVAmTM5ih0jyqRzfJO7OrRJ4=": {
+  "seconds": 6.1,
+  "thumb": "03a57d8aa4292cc9.webp"
+ },
+ "sha256-AIYzQwt8In2yJ9dQEam5NgHDKvtT/7XFEBjZsNVMU7o=": {
+  "seconds": 6.0,
+  "thumb": "008633430b7c227d.webp"
+ },
+ "sha256-AawXAQuisdRZVANW0yl/CG38HhaZnZB8KtD2tH3a/7w=": {
+  "description": "Aliens reach earth",
+  "director": "Lance Micklus",
+  "seconds": 185.1,
+  "thumb": "01ac17010ba2b1d4.webp",
+  "title": "Take Me To Your Leader",
+  "year": "1992"
+ },
+ "sha256-Ajk2rrDIYpx64UQSxMbraGkMUpdftFJJMZ1gBzKGWVc=": {
+  "description": "Pitts fly around",
+  "director": "Tim Edmonds",
+  "seconds": 168.0,
+  "thumb": "023936aeb0c8629c.webp",
+  "title": "Stunt flying pitts special"
+ },
+ "sha256-AwqCSRw1rSts+fRkPdiEoc9mOTY5XTVIiSPJw+ol66E=": {
+  "seconds": 35.0,
+  "thumb": "030a82491c35ad2b.webp"
+ },
+ "sha256-BDUuJUxfiBPo6ywR6j90I7b+1YGzefMKMAPnUkAatL8=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "E",
+  "seconds": 354.9,
+  "thumb": "04352e254c5f8813.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-BIomfAulJpBzLjj1Nc3mcZdqGuXX5Kf9AZsUJuOlAqk=": {
+  "description": "Credit sequence for Core Conspiracy",
+  "director": "Dave Palmowski",
+  "seconds": 35.0,
+  "thumb": "048a267c0ba52690.webp",
+  "title": "Core Conspiracy Credits",
+  "year": "1999"
+ },
+ "sha256-BV894V/jNKzDK61NyburGFFA4XM5fJx1qVA+ZdzT0FM=": {
+  "description": "Stunt man Maxx Stunt",
+  "director": "Courtney Jackson",
+  "seconds": 310.0,
+  "thumb": "055f3de15fe334ac.webp",
+  "title": "Maxx Stunt",
+  "year": "1992"
+ },
+ "sha256-BWYd7tqyMweGKkZ2OYNo+GZQHf9W/BEKBBSe9USxbg0=": {
+  "seconds": 155.6,
+  "thumb": "05661deedab23307.webp"
+ },
+ "sha256-Bs+VaTJnSL/WkOxL/tXoUwrgP6H3EqaG1z1eoWLbl7o=": {
+  "description": "Air war US vs. Iraq",
+  "director": "Meatbomb",
+  "seconds": 722.2,
+  "thumb": "06cf9569326748bf.webp",
+  "title": "Terror of the Skies",
+  "year": "1996"
+ },
+ "sha256-C2EjUKnEGIhsDmApVSVB7UUWp9xVGPryWvfnKqdoASM=": {
+  "seconds": 9.5,
+  "thumb": "0b612350a9c41888.webp"
+ },
+ "sha256-CRJ5Kf/3E0Ah9ymBU3ev6jLxwnzdPHgvq+UCGckQk74=": {
+  "description": "Pitts Specials fly by",
+  "director": "Doug Armknecht",
+  "seconds": 7.1,
+  "thumb": "09127929fff71340.webp",
+  "title": "Pitts Test",
+  "year": "2000"
+ },
+ "sha256-CaTIPNsZ+CvaKNfWUcHhbCxNEEfdSDUB4kHPH6W/bE4=": {
+  "description": "War Epic",
+  "director": "Keith Heitmann",
+  "seconds": 659.9,
+  "thumb": "09a4c83cdb19f82b.webp",
+  "title": "Winds of War",
+  "year": "1993"
+ },
+ "sha256-CcFTfiAp8oGRLj538o0J6NufXykDW5Csd3bkj8K8z0s=": {
+  "seconds": 14.8,
+  "thumb": "09c1537e2029f281.webp"
+ },
+ "sha256-CnTZbP+1e7Qy9P0+Vuz1QlF0BZQ+nI8w5Y0u0S6y+1M=": {
+  "description": "Bank robber on train",
+  "director": "Patrick Hartman",
+  "seconds": 54.1,
+  "thumb": "0a74d96cffb57bb4.webp",
+  "title": "Film of Bank Robbery",
+  "year": "1994"
+ },
+ "sha256-CoBlxadk7/+ofyGZpabjyHG5bOrBMdp8hu8gQeB3sDQ=": {
+  "description": "Monster truck vs. limo",
+  "director": "Craig Weinman",
+  "seconds": 12.5,
+  "thumb": "0a8065c5a764efff.webp",
+  "title": "Bigfoot",
+  "year": "1993"
+ },
+ "sha256-CyrBdxpSuyPVFip7HUgBJ1Sp3DMxAircgDAvra8iQW4=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-3",
+  "seconds": 76.0,
+  "thumb": "0b2ac1771a52bb23.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-D2Pc3+WyMJZax3mkUKximXqHoXGaEv0r7wmg0j0z1sA=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "GAVIN",
+  "seconds": 271.6,
+  "thumb": "0f63dcdfe5b23096.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-D3FVNqTqzx99xdXfLlXAInDskO+gPPQjgSyu0BDy2uA=": {
+  "seconds": 6.9,
+  "thumb": "0f715536a4eacf1f.webp"
+ },
+ "sha256-DDOXCK+IkPvN54LFW0/mNdxs/VH7Tg8p8kc7mjRHpl8=": {
+  "seconds": 20.5,
+  "thumb": "0c339708af8890fb.webp"
+ },
+ "sha256-DECM+0DSk8w0nHfRkaeTYwr7GLtA+4UnEgujrHtqNZs=": {
+  "description": "Palm tree intro scene for SI Central YouTube channel",
+  "director": "Doug Armknecht",
+  "seconds": 22.3,
+  "thumb": "0c408cfb40d293cc.webp",
+  "title": "YouTube Intro",
+  "year": "2020"
+ },
+ "sha256-DERq1gljN8y6gj3kiUqaXkVjmsHkzFlfnY96aHDVuy4=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC3",
+  "seconds": 130.5,
+  "thumb": "0c446ad6096337cc.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-DI5WwDiFCzuRrM5ZClrmxUsNeYCKosI+TB/ZSRJcgMA=": {
+  "seconds": 8.1,
+  "thumb": "0c8e56c038850b3b.webp"
+ },
+ "sha256-DIMzPMHlD4vgzLWg6JE669l1miE/yfkAvhlGrwqjklI=": {
+  "description": "Shuttle encounters UFO, jets respond",
+  "director": "Kurt Frymire",
+  "seconds": 189.5,
+  "thumb": "0c83333cc1e50f8b.webp",
+  "title": "The UFO Encounter",
+  "year": "1992"
+ },
+ "sha256-DOHfGpZHiodGIL9hx2396/1Tn8Hd2uEIFyeE7+yJmXw=": {
+  "seconds": 8.7,
+  "thumb": "0ce1df1a96478a87.webp"
+ },
+ "sha256-DWcfnMu5eICE4Xo0APtfeDUD4FxxiqD1WKGixXGMX9U=": {
+  "seconds": 13.0,
+  "thumb": "0d671f9ccbb97880.webp"
+ },
+ "sha256-DXrgKS2cP27nWSIdPtMPi+2Z2Kp6Zjq+G1lTQdPWI+c=": {
+  "description": "A newcomer to the land of Boz must use math to defeat the enemy",
+  "director": "Rory and Ryan Johnston",
+  "part": "CITY",
+  "seconds": 437.2,
+  "thumb": "0d7ae0292d9c3f6e.webp",
+  "title": "The Mediocre Fascist Dictator of Boz",
+  "year": "1995"
+ },
+ "sha256-DZj6mCFgKzZTV8oLA1rZMe/XwiRa/5TBpUfiXVAuOHo=": {
+  "seconds": 29.7,
+  "thumb": "0d98fa9821602b36.webp"
+ },
+ "sha256-DeycW4EcseNivzAGjkuKx3q1PHPlXh4lRqYiy5bz4o4=": {
+  "seconds": 8.0,
+  "thumb": "0dec9c5b811cb1e3.webp"
+ },
+ "sha256-DjBHVkBljnaNXdT/p3ACHKE7tzc9BMYQGtKWb98DazY=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "I",
+  "seconds": 388.8,
+  "thumb": "0e30475640658e76.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-Dkfrbu+IwM4UjW2KU5paO1HbOMDsgfrgR9b1sRPd69U=": {
+  "description": "Taxi vs. Circus Tent",
+  "director": "DJM & MJP",
+  "seconds": 28.6,
+  "thumb": "0e47eb6eef88c0ce.webp",
+  "title": "Taxi Rampage",
+  "year": "1994"
+ },
+ "sha256-DqOe7ZazeJrGWE9Nk/I/JcxXUJWxnXsQqHG8lbTnYiA=": {
+  "description": "Part 3",
+  "director": "SIFA Members",
+  "seconds": 33.5,
+  "thumb": "0ea39eed96b3789a.webp",
+  "title": "SIFA Collage #2",
+  "year": "1997"
+ },
+ "sha256-Ds+fQPxkkHStvQlNk0XhRsbKlI9Wy1sDIXZjMste/nw=": {
+  "description": "Disney Demo, Locations",
+  "director": "Disney",
+  "seconds": 196.0,
+  "thumb": "0ecf9f40fc649074.webp",
+  "title": "Demo #1 Scouting Locations",
+  "year": "1992"
+ },
+ "sha256-DuYb9IA4FOqKrOCEPbUs5nGAi+wAGB3TvlC3HO9Uzn8=": {
+  "description": "New jet prototype, from Macross anime",
+  "director": "Dean Newbury",
+  "seconds": 85.0,
+  "thumb": "0ee61bf4803814ea.webp",
+  "title": "VF-1S",
+  "year": "1999"
+ },
+ "sha256-DzLhIrHaZtX4UFQvrKKb4SIRYQi7ynDLv+j+a2T1o38=": {
+  "description": "Colot palette at different times of day",
+  "director": "Dean Newbury",
+  "seconds": 21.0,
+  "thumb": "0f32e122b1da66d5.webp",
+  "title": "Color Palette Test",
+  "year": "2001"
+ },
+ "sha256-E67HyTE7Xv8ZP3qm6rR3qJvckX+zlUxdYGEl0k0e0nE=": {
+  "description": "Corsair vs. carrier, goes with .SET file",
+  "director": "Scott Stephens",
+  "seconds": 137.6,
+  "thumb": "13aec7c9313b5eff.webp",
+  "title": "Save the Stealth Technology",
+  "year": "1992"
+ },
+ "sha256-EL9kw7uI5zwxFRF362/+YLeR+fsVN1f8sKkJDz2D1qM=": {
+  "description": "Back to the Future. USERSND Missing",
+  "director": "Larry Schneider",
+  "seconds": 156.5,
+  "thumb": "10bf64c3bb88e73c.webp",
+  "title": "Back to the Future",
+  "year": "1992"
+ },
+ "sha256-EM1QbV8+hLVgl/NQhx4C54VCcIRtMO4gSDNqODDF58Q=": {
+  "seconds": 28.0,
+  "thumb": "10cd506d5f3e84b5.webp"
+ },
+ "sha256-EXlZBTnauKJCDbzqxkROaFahPxk6gLrfrBubwjSJGNo=": {
+  "seconds": 10.4,
+  "thumb": "1179590539dab8a2.webp"
+ },
+ "sha256-EmrTofRGlEFJEXGgGL2EfbQRp+CP0bDxwTIBEN8z3hE=": {
+  "seconds": 59.8,
+  "thumb": "126ad3a1f4469441.webp"
+ },
+ "sha256-Eoo9nD+xexVV75vsOrRpc+dFyVWLd4z2uROaomBdtyY=": {
+  "description": "Military response to UFO",
+  "director": "Yen Chen",
+  "seconds": 54.0,
+  "thumb": "128a3d9c3fb17b15.webp",
+  "title": "UFO"
+ },
+ "sha256-F5EjDkMijDbRVtVnxLydK6pGpx0iKsOQuKWZ9wQCFmY=": {
+  "description": "Appears to go through bridge",
+  "director": "J.D. Bamboo",
+  "seconds": 93.0,
+  "thumb": "1791230e43228c36.webp",
+  "title": "SR71 Under Golden Gate x 2",
+  "year": "1993"
+ },
+ "sha256-FPl6hZ82yHDA1PpsC4IfXISfH8qqI6LSiIr2PY1eOLY=": {
+  "description": "WW2 Epic with USERSND",
+  "director": "Barry Johnson",
+  "part": "PART3",
+  "seconds": 290.1,
+  "thumb": "14f97a859f36c870.webp",
+  "title": "Desperate Measures",
+  "year": "1994"
+ },
+ "sha256-FRspvbbxQOHdoslCzPBU/dallwsbgGyVF67idxAp3EA=": {
+  "description": "Barnstorming plane turns into F-16 (Set included)",
+  "director": "Phil Camp",
+  "seconds": 23.6,
+  "thumb": "151b29bdb6f140e1.webp",
+  "title": "Barn to the Future",
+  "year": "1992"
+ },
+ "sha256-Fi8F/uVlKsfaPkcWYfcr1FL7RaVnZjd/9vrCg9kkIyA=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "REXBRUCE",
+  "seconds": 289.8,
+  "thumb": "162f05fee5652ac7.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-Fl4yaUUc75gKr9wVQnDmrooDpDMbvqiTZZwhWeFBwis=": {
+  "seconds": 8.0,
+  "thumb": "165e3269451cef98.webp"
+ },
+ "sha256-FmNTs4yQZe13hJN0CspzksCrSUwltgfqDb5HNrZbGw0=": {
+  "seconds": 97.6,
+  "thumb": "166353b38c9065ed.webp"
+ },
+ "sha256-Ft580/hlipmn/03wZzG00tkLaGogqTfO11lZcgaRvuw=": {
+  "description": "Light saber and Jedi props",
+  "director": "Dean Newbury",
+  "seconds": 41.0,
+  "thumb": "16de7cd3f8658a99.webp",
+  "title": "Lightsaber Test Film",
+  "year": "2001"
+ },
+ "sha256-G3qELVPbq8QpOenMe2jAYZvGSH3cnONqqNA0tLprQ5I=": {
+  "description": "Just what it says",
+  "director": "Craig Weinman",
+  "seconds": 13.3,
+  "thumb": "1b7a842d53dbabc4.webp",
+  "title": "SR71 Under Golden Gate",
+  "year": "1992"
+ },
+ "sha256-G4cqwSke1wLwFv/FCKmCUBWgI0T9jUbTEPasZceQggY=": {
+  "seconds": 11.8,
+  "thumb": "1b872ac1291ed702.webp"
+ },
+ "sha256-G5ejlKFU+YQMVQ2FlUEvj/3+FWmTZ2VYKI0F+/DFXDk=": {
+  "seconds": 4.9,
+  "thumb": "1b97a394a154f984.webp"
+ },
+ "sha256-GLQPZlSmiSkCo6scDOR/0spx6MpYNOf0pWQM5xUni8c=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC0",
+  "seconds": 234.0,
+  "thumb": "18b40f6654a68929.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-GN5m8H9wNiNBKaTh7+Wu1Trmh9Lp0mqfwe8mwY5Fz2I=": {
+  "seconds": 19.7,
+  "thumb": "18de66f07f703623.webp"
+ },
+ "sha256-GXwXJ8ufNGyZwzpgOgf+XVzpf9mWrYhw63eNYj84G1E=": {
+  "description": "Comedic masterpiece where aliens attack earth, again",
+  "director": "Gavin Wigg",
+  "part": "ID5-2",
+  "seconds": 763.7,
+  "thumb": "197c1727cb9f346c.webp",
+  "title": "The Day After Independence Day",
+  "year": "1997"
+ },
+ "sha256-GYiOfMxleMK7hKdq0H/ebmvS3Fbm6oXhVWTB8xrKkfY=": {
+  "seconds": 7.6,
+  "thumb": "19888e7ccc6578c2.webp"
+ },
+ "sha256-GatHmpQMi5lbLW/0kRNeUPonY5CxY4EBDdKm8Sd5328=": {
+  "description": "Hawk landing at LAX",
+  "director": "Bill Lock",
+  "seconds": 79.1,
+  "thumb": "19ab479a940c8b99.webp",
+  "title": "Hawk Landing",
+  "year": "1993"
+ },
+ "sha256-GluZXn82fxyIHUtL5nWWf4a4kOEB/L735ZRIePSGbdI=": {
+  "seconds": 278.4,
+  "thumb": "1a5b995e7f367f1c.webp"
+ },
+ "sha256-Gm3Yk68f4tq2n1u4MMJrgWFGOvxByS28ivoQDrAeeHo=": {
+  "description": "Excerpts of films",
+  "director": "Kurt Frymire",
+  "seconds": 354.2,
+  "thumb": "1a6dd893af1fe2da.webp",
+  "title": "Kurt Frymire Collection",
+  "year": "1993"
+ },
+ "sha256-GoVLo9ApOYuUPWE5k80GcQJIqQI75c1m+M+Js+IXpcI=": {
+  "seconds": 77.8,
+  "thumb": "1a854ba3d029398b.webp"
+ },
+ "sha256-Gv5bDi6vXRyyNWjY+TkZBShQZg2FJRBB6BfwIvP05wc=": {
+  "description": "Trailer for Truck Wars 2",
+  "director": "Kieran Morrissey & Joel Robertson",
+  "seconds": 142.2,
+  "thumb": "1afe5b0e2eaf5d1c.webp",
+  "title": "Truck Wars 2 Preview",
+  "year": "1997"
+ },
+ "sha256-H8zrtuhID6GHLV+VA28/3vYAyth7HFBxfBF0yOtkipA=": {
+  "seconds": 9.5,
+  "thumb": "1fccebb6e8480fa1.webp"
+ },
+ "sha256-HHrdgILfsZe5I39PiwjX6arl2VqSI481hj3uCt5KqAU=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "Q",
+  "seconds": 300.0,
+  "thumb": "1c7add8082dfb197.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-HIKuB2iK/Y82OL9jCLY12+xGgk4zOOMgxb9mJ9a3PNs=": {
+  "description": "Missile Launch",
+  "director": "Dick Campbell",
+  "seconds": 27.1,
+  "thumb": "1c82ae07688afd8f.webp",
+  "title": "Action film preview",
+  "year": "1993"
+ },
+ "sha256-HXEK9OlGuyFm8jvaZQ3a6kkPC93ap9hYwgYhlc6hnVI=": {
+  "seconds": 23.9,
+  "thumb": "1d710af4e946bb21.webp"
+ },
+ "sha256-HaQLlP/sCyRz/WYwEwlu+H084grJbYKBeMypNiJGgZA=": {
+  "description": "Matrix style combat, excellent",
+  "director": "Dean Newbury",
+  "seconds": 136.8,
+  "thumb": "1da40b94ffec0b24.webp",
+  "title": "Dean's Collage 7 segment",
+  "year": "2002"
+ },
+ "sha256-HcNIxMW8RCBMUZYgkOanl+Jmq8w2INZoSc90n9GkXTI=": {
+  "description": "A-10 vs. missile launcher on farm",
+  "director": "Dean Newbury",
+  "seconds": 41.4,
+  "thumb": "1dc348c4c5bc4420.webp",
+  "title": "Freddy's Friendly Farm",
+  "year": "1999"
+ },
+ "sha256-IB72N2iGgzGfc86kwag0gU0ZF9oelItXf8JJyn2Rg5M=": {
+  "description": "Response to an alien invasion",
+  "director": "Andrew Morganroth",
+  "part": "INTRUD3",
+  "seconds": 281.0,
+  "thumb": "201ef63768868331.webp",
+  "title": "Intruder",
+  "year": "1999"
+ },
+ "sha256-IOEQZoEKSj/2TsK5DrhUI6M0tRFmDF6YFfaqua+ZzpU=": {
+  "description": "Cross country car race",
+  "director": "Andrew Morganroth",
+  "seconds": 363.9,
+  "thumb": "20e11066810a4a3f.webp",
+  "title": "Race Against Fear",
+  "year": "1999"
+ },
+ "sha256-ITyDEJ11I0e8sijb+33s1foKpTZvvC6Gff6NVTW9drY=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "D",
+  "seconds": 449.6,
+  "thumb": "213c83109d752347.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-IauCZs1vjZZQTUg8DXMzP3VhSv1vCWejDih8BLeMwGE=": {
+  "description": "Response to an alien invasion",
+  "director": "Andrew Morganroth",
+  "part": "INTRUDER",
+  "seconds": 354.3,
+  "thumb": "21ab8266cd6f8d96.webp",
+  "title": "Intruder",
+  "year": "1999"
+ },
+ "sha256-IjM4LkgSfhPWrQ9EpRBOZY6Z+A/pC5lToG/CoUIQkPQ=": {
+  "seconds": 13.8,
+  "thumb": "2233382e48127e13.webp"
+ },
+ "sha256-IprlqiayiKJHc33WEuPnBxNQhWjNfQNoaFptcLSZo1w=": {
+  "description": "Extended barnstormer stunt",
+  "director": "Tim Edmond's Son",
+  "seconds": 209.3,
+  "thumb": "229ae5aa26b288a2.webp",
+  "title": "Barnstorming"
+ },
+ "sha256-IzuQl39SqUtR9+WZeQCpGNI+2Mq41b9SXdbOjS60lIQ=": {
+  "description": "MIGs vs air and ground targets",
+  "director": "Seth Norman",
+  "seconds": 50.0,
+  "thumb": "233b90977f52a94b.webp",
+  "title": "Battle"
+ },
+ "sha256-J48/QrxrsENCEs5lMJ1ndbSj1ZE74vT47SH0yy0ZvaU=": {
+  "description": "Bus on a rampage, single set",
+  "director": "Steven Whitacre",
+  "seconds": 321.5,
+  "thumb": "278f3f42bc6bb043.webp",
+  "title": "Busman III",
+  "year": "1994"
+ },
+ "sha256-J4KDnhHC8bhMcyYJLjSWmMCMPKh//3FG8fRVgnAvtnY=": {
+  "description": "SI Tutorial #4 from SIUPDATE",
+  "director": "Dave Arnspiger",
+  "seconds": 231.5,
+  "thumb": "2782839e11c2f1b8.webp",
+  "title": "Realism in Sets",
+  "year": "1993"
+ },
+ "sha256-J4a6feLhasjaE7lJw1WM/7Y/YSFZ3CTnZ35TpvYD7nw=": {
+  "description": "Nuclear weapons accident",
+  "director": "Chris Hagerthy",
+  "seconds": 420.0,
+  "thumb": "2786ba7de2e16ac8.webp",
+  "title": "The Accident",
+  "year": "1995"
+ },
+ "sha256-J4kXRYzG2XIgrZWBzNofL7s2Ifj1xtjBh6NgBGU6ePI=": {
+  "description": "Outdoor Sportsman's BBs",
+  "director": "Mike \"Newt\" Cornelius",
+  "seconds": 122.4,
+  "thumb": "278917458cc6d972.webp",
+  "title": "Sysop's Fishing Trip",
+  "year": "1992"
+ },
+ "sha256-JEZEZ4fIoZM4F6eLi29fKazWtgqTj3uXg0Te+lMuna0=": {
+  "description": "Chase and stunts",
+  "director": "Matthew Muhl",
+  "seconds": 327.6,
+  "thumb": "2446446787c8a193.webp",
+  "title": "The Common Ground",
+  "year": "1999"
+ },
+ "sha256-JKVwunGZX6bySkORLFQnYlvesAZo99AiIqtLUcpbmoA=": {
+  "description": "Audio from the Weird Al song",
+  "director": "Fernando Cordoba",
+  "seconds": 271.7,
+  "thumb": "24a570ba71995fa6.webp",
+  "title": "Yoda Music Video",
+  "year": "2000"
+ },
+ "sha256-JLGRoc7arSxEiaoZGclIwiAN+l3GshXtpUu4g2laWLI=": {
+  "seconds": 22.7,
+  "thumb": "24b191a1cedaad2c.webp"
+ },
+ "sha256-JMsKhdOhwwCTW1KwhINT/XRwsXD8vSEjCLMGtDFEWBU=": {
+  "seconds": 19.9,
+  "thumb": "24cb0a85d3a1c300.webp"
+ },
+ "sha256-JYQg6Htax3zGPjM4ao3PK5tP0NCNtTYYdFWosX9/YxI=": {
+  "seconds": 12.7,
+  "thumb": "258420e87b5ac77c.webp"
+ },
+ "sha256-JhkCB3tCukpoesgolkewd4d9I1mLtPj2fHWzCkj1JgI=": {
+  "description": "Russian vs. U.S. jets, RAID.TXT",
+  "director": "Jeep / Paul Underwood",
+  "seconds": 343.3,
+  "thumb": "261902077b42ba4a.webp",
+  "title": "Unsuccessful Raid",
+  "year": "1993"
+ },
+ "sha256-JiB6pV1gnW7yYA+Ohr5RWWsbOLDzfOzexFRc/LM7qdU=": {
+  "description": "Well-produced, chasing the Unknown Soldier",
+  "director": "Brian Gardiner",
+  "part": "UNKNOWN",
+  "seconds": 554.1,
+  "thumb": "26207aa55d609d6e.webp",
+  "title": "The Unknown Soldier",
+  "year": "1997"
+ },
+ "sha256-JmMCPc0+R9QiSJ6vxAHBJWa6fAjh5E4lP9uO5yIGzhM=": {
+  "description": "Greeting various people with large letters",
+  "director": "James Blanck",
+  "seconds": 249.2,
+  "thumb": "2663023dcd3e47d4.webp",
+  "title": "Christmas Card",
+  "year": "1992"
+ },
+ "sha256-KAsQC+NKiM022gP53qYo5SgwkgHmnN4oXFZiq9Y7xMQ=": {
+  "description": "Motorcycle/Monster Truck/Plane stunt",
+  "director": "Michael Brunk",
+  "seconds": 43.4,
+  "thumb": "280b100be34a88cd.webp",
+  "title": "Leap of Faith",
+  "year": "1992"
+ },
+ "sha256-KC5NrpROGlVfhjpT7y/20s19tRGM04Dm1jy84gkxV5Q=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-6",
+  "seconds": 69.4,
+  "thumb": "282e4dae944e1a55.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-KCgMtetc+LqlBmJE0tTNSCgAG9mXGOoNvpetJIr0Uz0=": {
+  "seconds": 8.1,
+  "thumb": "28280cb5eb5cf8ba.webp"
+ },
+ "sha256-KGCSC+TLjgs7LgToOw7zZ5I+cYFdqTi4dRGpRFIY+e0=": {
+  "description": "Post office vehicle flies out of traffic jam",
+  "director": "Josh Horowitz",
+  "seconds": 39.7,
+  "thumb": "2860920be4cb8e0b.webp",
+  "title": "The Accident",
+  "year": "1996"
+ },
+ "sha256-KIA6l4qCmJEwFPLPfBfYB8IH9ctN2RcyCtow6iFdJP8=": {
+  "seconds": 5.0,
+  "thumb": "28803a978a829891.webp"
+ },
+ "sha256-KOK5ILKtRaHuk4fE0tDAk/zF/4epuKJ/uGBtGKfJNqc=": {
+  "description": "Giant ants, lots of custom props",
+  "director": "Larry Faubert",
+  "seconds": 557.3,
+  "thumb": "28e2b920b2ad45a1.webp",
+  "title": "THEM 2",
+  "year": "1997"
+ },
+ "sha256-KW38IBtR1eaydvgOh/8yt5AC70DW95yf5M3vOMkatDA=": {
+  "description": "Part 2",
+  "director": "Keith Heitmann",
+  "seconds": 453.2,
+  "thumb": "296dfc201b51d5e6.webp",
+  "title": "Winds of War",
+  "year": "1993"
+ },
+ "sha256-Khxa6F6wZ7WyJf3Bddo04j95LRXRj34ORBPsKZQnp5E=": {
+  "description": "Blair Witch Project parody",
+  "director": "Fernando Cordoba",
+  "seconds": 392.6,
+  "thumb": "2a1c5ae85eb067b5.webp",
+  "title": "The Ponce de Leon Project",
+  "year": "2000"
+ },
+ "sha256-Ku4ttDWImxa1JPDoHNeJl8qgjuZT9Eh0Nx4G7rb4MXU=": {
+  "seconds": 5.9,
+  "thumb": "2aee2db435889b16.webp"
+ },
+ "sha256-Kvlf4UPdAHykXWjrZLx4r9XPH8n8TutH1qPx/C9ObiE=": {
+  "description": "F-86 vs MIG",
+  "director": "George E Dean 5th",
+  "seconds": 152.5,
+  "thumb": "2af95fe143dd007c.webp",
+  "title": "Clash of the Sabre",
+  "year": "1993"
+ },
+ "sha256-L0Hxk/FXVt2QCmizhdWlk01Eu8/tPcAWU5BojXWrntY=": {
+  "description": "Aircraft made up of multiple planes attached together",
+  "director": "Shogo Iwai",
+  "seconds": 218.9,
+  "thumb": "2f41f193f15756dd.webp",
+  "title": "March of Ultra-Hawk",
+  "year": "1993"
+ },
+ "sha256-L1bRkanp6w8w/ExLx8kl3sjMFpzQqM0KjxLxtPW3yO0=": {
+  "seconds": 55.4,
+  "thumb": "2f56d191a9e9eb0f.webp"
+ },
+ "sha256-LAaXh3UzfbsxVI32A5PfC8sHTNmMzVTOOsbzFEBco4U=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "CREDITS",
+  "seconds": 40.0,
+  "thumb": "2c06978775337dbb.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-LB1gze7PaCAzfS7TWpkIFUAvLQurUhQXVLVVSzJeWHs=": {
+  "description": "Not really a trailer, just the first minute of the film",
+  "director": "Dave Palmowski",
+  "seconds": 54.3,
+  "thumb": "2c1d60cdeecf6820.webp",
+  "title": "Core Conspiracy Trailer",
+  "year": "1999"
+ },
+ "sha256-LOk+9YkXD6BsVr6sD9AbjM9RKnwD5cQc1q39hVwRccc=": {
+  "description": "F-15s vs. Crop Duster",
+  "director": "Aaron Camere",
+  "seconds": 135.5,
+  "thumb": "2ce93ef589170fa0.webp",
+  "title": "Chase!",
+  "year": "1998"
+ },
+ "sha256-LPAOxCfRnCVG5AyWr9+uiI04044sQBEvSeVvJyd5BFQ=": {
+  "seconds": 253.4,
+  "thumb": "2cf00ec427d19c25.webp"
+ },
+ "sha256-LVbeX6c4feOHfpauleyIADUz53HN8nFn4dbT8oOT2OY=": {
+  "description": "Entertaining car race, part 2",
+  "director": "Ed Sunder and Damon Crumley",
+  "title": "Racer X vs the Mammoth Car",
+  "year": "1996"
+ },
+ "sha256-LgZG4KkpI+PI0AlEd5S/ajGGU4gZfImyOpNAjNbrabw=": {
+  "seconds": 12.4,
+  "thumb": "2e0646e0a92923e3.webp"
+ },
+ "sha256-Li0HpRIZyiTYRgU/hLaoPCMNcCwjQ49iQOtTIPS0ijk=": {
+  "description": "Stunt Island Filmmakers Association collage film 1",
+  "director": "SIFA Members",
+  "seconds": 196.1,
+  "thumb": "2e2d07a51219ca24.webp",
+  "title": "SIFA Collage #1",
+  "year": "1997"
+ },
+ "sha256-LoVyA+typ1E6uTnyvK/9MranJ3KubOfnf7DOABz5dE8=": {
+  "description": "Christmas greetings",
+  "director": "Dean Newbury",
+  "seconds": 120.0,
+  "thumb": "2e857203eb72a751.webp",
+  "title": "Jabba's Christmas",
+  "year": "2001"
+ },
+ "sha256-M01Ke3WhgTz32+w6/2JrrV6Y9mP+FQYP/K1kbwY3hzg=": {
+  "seconds": 9.3,
+  "thumb": "334d4a7b75a1813c.webp"
+ },
+ "sha256-M2eCPiNvsv/nzhC2X98YL5Uzk4xkNqPw9yqV2AQufAU=": {
+  "seconds": 13.7,
+  "thumb": "3367823e236fb2ff.webp"
+ },
+ "sha256-M9LQI7yqJUqOWWsGvtKfLIKwF7zOC4jsONTUziOycT8=": {
+  "description": "Spy adventure, man riding a horse, very long",
+  "director": "Lance Micklus",
+  "seconds": 1252.6,
+  "thumb": "33d2d023bcaa254a.webp",
+  "title": "Back Stab",
+  "year": "1992"
+ },
+ "sha256-ME9if03hIUkD1qAwCcaHmeY1qUPPkGU28sELesOYjjI=": {
+  "seconds": 11.8,
+  "thumb": "304f627f4de12149.webp"
+ },
+ "sha256-MTLhoabfLfxQ3aWEl3kK7R87sio+z3LEjLoTHFlCaSw=": {
+  "seconds": 65.9,
+  "thumb": "3132e1a1a6df2dfc.webp"
+ },
+ "sha256-MTtMDH4QZoZ5XSy3i6tEOd1DdmWK94P3iMbIRhDqtrY=": {
+  "description": "Not complete, a stunning cinematic experience about UFOs invading earth",
+  "director": "Dave Palmowski",
+  "part": "PART01D",
+  "seconds": 422.6,
+  "thumb": "313b4c0c7e106686.webp",
+  "title": "UFO Command Act II",
+  "year": "2001"
+ },
+ "sha256-MXDqc7RLizKHTvmQhd0xUXk13dVSOpwUsDKcEdFb5aw=": {
+  "seconds": 138.2,
+  "thumb": "3170ea73b44b8b32.webp"
+ },
+ "sha256-MdHIqY4ydKpjaA4xEBU6zTLwjSAapA0HgrkuCnySAxU=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "EP2P2",
+  "seconds": 94.5,
+  "thumb": "31d1c8a98e3274aa.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-MkQacRuV2HGJcm+KEXExUVzTt2Htf8JeJHWfce5msRs=": {
+  "seconds": 4.0,
+  "thumb": "32441a711b95d871.webp"
+ },
+ "sha256-MmrXHDIGzwOlS7K4JhIVoatBeFno4bjNSSPGUxxSt0w=": {
+  "description": "Police car chase, slow, Cessna with missiles",
+  "director": "JB",
+  "seconds": 296.4,
+  "thumb": "326ad71c3206cf03.webp",
+  "title": "The Chase",
+  "year": "1993"
+ },
+ "sha256-Mt3xWUIsmdnUQZrZ6m2p5xRJQaAvdoABfzel/scGWE4=": {
+  "seconds": 36.2,
+  "thumb": "32ddf159422c99d9.webp"
+ },
+ "sha256-Mx/tJUGHouQ/wQmI7mfqDbFV5hOOpPQ5gPiPZP9OlME=": {
+  "seconds": 9.0,
+  "thumb": "331fed254187a2e4.webp"
+ },
+ "sha256-NGv6R3kuc4tBmXbg0AFR/ct2/mjZoYj/Xzv5w9zjwCg=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "U",
+  "seconds": 420.0,
+  "thumb": "346bfa47792e738b.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-NOlDwqonWBDRPOq7WGRUtX1ki/YyMUy7QjJ2KOw272s=": {
+  "description": "Donald Duck vs. Mickey Mouse. Excellent early film",
+  "director": "Christian Zane",
+  "seconds": 463.1,
+  "thumb": "34e943c2aa275810.webp",
+  "title": "Mickey's Revenge",
+  "year": "1992"
+ },
+ "sha256-NPk6iwqw56VCa8eh6GWOqV9ALfHzlsfo6gNZNJGnfQg=": {
+  "description": "Disney Demo, Movie (Part 3)",
+  "director": "Disney",
+  "seconds": 137.1,
+  "thumb": "34f93a8b0ab0e7a5.webp",
+  "title": "Demo #3 Movie C",
+  "year": "1992"
+ },
+ "sha256-NTKBGXjNl1Wi2AulquMgizzsjjpK/1gVvdqG/oqVnnY=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "SZ3PROMO",
+  "seconds": 39.1,
+  "thumb": "3532811978cd9755.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-NTpzWvAiPCuNw+qtYV1rZoj2XroW+bWRIxCJnP10L+8=": {
+  "seconds": 7.7,
+  "thumb": "353a735af0223c2b.webp"
+ },
+ "sha256-Nc/kN+CnS8wy3JB7U7LOvFMWcKhKrfkHnuZB8YLtxyc=": {
+  "description": "Jet vs. city",
+  "director": "Axel Guiloff",
+  "seconds": 57.6,
+  "thumb": "35cfe437e0a74bcc.webp",
+  "title": "Terrorist Bombing",
+  "year": "1993"
+ },
+ "sha256-O2j56CT5eZ55JphOZToqOsN+1d/0WgePZlNR3Kr+iHg=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC4",
+  "seconds": 212.0,
+  "thumb": "3b68f9e824f9799e.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-O4WcdxJKkcs9WUfsM51a1ePhy89rHauMWolYBNflFFY=": {
+  "seconds": 98.9,
+  "thumb": "3b859c77124a91cb.webp"
+ },
+ "sha256-O6BbGYbJHCzeTR3YJGoq2UUnQejzLSJOLXq35t5HKq8=": {
+  "seconds": 19.9,
+  "thumb": "3ba05b1986c91c2c.webp"
+ },
+ "sha256-OEqY2TxOusn3krnRyNPpDPN2Gj5ZwWfWFoyARx0Yg0U=": {
+  "seconds": 32.7,
+  "thumb": "384a98d93c4ebac9.webp"
+ },
+ "sha256-OV1c2TzFwfb0U4qO0INb9jVZnXHtG89oUxw5pD/kqHQ=": {
+  "description": "Cameraman vs. vehicles, flies around",
+  "director": "Bryce Penberthy",
+  "seconds": 84.4,
+  "thumb": "395d5cd93cc5c1f6.webp",
+  "title": "Cameraman Goes Insane",
+  "year": "1993"
+ },
+ "sha256-OWC6p1xnG5OrTBPF22DyocGC7Q3IzrOY/c4ThueaNak=": {
+  "description": "USS Enterprise made with SI props",
+  "director": "Wayne Poe",
+  "seconds": 304.2,
+  "thumb": "3960baa75c671b93.webp",
+  "title": "The Enterprise Incident",
+  "year": "1994"
+ },
+ "sha256-OXibT+R7/ubb7ejKSJ/kmLjV/gVd/9YhQTo6I0ZEno8=": {
+  "description": "A-10 vs. train",
+  "director": "Barry Johnson",
+  "seconds": 51.4,
+  "thumb": "39789b4fe47bfee6.webp",
+  "title": "A-10 Train Killer",
+  "year": "1993"
+ },
+ "sha256-OXwhbehf8VnT/VdUKw393Ak2UNOS0PllzO+EkOrmgWM=": {
+  "description": "Catering truck stunt",
+  "director": "Ikbal Bliss",
+  "seconds": 57.6,
+  "thumb": "397c216de85ff159.webp",
+  "title": "Highway Bandit",
+  "year": "1992"
+ },
+ "sha256-Ognsjke/vdzmJ6sDInRStM/g0AoCdSlMWUjDCF86FbQ=": {
+  "seconds": 4.5,
+  "thumb": "3a09ec8e47bfbddc.webp"
+ },
+ "sha256-OrbnKmnwE5fYEEgJsbZLuRr0/8hEtO4mvcJ0d50MHWI=": {
+  "description": "Airlines at airport, slow",
+  "director": "James Slayton",
+  "seconds": 271.8,
+  "thumb": "3ab6e72a69f01397.webp",
+  "title": "727 Taxi to Takeoff",
+  "year": "1993"
+ },
+ "sha256-OsWRlHDVCXoFX6gO/MJXVfJRYKaasl8f0shudWSYweM=": {
+  "description": "Airshow with Dances with Wolves and Top Gun music",
+  "director": "Shawn Jipp",
+  "seconds": 474.7,
+  "thumb": "3ac5919470d5097a.webp",
+  "title": "Dances with Bears",
+  "year": "1993"
+ },
+ "sha256-OunqIw7BTFdAk1xFylwEJAIsdJs5pv9oKbZmUoO1Wm4=": {
+  "seconds": 25.2,
+  "thumb": "3ae9ea230ec14c57.webp"
+ },
+ "sha256-Ov9yIYoXGi1x6wmW1zQfL12+Xqo2WTpuijIQGXLPpGU=": {
+  "description": "James Bond spoof",
+  "director": "George White & Larry Lyday",
+  "seconds": 1013.3,
+  "thumb": "3aff72218a171a2d.webp",
+  "title": "Adventures of Jimmy Bondo",
+  "year": "1993"
+ },
+ "sha256-P+YSTAAe8LSH1ga/w7sTWQuSyk0tuW+zJvJpGadQhV0=": {
+  "description": "Ground-launched missile vs. tank",
+  "director": "David Chrismas",
+  "seconds": 88.1,
+  "thumb": "3fe6124c001ef0b4.webp",
+  "title": "Antitank missile test",
+  "year": "1994"
+ },
+ "sha256-P4Vc/5aCdh1IuVV2vRH9KzXXqqHmlgyuWQ44lHJgD+8=": {
+  "description": "Bulldozer vs. man and truck",
+  "director": "Dan Schwemlein",
+  "seconds": 19.0,
+  "thumb": "3f855cff9682761d.webp",
+  "title": "Billy Bulldozer",
+  "year": "1993"
+ },
+ "sha256-P4biPLNPHC8o7xl+ewZGI7zZ5jKi7U0bcVfklckCkYE=": {
+  "seconds": 7.7,
+  "thumb": "3f86e23cb34f1c2f.webp"
+ },
+ "sha256-P6aAKEWuTBKqOWqP4Ifm370k5m8msOHlBOvAgT73slg=": {
+  "seconds": 10.4,
+  "thumb": "3fa6802845ae4c12.webp"
+ },
+ "sha256-PUoCp9Nt4yvXSu6P0rPcyOm9YdwYkmnVszorCyAFRVQ=": {
+  "description": "Decent trailer, but no real sound",
+  "director": "Todd Robbins",
+  "seconds": 60.4,
+  "thumb": "3d4a02a7d36de32b.webp",
+  "title": "Ram Page vs. the World Trailer",
+  "year": "2002"
+ },
+ "sha256-PWa79Axhs8DE8q/yoAsY43jlakfOA3DLJmaKRKTfkuU=": {
+  "description": "Hang glider lands on landing 747",
+  "director": "Doug Armknecht",
+  "seconds": 40.8,
+  "thumb": "3d66bbf40c61b3c0.webp",
+  "title": "747 Hang Glider",
+  "year": "1995"
+ },
+ "sha256-Pa0ofyLb4ZJhDujMNF3RxqbMSshqikpfk9l7jduZj2g=": {
+  "description": "Great preview for \"Mediocre Fascist Dictator of Boz\"",
+  "director": "Rory and Ryan Johnston",
+  "seconds": 85.1,
+  "thumb": "3dad287f22dbe192.webp",
+  "title": "Boz Trailer",
+  "year": "1995"
+ },
+ "sha256-PhRYgbCgjH+bkzfuQZ0ZvFQBQ5VhCFPVrIXuNL7GjL0=": {
+  "seconds": 12.4,
+  "thumb": "3e145881b0a08c7f.webp"
+ },
+ "sha256-PqRrKlQUb4TLAOLWQEjNhKt2NYYnInzhvwwW6N53Soc=": {
+  "description": "A newcomer to the land of Boz must use math to defeat the enemy",
+  "director": "Rory and Ryan Johnston",
+  "part": "INTRO2A",
+  "seconds": 584.3,
+  "thumb": "3ea46b2a54146f84.webp",
+  "title": "The Mediocre Fascist Dictator of Boz",
+  "year": "1995"
+ },
+ "sha256-PsNM9SHcg3GymgilytXu9KdnB4o/9zI4k497LuUcd+k=": {
+  "description": "SR-71 flies under Golden Gate bridge",
+  "director": "Craig Weinman",
+  "seconds": 34.6,
+  "thumb": "3ec34cf521dc8371.webp",
+  "title": "SR-71s Under the Golden Gate",
+  "year": "1993"
+ },
+ "sha256-Q+ocX8t+AzVrCW90EBjbrljkOuo8LI7uMXGXnf4S6uc=": {
+  "description": "SI built in movie",
+  "director": "Disney",
+  "seconds": 24.9,
+  "thumb": "43ea1c5fcb7e0335.webp",
+  "title": "Train through a Tunnel",
+  "year": "1992"
+ },
+ "sha256-Q2TWwnf07OHpF4Gek2bTyq3m/vIr3WZaSmmyy/E0/Ww=": {
+  "seconds": 7.4,
+  "thumb": "4364d6c277f4ece1.webp"
+ },
+ "sha256-QB18NQzLE1hIxE9S7JQDKTNR5pQSGNDAaXl1bc8Cx54=": {
+  "seconds": 10.3,
+  "thumb": "401d7c350ccb1358.webp"
+ },
+ "sha256-QNS6qIYssg/SErQrDj1dHDoA4PlqTTJD5w/Sd4msg8k=": {
+  "seconds": 21.5,
+  "thumb": "40d4baa8862cb20f.webp"
+ },
+ "sha256-QRAEpYoCCoOBFSzOS5+Hx2L0CiKYOqlDwCAWphiTvys=": {
+  "seconds": 3.0,
+  "thumb": "411004a58a020a83.webp"
+ },
+ "sha256-QUQ8pXFNYnCp611J/B6mIsYimmwINNIwZDslTgu/3sY=": {
+  "seconds": 10.6,
+  "thumb": "41443ca5714d6270.webp"
+ },
+ "sha256-QcXn+pWaGyTbLySHrtn4QDYgKP2JCDT/zWNW0gRfaMg=": {
+  "description": "F-15s strike targets, some music",
+  "director": "C.R. Hamilton",
+  "seconds": 377.1,
+  "thumb": "41c5e7fa959a1b24.webp",
+  "title": "When Eagles Fly",
+  "year": "1993"
+ },
+ "sha256-QduGk+4DoMyrgS6B5OBDGdig7aDdgcl8kfbuNPU6bDw=": {
+  "description": "Not complete, a stunning cinematic experience about UFOs invading earth",
+  "director": "Dave Palmowski",
+  "part": "BRIEFING",
+  "seconds": 50.2,
+  "thumb": "41db8693ee03a0cc.webp",
+  "title": "UFO Command Act II",
+  "year": "2001"
+ },
+ "sha256-QiZehYZoTnuufs2SHrCE+WxFo7OAl48myrtYekUWTmg=": {
+  "description": "Bombing a C&W bar with a Phantom",
+  "director": "Rafael Tiffany",
+  "seconds": 55.3,
+  "thumb": "42265e8586684e7b.webp",
+  "title": "Bombing Practice",
+  "year": "1993"
+ },
+ "sha256-QyPzb6k863iCchud6EwAuZNna+XNNTXcMl2igfU2e58=": {
+  "description": "Corsair/747 stunt in slow motion",
+  "director": "Danny Rosenbaum",
+  "seconds": 87.6,
+  "thumb": "4323f36fa93ceb78.webp",
+  "title": "Airport Mishap",
+  "year": "1993"
+ },
+ "sha256-R0iPV9o0TufCA+IHikLeVHdUxTjg7DJ5F5wTBgLPQLA=": {
+  "seconds": 32.3,
+  "thumb": "47488f57da344ee7.webp"
+ },
+ "sha256-R9LSpoHwFi5WKNbJNvm+No6XxgltKhfRleCR+1y3CWs=": {
+  "seconds": 39.7,
+  "thumb": "47d2d2a681f0162e.webp"
+ },
+ "sha256-RD9BVZWN0Lo/vdh3azeFzPKWRwRamVKiSy42PXGmvyc=": {
+  "description": "Shooting gun on highway",
+  "director": "Seth Norman",
+  "seconds": 6.0,
+  "thumb": "443f4155958dd0ba.webp",
+  "title": "Shooting a gun",
+  "year": "1997"
+ },
+ "sha256-RYhckooGvCAAKnKrMWU7h0OBxh/THUdijGcHSuZ69hE=": {
+  "description": "Pitts flight with voices throughout",
+  "director": "Bob Dence",
+  "seconds": 316.8,
+  "thumb": "45885c928a06bc20.webp",
+  "title": "Adventures of Dinghead & Dollface",
+  "year": "1993"
+ },
+ "sha256-RfmvCxypZE5DnaH0ctzcrcJvdLL8Lw2zIa24Z2KEp9A=": {
+  "description": "Static shot with shooting sounds",
+  "director": "Unknown",
+  "seconds": 20.0,
+  "thumb": "45f9af0b1ca9644e.webp",
+  "title": "Disgruntled Postal Workers"
+ },
+ "sha256-Rgqwb2pvicuHk22Ra+XbbRcRzB85Xa81v2mb6cQHUao=": {
+  "description": "Paraglider",
+  "director": "Paul Rydell & Tom Scharfeld",
+  "seconds": 182.2,
+  "thumb": "460ab06f6a6f89cb.webp",
+  "title": "Escape from the Island",
+  "year": "1993"
+ },
+ "sha256-RmlMq7nTz3IRhR08Yqy6chav1xM706p+6b7plTiLXnU=": {
+  "seconds": 5.1,
+  "thumb": "46694cabb9d3cf72.webp"
+ },
+ "sha256-RzpsQjVJLBDxgMZZyLluuKTnEPN63EtT0D3I4qxo28M=": {
+  "description": "Custom music, car advertisement",
+  "director": "Tyler Boyd",
+  "seconds": 62.9,
+  "thumb": "473a6c4235492c10.webp",
+  "title": "Car Ad",
+  "year": "1998"
+ },
+ "sha256-S9vsmTJhUm+N3qsCWwlS55kXZWXrWYvtPBC+ROPOc2Q=": {
+  "description": "Aqueduct stunt",
+  "director": "Ikbal Bliss",
+  "seconds": 134.1,
+  "thumb": "4bdbec993261526f.webp",
+  "title": "Limitations",
+  "year": "1992"
+ },
+ "sha256-SCw/Qk+PBjAJ8PSIWWtxjtWA36SHTwzaDE6kmoruwJY=": {
+  "description": "Cow Superhero",
+  "director": "Bobby Allaire",
+  "seconds": 720.2,
+  "thumb": "482c3f424f8f0630.webp",
+  "title": "Supercow",
+  "year": "1995"
+ },
+ "sha256-SGCSrrZs/ufI+Z3SURkXfHGvSxc70LJMQGQCJNR/Xd8=": {
+  "seconds": 8.1,
+  "thumb": "486092aeb66cfee7.webp"
+ },
+ "sha256-SJ+/u4UZDR5nOR5N5QMXY2oYuAVakKRKWj9vRjfJahI=": {
+  "seconds": 14.1,
+  "thumb": "489fbfbb85190d1e.webp"
+ },
+ "sha256-SR0JznPWlnmiEQmpiHi2lW2bnyETGJylbnwmC8HE2XQ=": {
+  "description": "F-4 flyby, USERSND Missing",
+  "director": "Eric Moody",
+  "seconds": 79.6,
+  "thumb": "491d09ce73d69679.webp",
+  "title": "The Flyby",
+  "year": "1992"
+ },
+ "sha256-SfFNAsqhvB6MFKQn+0XKK8mexKSyQlwcuIwCuxYrBUk=": {
+  "seconds": 12.6,
+  "thumb": "49f14d02caa1bc1e.webp"
+ },
+ "sha256-T1dLhYmGHTKcJRKgpKtKxUFXFbQzYqNK0qupADfiiW4=": {
+  "description": "Cool props, confusing story",
+  "director": "Kurt Frymire",
+  "seconds": 85.7,
+  "thumb": "4f574b8589861d32.webp",
+  "title": "The Devil's Tower",
+  "year": "1992"
+ },
+ "sha256-T1sTr/D05Moo5TIk08fKgdSvh4nYUIdFPDhH37liTzQ=": {
+  "description": "Corsair vs. Zeroes, carrier ops",
+  "director": "Tim Edmonds",
+  "seconds": 208.5,
+  "thumb": "4f5b13aff0f4e4ca.webp",
+  "title": "Top Gun Travis",
+  "year": "1994"
+ },
+ "sha256-T3Y0k5SUayqc5VSJiGq1sby5zuWxpmFxH2VV2zx/RFk=": {
+  "seconds": 10.1,
+  "thumb": "4f76349394946b2a.webp"
+ },
+ "sha256-T508D47qxWcUzMkneUpakKNFZJzRDbyNlTTcz69ZuK8=": {
+  "description": "Revenge of Bill Gates; Language warning",
+  "director": "Drew Hunt / Quarex Osis",
+  "seconds": 319.5,
+  "thumb": "4f9d3c0f8eeac567.webp",
+  "title": "MicroSoft Takes Over The World",
+  "year": "1993"
+ },
+ "sha256-TM0JnVt0moxTgfNQVR6AUwVgNU/0x4TIZu8uU/ybVhU=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "SZ3",
+  "seconds": 197.2,
+  "thumb": "4ccd099d5b749a8c.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-Tax3nIjXBFXuRXd9EA8A82+tgMhZ17mKpYO0764LolA=": {
+  "seconds": 8.9,
+  "thumb": "4dac779c88d70455.webp"
+ },
+ "sha256-TgzfYkPvj8H8H8X1psLbfEHk1ERwdhy2PgVXk97CcnI=": {
+  "description": "Spy plot at Alcatraz, slow",
+  "director": "Unknown",
+  "seconds": 583.1,
+  "thumb": "4e0cdf6243ef8fc1.webp",
+  "title": "Alcatraz Zeppelin",
+  "year": "1993"
+ },
+ "sha256-TzQSKttLGJv+bBD7ooxQGwEiC2swAsNkjhvoJ9chmBQ=": {
+  "description": "Blair Witch Project parody",
+  "director": "Fernando Cordoba",
+  "seconds": 400.6,
+  "thumb": "4f34122adb4b189b.webp",
+  "title": "The Ponce de Leon Project",
+  "year": "2000"
+ },
+ "sha256-UU/i60Mq6XzxNWf8auxBPcAo71EBSsvNLtOgvRjaU4w=": {
+  "description": "Hanging man barnstorming stunt, slow (Set included)",
+  "director": "Micheal Brunk",
+  "seconds": 307.4,
+  "thumb": "514fe2eb432ae97c.webp",
+  "title": "Barnstormers",
+  "year": "1993"
+ },
+ "sha256-UYO2w9F7EP69cuNK7j4a/83aGQxAkQIJxXE61N7GvwI=": {
+  "description": "F-16 vs. bombers",
+  "director": "Kurt Frymire",
+  "seconds": 50.7,
+  "thumb": "5183b6c3d17b10fe.webp",
+  "title": "Bear Alert",
+  "year": "1992"
+ },
+ "sha256-UYbvNyhV/4R6gmTOZfUUaCgwwbvJmpM34EQN0ku981o=": {
+  "description": "Hot air balloon man",
+  "director": "Jim Ross",
+  "seconds": 48.1,
+  "thumb": "5186ef372855ff84.webp",
+  "title": "Catch That Guy",
+  "year": "1992"
+ },
+ "sha256-UYqSkkNT1gP5cubxNwpoXcQCgMIvhXHEybrEFWFw+R8=": {
+  "description": "A-10s vs. power plant. With SET file",
+  "director": "Pete Paglia",
+  "seconds": 97.1,
+  "thumb": "518a92924353d603.webp",
+  "title": "The end of Aqua Falls Hydro Electric",
+  "year": "1992"
+ },
+ "sha256-UZ3hO3L3Y8Av26anx1ny8o7SUCeiYC8i+OAoHrMhYMg=": {
+  "description": "Zero flying through arch",
+  "director": "Myles Villoria",
+  "seconds": 57.7,
+  "thumb": "519de13b72f763c0.webp",
+  "title": "A Short Film",
+  "year": "1992"
+ },
+ "sha256-UaVNWMQzQLNPWbz8vQrpjaZ7VzTDYTAVb0j0/Qlw5IE=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "C",
+  "seconds": 194.1,
+  "thumb": "51a54d58c43340b3.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-UjKYu45dsBt1I5czld4fP2lXEBpOnWgpwHrQWACM47I=": {
+  "description": "Opening scroll & space scene",
+  "director": "Joel Robertson",
+  "seconds": 162.1,
+  "thumb": "523298bb8e5db01b.webp",
+  "title": "Truck Wars 3 Preview",
+  "year": "2000"
+ },
+ "sha256-UkoyWQBaJAjy0fiRCgZktXo4BOhHkvv9ESoU7Sb2YAU=": {
+  "seconds": 11.9,
+  "thumb": "524a3259005a2408.webp"
+ },
+ "sha256-UymgsrVJqt83wpZiScFSsJM+cu/CW/hVF/Fnj+3hFrI=": {
+  "seconds": 10.7,
+  "thumb": "5329a0b2b549aadf.webp"
+ },
+ "sha256-V36K4ktzIrSld5nQSRflaLJkRE5trCvC0TIBruOfviA=": {
+  "description": "SI built in movie",
+  "director": "Disney",
+  "seconds": 165.3,
+  "thumb": "577e8ae24b7322b4.webp",
+  "title": "Scounting Locations",
+  "year": "1992"
+ },
+ "sha256-V5iDhgD0lP6oOFZ1l8rL3xZncD/Vzw6J42XDDiE6yNc=": {
+  "seconds": 97.9,
+  "thumb": "5798838600f494fe.webp"
+ },
+ "sha256-V9QmA8IPWrH1Xi1dCZpOgCOBqyx2SnMBqxGtt0/12cg=": {
+  "seconds": 97.4,
+  "thumb": "57d42603c20f5ab1.webp"
+ },
+ "sha256-VEpQ2lXLdFaTvpALaP+bshkndKSlNKKXVPQ0MO+J+xM=": {
+  "description": "Corsair takes off from carrier",
+  "director": "Tim Edmonds",
+  "seconds": 76.5,
+  "thumb": "544a50da55cb7456.webp",
+  "title": "Corsair Carrier Takeoff"
+ },
+ "sha256-VLNNW3+rjebZcx7tDOzl47AG+17H5NFNse0lA6BR2PY=": {
+  "description": "Terrorists modify a Pitts Special to attack the U.S.",
+  "director": "Doug Armknecht",
+  "part": "PITTJET2",
+  "seconds": 328.4,
+  "thumb": "54b34d5b7fab8de6.webp",
+  "title": "PittJet",
+  "year": "1998"
+ },
+ "sha256-VOEpgEN1mRceqkqVTFCxu/wLZ8Pi3rocGnYhaCYD3NE=": {
+  "description": "P-51 vs Zero, with \"How it was made\"",
+  "director": "Shogo Iwai",
+  "seconds": 110.3,
+  "thumb": "54e1298043759917.webp",
+  "title": "Air War",
+  "year": "1994"
+ },
+ "sha256-VRbZ2ClSOXutZSNHXcFCA7ZHiHu+qiG6LETX4ELBaSY=": {
+  "description": "Alcatraz game stunt",
+  "director": "RGC Productions",
+  "seconds": 143.2,
+  "thumb": "5516d9d82952397b.webp",
+  "title": "Escape from Alcatraz",
+  "year": "1994"
+ },
+ "sha256-VUC2Oo0jjLDW59tiuyaPNIp75h2fS8p2bv0Lb2O/bXQ=": {
+  "description": "Jenny and police vs. man on motorcycle. Custom stunt",
+  "director": "Lance Micklus",
+  "seconds": 171.2,
+  "thumb": "5540b63a8d238cb0.webp",
+  "title": "The Desert Escape",
+  "year": "1992"
+ },
+ "sha256-Vg5/IOYOeZqMnM+sH6N040xeAX8pQRVfHR3kLYQVO10=": {
+  "seconds": 25.9,
+  "thumb": "560e7f20e60e799a.webp"
+ },
+ "sha256-VjNVJ03edt2fP8BFbGIpc+DaCNOC93e/H21vroZVlpQ=": {
+  "description": "Long car chase",
+  "director": "Larry Schneider",
+  "seconds": 513.0,
+  "thumb": "563355274dde76dd.webp",
+  "title": "The Chase",
+  "year": "1992"
+ },
+ "sha256-Vmcg1NpGhClQoj/C1Vss6EG7VU7s4CkrZfisDniAIKk=": {
+  "description": "Bus on a rampage",
+  "director": "Max Shantar",
+  "seconds": 152.9,
+  "thumb": "566720d4da468429.webp",
+  "title": "Busman",
+  "year": "1992"
+ },
+ "sha256-Vqy/eZI1TgqNoBWi5w+rK0dDS3DMg7A4SldEKyNYMoU=": {
+  "seconds": 20.9,
+  "thumb": "56acbf7992354e0a.webp"
+ },
+ "sha256-VvaMU7BasCVjWhF+cP7FCu5mgK4GYfMv/NSMX1zAWP0=": {
+  "description": "Train journey, nice sets",
+  "director": "Tom Minton",
+  "seconds": 451.0,
+  "thumb": "56f68c53b05ab025.webp",
+  "title": "A Train Trip",
+  "year": "1993"
+ },
+ "sha256-VxUe/sa8zb9Dy2hnz+jAM/lDvPn/0/0fh7LMWonB4yU=": {
+  "description": "Terrorists modify a Pitts Special to attack the U.S.",
+  "director": "Doug Armknecht",
+  "part": "PITJET3B",
+  "seconds": 331.2,
+  "thumb": "57151efec6bccdbf.webp",
+  "title": "PittJet",
+  "year": "1998"
+ },
+ "sha256-VyaodR+3LnxoV9hRATnjw1HtcyLMPK8fvx0q+8qeq6w=": {
+  "description": "Helicopter lands on runway",
+  "director": "J.D. Bamboo",
+  "seconds": 129.0,
+  "thumb": "5726a8751fb72e7c.webp",
+  "title": "A Helicopter Landing",
+  "year": "1993"
+ },
+ "sha256-WBou2wty2Yvbgdn1xGY/igDxhZq25ufPRy4hjiMuFog=": {
+  "description": "Film intro only",
+  "director": "David Southwood",
+  "seconds": 23.0,
+  "thumb": "581a2edb0b72d98b.webp",
+  "title": "Airhead Films Logo",
+  "year": "1993"
+ },
+ "sha256-WRSCuOT2/3hjZjmHCAxBlsh0cvFRV3DABMiA88wzkls=": {
+  "description": "Recovering a crashed Pitts on a farm, lots of voices",
+  "director": "Bob Dence",
+  "seconds": 343.8,
+  "thumb": "591482b8e4f6ff78.webp",
+  "title": "Dinghead and Dollface Part 3",
+  "year": "1993"
+ },
+ "sha256-WS5nTAzL8q/O/AgV7UTRi4uapP8XjGrLFAxZt5Z+C/U=": {
+  "description": "AWACS, F-16 vs Bear",
+  "director": "Unknown",
+  "seconds": 256.0,
+  "thumb": "592e674c0ccbf2af.webp",
+  "title": "Spy Planes",
+  "year": "1993"
+ },
+ "sha256-WUS8JBYWrUePMSR7nu4qsiPTLDQAGdFYipxNTsrUUY8=": {
+  "description": "Built in film",
+  "director": "Disney",
+  "seconds": 26.8,
+  "thumb": "5944bc241616ad47.webp",
+  "title": "Modified barnstormer",
+  "year": "1992"
+ },
+ "sha256-WVZwqRtq6fL5rpzps1XZTql99fF6qvCbvjlNwcA00Hg=": {
+  "description": "Preview for Mission to Kill (never finished)",
+  "director": "Benny Beanfart",
+  "seconds": 83.0,
+  "thumb": "595670a91b6ae9f2.webp",
+  "title": "Mission to Kill Preview",
+  "year": "1994"
+ },
+ "sha256-WgFeGA27qV229f/Tjt8PQDchBeevIFwm/P4Cawgz91U=": {
+  "description": "Subtitles in German. UFO chase",
+  "director": "Unknown",
+  "seconds": 316.0,
+  "thumb": "5a015e180dbba95d.webp",
+  "title": "Demo aus Stunt Island",
+  "year": "1993"
+ },
+ "sha256-Wjqty2bStbGWtA4y49FZQMUGy46D6MJEJdPaZKVMLpY=": {
+  "seconds": 31.2,
+  "thumb": "5a3aadcb66d2b5b1.webp"
+ },
+ "sha256-WprautVRExzJqld3HIa19PNkbcbCeEesoLmYnmVYt4Y=": {
+  "seconds": 7.6,
+  "thumb": "5a9adabad551131c.webp"
+ },
+ "sha256-WqeeKuf08BvgnGdzf9dRcPC9l7SRh6X9rYbKEwLsyKQ=": {
+  "description": "Demo of landable island custom object",
+  "director": "Mic Healey",
+  "seconds": 127.9,
+  "thumb": "5aa79e2ae7f4f01b.webp",
+  "title": "Claw Island",
+  "year": "2000"
+ },
+ "sha256-Ws7FHvf1UA6Sjy+yqyjxn0vV2deAZ3/vZp1tBLygpIw=": {
+  "seconds": 23.5,
+  "thumb": "5acec51ef7f5500e.webp"
+ },
+ "sha256-Wu0gZtjP+haKGen9eEhKohn8RHIuxeFfqYQwmqQ1tao=": {
+  "description": "Bombing a cathedral tutorial",
+  "director": "Dave Arnspiger and Leonard D'Ambrosio / Disney",
+  "seconds": 140.3,
+  "thumb": "5aed2066d8cffa16.webp",
+  "title": "Tutorial #2A: Hitting the C&W Bar",
+  "year": "1993"
+ },
+ "sha256-X/3QZcsb1yk7WjMPh+Z2cs8KPCZdOlL15dZF87AyJfA=": {
+  "seconds": 10.8,
+  "thumb": "5ffdd065cb1bd729.webp"
+ },
+ "sha256-X/flNVgNvy+IRFJWxjLIH+O7be/c9YRRbEjAETrx2WE=": {
+  "description": "Falcon landing at LAX",
+  "director": "Bill Lock",
+  "seconds": 131.7,
+  "thumb": "5ff7e535580dbf2f.webp",
+  "title": "Silver Falcon Landing",
+  "year": "1993"
+ },
+ "sha256-X99HZbg2Yse8FVzLtP/Y50oTWSo6eGZgRIcOOtzpTdg=": {
+  "seconds": 12.0,
+  "thumb": "5fdf4765b83662c7.webp"
+ },
+ "sha256-XOw8zeFCwU0C5Wd2jtWc+t3Vkz8tyHGkLcanejPobpU=": {
+  "description": "Storm chasers find tornadoes",
+  "director": "Andrew Morganroth",
+  "part": "TWISTE2",
+  "seconds": 253.4,
+  "thumb": "5cec3ccde142c14d.webp",
+  "title": "Windstorm",
+  "year": "2000"
+ },
+ "sha256-XRkMiTA8I+PxLlUOIZw8Eq9Q1RFfAFJ0EeF/TQxJXNc=": {
+  "description": "Airport Operations",
+  "director": "Roan",
+  "seconds": 76.2,
+  "thumb": "5d190c89303c23e3.webp",
+  "title": "The Airport",
+  "year": "2003"
+ },
+ "sha256-XcexcjEisEW8wrln/yVXFwcy94BJEhRkc988R+BG5E8=": {
+  "description": "Train vs. Bus",
+  "director": "Craig Weinman",
+  "seconds": 45.0,
+  "thumb": "5dc7b1723122b045.webp",
+  "title": "The Bad Field Trip",
+  "year": "1993"
+ },
+ "sha256-XpGuCN9FytuMpiTK3e8sPgs1bELDiL6b7b7sFe4oysM=": {
+  "description": "Goes with SIUPDATE",
+  "director": "Disney SYSOP",
+  "seconds": 95.2,
+  "thumb": "5e91ae08df45cadb.webp",
+  "title": "Remote Control Flying",
+  "year": "1993"
+ },
+ "sha256-XzCoshWEs1IHrN/BJzeHAn39NYkYQaZgpKM6wHJD0CE=": {
+  "description": "Bombers vs. Carrier",
+  "director": "Kurt Frymire",
+  "seconds": 84.1,
+  "thumb": "5f30a8b21584b352.webp",
+  "title": "Right Place at the Right Time",
+  "year": "1993"
+ },
+ "sha256-YC33dAQjCJuqDzCzPQV7Tf1wg7/12bDF5o/F7IVSJn8=": {
+  "description": "P-51 vs. Drug Lord, custom stunt",
+  "director": "Brian Lawler",
+  "seconds": 120.0,
+  "thumb": "602df7740423089b.webp",
+  "title": "The Drug Lord",
+  "year": "1992"
+ },
+ "sha256-YCN4S+tGXREAz5S4TqRBhJBLhbev6Ym8n8VJdEIYsTQ=": {
+  "description": "Stunt Island Filmmakers Association collage film 1",
+  "director": "SIFA Members",
+  "seconds": 311.1,
+  "thumb": "6023784beb465d11.webp",
+  "title": "SIFA Collage #1",
+  "year": "1997"
+ },
+ "sha256-YH33x1B3obVEz6TWmgytq3ITDVpn6B7eA5PDPkaeMt4=": {
+  "seconds": 14.4,
+  "thumb": "607df7c75077a1b5.webp"
+ },
+ "sha256-YOKA9t3dYOCeJWXbzREJ7a6qFlXtJe0wSZrca9y8mAA=": {
+  "description": "Disney Demo, Planes",
+  "director": "Disney",
+  "seconds": 118.5,
+  "thumb": "60e280f6dddd60e0.webp",
+  "title": "Demo #2 Planes",
+  "year": "1992"
+ },
+ "sha256-YSH7h8tZDJh+aOmm6G3f35KJuFkKn174soM6cA6Rfnw=": {
+  "seconds": 11.1,
+  "thumb": "6121fb87cb590c98.webp"
+ },
+ "sha256-YUUXKavspRt5JoQ1xKk5SLyII2JjzvHfv4oOqxB0bcw=": {
+  "seconds": 8.1,
+  "thumb": "61451729abeca51b.webp"
+ },
+ "sha256-Ydu7/FxYHe/EJ6B8YM81seFfH65RlS/EoC0MNH/R+I4=": {
+  "seconds": 26.3,
+  "thumb": "61dbbbfc5c581def.webp"
+ },
+ "sha256-YuZUFWPSD/Ei1jZGOl3RIPe9pAFThdclzo5aIe/jsFI=": {
+  "description": "Convict escapes SWAT with Fokker",
+  "director": "Chris Brook",
+  "seconds": 35.6,
+  "thumb": "62e6541563d20ff1.webp",
+  "title": "The Escape",
+  "year": "1993"
+ },
+ "sha256-Z1ZPZcQGhQr5WOfhXFJrhZPLhyE/r4AnT2+BwLK5N0o=": {
+  "seconds": 7.0,
+  "thumb": "67564f65c406850a.webp"
+ },
+ "sha256-Z2nXNwih3B2C1o7+MC1P9nn8iDC2klw0SQSRIAwge6o=": {
+  "description": "Silent, Plane vs. train, plane vs. plane",
+  "director": "James Slayton",
+  "seconds": 246.7,
+  "thumb": "6769d73708a1dc1d.webp",
+  "title": "The Train Attacker",
+  "year": "1993"
+ },
+ "sha256-Z51Q1mAQY9T2EpSliPMGdTDfpeZ7Py4h3TV1s8DndVM=": {
+  "description": "Part 1",
+  "director": "SIFA Members",
+  "seconds": 490.6,
+  "thumb": "679d50d6601063d4.webp",
+  "title": "SIFA Collage #2",
+  "year": "1997"
+ },
+ "sha256-ZB/xWIfh45R2WZNm7FCykJjwxv2BFFVj2huyop+7wvE=": {
+  "description": "Cessna vs. DC-10",
+  "director": "Matt Cantrell",
+  "seconds": 49.9,
+  "thumb": "641ff15887e1e394.webp",
+  "title": "Target DC-10"
+ },
+ "sha256-ZJnjEzQ9LIi9cWrIqqN9LnKTlPvj7TgnH4Aqsgyklq0=": {
+  "description": "Humorous short",
+  "director": "David Southwood",
+  "seconds": 60.3,
+  "thumb": "6499e313343d2c88.webp",
+  "title": "Stunt Island Insurance",
+  "year": "1993"
+ },
+ "sha256-ZXFiKX+1+uCH23AvgBiuPAKzNyZN08i0IDMgSpbanEc=": {
+  "seconds": 28.3,
+  "thumb": "657162297fb5fae0.webp"
+ },
+ "sha256-ZZ5RiX0X+GWVmZKBypkhd3o68WhcY6psA3ONpfeyM5g=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "F",
+  "seconds": 318.4,
+  "thumb": "659e51897d17f865.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-Zwtyg0AX11BwOuRtgyyeTmXQ5WPImJFViqrO8GmuZG4=": {
+  "seconds": 6.6,
+  "thumb": "670b72834017d750.webp"
+ },
+ "sha256-aNsTVD+Lsc1eZOkQTSym5kpswr4i4RT5V2qz+Rhb7H0=": {
+  "description": "A-10 vs. Boat with SAMs, custom set",
+  "director": "Jim Ross",
+  "seconds": 91.8,
+  "thumb": "68db13543f8bb1cd.webp",
+  "title": "Get Those Smugglers",
+  "year": "1992"
+ },
+ "sha256-aP+8Mmoim3kEacwoN8jYNOspFu1ImcumUWs+HCgrBjA=": {
+  "description": "Part 4",
+  "director": "Keith Heitmann",
+  "seconds": 517.4,
+  "thumb": "68ffbc326a229b79.webp",
+  "title": "Winds of War",
+  "year": "1993"
+ },
+ "sha256-aRECotbxgXyRFILEzLGwCIdaDp7FawiQOCElMVj3yA4=": {
+  "seconds": 14.5,
+  "thumb": "691102a2d6f1817c.webp"
+ },
+ "sha256-aX4JActniQdxyXH0wzoceerDldgE7bV6kN9MQt1AmjA=": {
+  "seconds": 20.2,
+  "thumb": "697e0901cb678907.webp"
+ },
+ "sha256-adlLuLbUJcdL/QyeZ189FIoHw/jFjZQNFEI6/ULS+I4=": {
+  "seconds": 6.4,
+  "thumb": "69d94bb8b6d425c7.webp"
+ },
+ "sha256-ar19uVeARB1vQbnV5NFwEFpdRecj1djP5hz0dN0Hj0A=": {
+  "seconds": 14.7,
+  "thumb": "6abd7db95780441d.webp"
+ },
+ "sha256-asaSxrVLeIUlyfvsaivLoaHNygI9HiZ2sSjYsYh0Ois=": {
+  "description": "Farm and Jets, looks nice but very slow",
+  "director": "Christian Zane",
+  "seconds": 160.4,
+  "thumb": "6ac692c6b54b7885.webp",
+  "title": "Savages",
+  "year": "1993"
+ },
+ "sha256-asvqIZYmge0QfuKCa766YbZOACLM+4u6HSe61wtSuxc=": {
+  "description": "Blackhawk vs. blackhawk chase",
+  "director": "Joshua D Rothman",
+  "seconds": 188.3,
+  "thumb": "6acbea21962681ed.webp",
+  "title": "Blackhawk Chase",
+  "year": "1993"
+ },
+ "sha256-auYCWJIIbm52d7fH/5DqIS6md4PSJGbn9d+bH4ex4DY=": {
+  "seconds": 112.7,
+  "thumb": "6ae6025892086e6e.webp"
+ },
+ "sha256-ayJJ/sc6WycaOllW7q/WDsJDHP/8LItaax38FDI33u4=": {
+  "description": "Disney Demo, Movie (Full)",
+  "director": "Disney",
+  "seconds": 422.1,
+  "thumb": "6b2249fec73a5b27.webp",
+  "title": "Demo #3 Movie",
+  "year": "1992"
+ },
+ "sha256-b15PMeTmUc544+MaH/v1xduHj7YdJHuz2cC/wFVONMM=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "H",
+  "seconds": 362.0,
+  "thumb": "6f5e4f31e4e651ce.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-b9GHUIySwpLNCiUb+wlRExpCxstfErgGiaWdtUNVmYg=": {
+  "description": "Cameraman on a farm",
+  "director": "Mic Healey",
+  "seconds": 18.4,
+  "thumb": "6fd187508c92c292.webp",
+  "title": "Farm Animals"
+ },
+ "sha256-bHUKFBSE67QD4h0EBnx+fd/KsvMHNgBNUDSW2ylz4gY=": {
+  "seconds": 13.2,
+  "thumb": "6c750a141484ebb4.webp"
+ },
+ "sha256-bO5vIYnY4947hmqACCsOEhgV7pSubCI8AxTR50DFQyk=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC2",
+  "seconds": 297.0,
+  "thumb": "6cee6f2189d8e3de.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-bQdRr8BDqoLRtGVYtLBGFfLBBJNaWv3ZJ0tnXVqKA+k=": {
+  "description": "Failed Alcatraz escape",
+  "director": "Barry Johnson",
+  "seconds": 41.0,
+  "thumb": "6d0751afc043aa82.webp",
+  "title": "The Bloody Escape",
+  "year": "1993"
+ },
+ "sha256-bQslVVCAjScVuMlfwehgDmaeyDSEfvVdNGkQJEHT5Yk=": {
+  "seconds": 16.6,
+  "thumb": "6d0b255550808d27.webp"
+ },
+ "sha256-bgqgItIrPQnzDhydzGCx2k7s7sZL41x8qaBgX9x4+EM=": {
+  "description": "Aliens use our own trees against us on Arbor Day",
+  "director": "Josh Horowitz",
+  "part": "ARBOR2",
+  "seconds": 310.0,
+  "thumb": "6e0aa022d22b3d09.webp",
+  "title": "Arbor Day",
+  "year": "1998"
+ },
+ "sha256-bwF51oEwOSCAGgWWx5MAG6GqJTvcN72Gfcyq/TAw2KU=": {
+  "seconds": 8.1,
+  "thumb": "6f0179d681303920.webp"
+ },
+ "sha256-c1zrIBmoGv5l7qqFcD7+2SIp3PDy2QL36wkismlNUx8=": {
+  "seconds": 12.7,
+  "thumb": "735ceb2019a81afe.webp"
+ },
+ "sha256-cEqy8AHaukxbT0/CfHT8sbCZO12Af4grKIfCm8KO2qE=": {
+  "seconds": 66.9,
+  "thumb": "704ab2f001daba4c.webp"
+ },
+ "sha256-cI2WhhCmjAGQCCBLfiebtgRWg4WbF7RRHvztMEfjB0Y=": {
+  "description": "P-51 shoots vehicles. DESTR.TXT",
+  "director": "Jeff Haas",
+  "seconds": 56.3,
+  "thumb": "708d968610a68c01.webp",
+  "title": "Destruction on the Bridge",
+  "year": "1992"
+ },
+ "sha256-cIgsuqIjoJesTBkIrz4xGyBXY1EYXNktpzkzC/dSbso=": {
+  "seconds": 8.7,
+  "thumb": "70882cbaa223a097.webp"
+ },
+ "sha256-cJwWhi8AXZcTwzIPy4OUbW3M85UrhElCYPNDyCBJg+w=": {
+  "description": "Star Wars parody with trucks and cows",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "TW1-2",
+  "seconds": 494.5,
+  "thumb": "709c16862f005d97.webp",
+  "title": "Truck Wars",
+  "year": "1997"
+ },
+ "sha256-cSDL0L752MypqnqN8gUip62WBkXfSU5KEqp5zI5E5r0=": {
+  "seconds": 79.3,
+  "thumb": "7120cbd0bef9d8cc.webp"
+ },
+ "sha256-cWvjCbopFXjeIi4XAUvndSLnfghF2n5HpHMjGBZn2iI=": {
+  "description": "Bus vs. man",
+  "director": "Lance Micklus",
+  "seconds": 37.8,
+  "thumb": "716be309ba291578.webp",
+  "title": "When Busdrivers Go Bad",
+  "year": "1992"
+ },
+ "sha256-cY95C+yRHoGaM211JSr+8d9/KDRnV968e09/l5iPqzk=": {
+  "description": "X-Wing prop demo",
+  "director": "Dean Newbury",
+  "seconds": 4.1,
+  "thumb": "718f790bec911e81.webp",
+  "title": "X Wing",
+  "year": "2001"
+ },
+ "sha256-cZcyChcR2r5IhhhrRfB5E27T1X2MjZ/Z29H2HaK/uDA=": {
+  "description": "Trailer for Intruder",
+  "director": "Andrew Morganroth",
+  "seconds": 33.7,
+  "thumb": "7197320a1711dabe.webp",
+  "title": "Intruder Preview",
+  "year": "1999"
+ },
+ "sha256-ca/q7bWSCI4nV6CT8luDQV15qg9+SCIpilBqwLcouxQ=": {
+  "description": "Zero stunt with a good intro",
+  "director": "Shogo Iwai",
+  "seconds": 106.2,
+  "thumb": "71afeaedb592088e.webp",
+  "title": "Stunt #1",
+  "year": "1992"
+ },
+ "sha256-ccHl3AfSitEWVr0v3/gRHmCW9nqvObgtfrdLn+RiQXg=": {
+  "description": "Overlapping music; ALLFILES.TXT says director is Kieko Watanabe",
+  "director": "Steven Cook",
+  "seconds": 671.2,
+  "thumb": "71c1e5dc07d28ad1.webp",
+  "title": "Out of Uniform",
+  "year": "1994"
+ },
+ "sha256-cjfyeKnb3utmBS1nVjpEOtrG/f+q5ZCtfQmYBLAfNVs=": {
+  "description": "Virtual love note",
+  "director": "Tim",
+  "seconds": 148.7,
+  "thumb": "7237f278a9dbdeeb.webp",
+  "title": "Tim Loves Lynda",
+  "year": "1992"
+ },
+ "sha256-cnXJEwVQmKy5fnvCNYV0+GfW/2OFiZxhPBJZ9o+1l/M=": {
+  "description": "Entertaining stunts",
+  "director": "David Chung",
+  "seconds": 139.9,
+  "thumb": "7275c913055098ac.webp",
+  "title": "Man Escaping Alcatraz"
+ },
+ "sha256-cra7oWRaWG+uD4BzCJ10NfbFKw85As1TCztQe8cuSIk=": {
+  "description": "MIG vs. MIG with ejections",
+  "director": "Trevor Lyde",
+  "seconds": 32.8,
+  "thumb": "72b6bba1645a586f.webp",
+  "title": "MIG",
+  "year": "2005"
+ },
+ "sha256-cu8Xm4XgxhTiVmhPasmAl40/xTlINvJtfhx8c+yjjEk=": {
+  "description": "Trailer for Intruder 2: Second Coming",
+  "director": "Andrew Morganroth",
+  "seconds": 97.6,
+  "thumb": "72ef179b85e0c614.webp",
+  "title": "Intruder 2 Preview",
+  "year": "2000"
+ },
+ "sha256-cy6nQPjO12n2vP10MmQ7JUXNlURa5FG/jfOQSsZI/pU=": {
+  "description": "Well-produced, chasing the Unknown Soldier",
+  "director": "Brian Gardiner",
+  "part": "THE",
+  "seconds": 474.6,
+  "thumb": "732ea740f8ced769.webp",
+  "title": "The Unknown Soldier",
+  "year": "1997"
+ },
+ "sha256-cytbEzYJgId0KsbGTlUdB/pcTWKAtPkU1eQD9aCStXs=": {
+  "description": "MIG-15 vs. ground targets",
+  "director": "Thomas Zarola",
+  "seconds": 403.1,
+  "thumb": "732b5b1336098087.webp",
+  "title": "X Marks the Spot",
+  "year": "1993"
+ },
+ "sha256-d+nXuaJpOfcf+/wqItWA/D5wWMPNX03FamVTtn17JMw=": {
+  "description": "First part of incomplete Collage 7. Not much audio",
+  "director": "Unknown",
+  "seconds": 279.9,
+  "thumb": "77e9d7b9a26939f7.webp",
+  "title": "Collage 7 Segment",
+  "year": "2002"
+ },
+ "sha256-d9QlzLpHaH3B+J5eW6ZFwaI9CQa0vEbWeIROCONmouY=": {
+  "description": "SIUPDATE tutorial with humorous captions",
+  "director": "Dave Arnspiger",
+  "seconds": 195.5,
+  "thumb": "77d425ccba47687d.webp",
+  "title": "The Hunt for Dave Arnspiger",
+  "year": "1993"
+ },
+ "sha256-dEiQtUmzK5pvXbv4tdLeYU4E7qnwO5qoqNrUYrp7YFk=": {
+  "seconds": 20.4,
+  "thumb": "744890b549b32b9a.webp"
+ },
+ "sha256-dXpdkJhiNSxNMWQX+B3FESz4e1wJ0ahIkumMpIUCg7Q=": {
+  "description": "F-15s and B-2s scramble. Slow",
+  "director": "Keith Heitmann",
+  "seconds": 311.2,
+  "thumb": "757a5d909862352c.webp",
+  "title": "Red Alert",
+  "year": "1992"
+ },
+ "sha256-dZQ/M1wa73ehWzRreRFUEONrn1O49thZA3/jT/mmO/I=": {
+  "seconds": 190.6,
+  "thumb": "75943f335c1aef77.webp"
+ },
+ "sha256-dfnV2r8Yt+s47ggi7HHkf87qyRrAu7hyCsPmQytYTTI=": {
+  "seconds": 16.1,
+  "thumb": "75f9d5dabf18b7eb.webp"
+ },
+ "sha256-djUyNawnC5SVNgLr2HzjzcEqegLxF1V4+7l4AsYzQNw=": {
+  "seconds": 11.6,
+  "thumb": "76353235ac270b94.webp"
+ },
+ "sha256-dldt/+LV63PmKIjsNq8LcuTBW/wuWs9fqbf4r3uk/bw=": {
+  "seconds": 250.3,
+  "thumb": "76576dffe2d5eb73.webp"
+ },
+ "sha256-do9OuI7ASbHL5fXgUFf4fo3GHwyEEAXxc/sLmKuVhY4=": {
+  "description": "A-10 vs tanks",
+  "director": "Steve Goode",
+  "seconds": 133.3,
+  "thumb": "768f4eb88ec049b1.webp",
+  "title": "A-10 Nightmare Commercial",
+  "year": "1993"
+ },
+ "sha256-dr2xSOnK8O3P5RB5Jv1EGzmuWf6V+BakLHq7PkDELT4=": {
+  "description": "Take off and Shoot a Zero stunt with better editing",
+  "director": "Eric Moody",
+  "seconds": 67.8,
+  "thumb": "76bdb148e9caf0ed.webp",
+  "title": "P-38 Attack",
+  "year": "1992"
+ },
+ "sha256-drPqVyBDgDDrxA27qndmZEgK8c7DiGAMNzr9pZGQae0=": {
+  "description": "Zeroes vs. military base",
+  "director": "Jeep",
+  "seconds": 224.5,
+  "thumb": "76b3ea5720438030.webp",
+  "title": "Strafing Attack",
+  "year": "1993"
+ },
+ "sha256-dsVnZCeHSSybCOtdjo9lSjtGS0LT63Lfq744zsuoPyA=": {
+  "seconds": 5.4,
+  "thumb": "76c567642787492c.webp"
+ },
+ "sha256-e/Hfb8wfNNsc5nFo8tBrtQoOjbSXY8TNFEQGeWZApVU=": {
+  "seconds": 25.4,
+  "thumb": "7bf1df6fcc1f34db.webp"
+ },
+ "sha256-e3z3IWdQH33TElsJgKteB+K13sLcy1bA3ELTDoJDwCY=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "M",
+  "seconds": 133.3,
+  "thumb": "7b7cf72167501f7d.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-e5NKHPfdnoRWAoxv7YCUE0CDP0UgTzBele0zaa1AduU=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC6",
+  "seconds": 330.0,
+  "thumb": "7b934a1cf7dd9e84.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-eAzsCnNU4G9KKoF81ai+KsI3zTM9qHK5lZAU1uMVrkM=": {
+  "description": "X-Files parody",
+  "director": "Steve Webber",
+  "seconds": 399.2,
+  "thumb": "780cec0a7354e06f.webp",
+  "title": "The Q Files",
+  "year": "1998"
+ },
+ "sha256-eEeAsJ10kb07xmOd8yyVy8pKI4JEqcJjE4tDDzTyDi8=": {
+  "seconds": 24.7,
+  "thumb": "784780b09d7491bd.webp"
+ },
+ "sha256-eTrJD4h6nuXeoYYgYN/5fYMChgJ3pRPRrc4cZGCSuWY=": {
+  "description": "DC-10 explodes and crashes for no reason",
+  "director": "Thomas Zarola",
+  "seconds": 316.3,
+  "thumb": "793ac90f887a9ee5.webp",
+  "title": "Disaster on Flight 289",
+  "year": "1993"
+ },
+ "sha256-eanL0b8G/PzrxMOPmjOerRiDBfSh3w3p512ThVmGqYY=": {
+  "description": "Recreation of T2",
+  "director": "Wayne Poe",
+  "seconds": 126.2,
+  "thumb": "79a9cbd1bf06fcfc.webp",
+  "title": "Terminator 2 Aqueduct Chase",
+  "year": "1994"
+ },
+ "sha256-enyYS6M788gx7jqvG1ZqjC6zBHz2k+6vLIhyQ28ro0U=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-4",
+  "seconds": 210.2,
+  "thumb": "7a7c984ba33bf3c8.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-er9KnatHXpM29qGg8iXF7lmkePWBo0GQpv1WdCiP8NY=": {
+  "description": "Promo with director segment. Full version of EXTREME.FLM",
+  "director": "Steve Adamson",
+  "seconds": 234.2,
+  "thumb": "7abf4a9dab475e93.webp",
+  "title": "Extreme Speed full promo",
+  "year": "1999"
+ },
+ "sha256-etLlggmLvzjTztok19nNHubwOOVbvekJU53dXrvyTqU=": {
+  "description": "Vietnam jets, kind of weird",
+  "director": "LynxJ",
+  "seconds": 114.8,
+  "thumb": "7ad2e582098bbf38.webp",
+  "title": "The Vietnam War"
+ },
+ "sha256-etWSjyjLKb4D/2JtM6xdn4FENsKZ9ZNS6lOJ5QJwSxU=": {
+  "description": "Man going to bathroom",
+  "director": "Patrick di Panni",
+  "seconds": 28.6,
+  "thumb": "7ad5928f28cb29be.webp",
+  "title": "When Ya Gotta Go.."
+ },
+ "sha256-f+0SFJGkqUcy2kjbVIJSKJY6hvhHRVXmqQ4hWjCK39U=": {
+  "seconds": 13.8,
+  "thumb": "7fed121491a4a947.webp"
+ },
+ "sha256-fAWFgmUHqWrBquXhoto+hpBtjfq0K9d1T64IA8Oe9LI=": {
+  "description": "Nuclear attacks on the U.S. come from within",
+  "director": "Meatbomb",
+  "part": "AC2",
+  "seconds": 378.1,
+  "thumb": "7c0585826507a96a.webp",
+  "title": "The American Crisis",
+  "year": "1998"
+ },
+ "sha256-fBWcR/+RBCDeLMTs7rXpAv2ip0V1G+/Cyjaq/Z66+4o=": {
+  "seconds": 15.5,
+  "thumb": "7c159c47ff910420.webp"
+ },
+ "sha256-fOqzAas0wGZO9nfkOLK+NiXebbzcS2iaKza2y6oV8+M=": {
+  "description": "Dad stunts: SAMs",
+  "director": "Thomas R.S. Savage",
+  "seconds": 64.5,
+  "thumb": "7ceab301ab34c066.webp",
+  "title": "The SAM's",
+  "year": "2002"
+ },
+ "sha256-fRzJpM8s/rGwbRhiHAdMIblQa0xt/dpkf9GH2rVW+XM=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "G",
+  "seconds": 167.7,
+  "thumb": "7d1cc9a4cf2cfeb1.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-fSQxokytBKNDQC1ZJSwen0OgxlF6/4X2sCOIYW/v4mA=": {
+  "description": "F-86/MIG dogfight",
+  "director": "Ray Montes",
+  "seconds": 289.0,
+  "thumb": "7d2431a24cad04a3.webp",
+  "title": "Afterburn",
+  "year": "1997"
+ },
+ "sha256-fb1bwLYMuw86Xd8pxriONSJ8qq5xCf0LM0IUlcA6Fi8=": {
+  "description": "Not complete, a stunning cinematic experience about UFOs invading earth",
+  "director": "Dave Palmowski",
+  "part": "DEVSCN23",
+  "seconds": 111.5,
+  "thumb": "7dbd5bc0b60cbb0f.webp",
+  "title": "UFO Command Act II",
+  "year": "2001"
+ },
+ "sha256-fcrBnmxSsNmIgny14FEB52Gsa7NENvlIiuCzXhxuRWs=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "EXIT2",
+  "seconds": 11.3,
+  "thumb": "7dcac19e6c52b0d9.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-fhgUA774mzV8f6gjvh9uFoJXToOuh1eL3ry94crMZ80=": {
+  "seconds": 16.9,
+  "thumb": "7e181403bef89b35.webp"
+ },
+ "sha256-fjWUfGN+idbUB+WF9y1dE0UP5j2j8uVYYUgCDWMZYDg=": {
+  "description": "Catering truck stunt with no music",
+  "director": "Disney",
+  "seconds": 22.4,
+  "thumb": "7e35947c637e89d6.webp",
+  "title": "The Highway",
+  "year": "1992"
+ },
+ "sha256-fmh/sQUMs+XDqGodF9qMlVa3oWFR89BYTaQPOGqLn5o=": {
+  "seconds": 3.4,
+  "thumb": "7e687fb1050cb3e5.webp"
+ },
+ "sha256-fnWDtV47JOnBuZ/37wAWlvcEhnHYyUgzDVVI19IigIw=": {
+  "seconds": 20.2,
+  "thumb": "7e7583b55e3b24e9.webp"
+ },
+ "sha256-fncfQXR6OwN/3/tuwbEom8r1R55dEAtyKt7NMNYyy40=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "EXIT",
+  "seconds": 11.3,
+  "thumb": "7e771f41747a3b03.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-g/9e918ljHBS0QsBprWfr8U7O2ZOyVkPsXhHCBArdgw=": {
+  "description": "Pearl Harbor film",
+  "director": "Andrew Morganroth",
+  "seconds": 69.9,
+  "thumb": "83ff5ef75f258c70.webp",
+  "title": "Day of Infamy Trailer",
+  "year": "2001"
+ },
+ "sha256-g3v0oNzNmjUGEDB12ZhwvZi35C+A/IwTPtXMr9I7qEY=": {
+  "description": "Stealth fighter destroying structures",
+  "director": "J.D. Bamboo",
+  "seconds": 282.1,
+  "thumb": "837bf4a0dccd9a35.webp",
+  "title": "Your Worst Nightmare",
+  "year": "1993"
+ },
+ "sha256-g7DiVkEABKeyKntYFMCRLDRcJ7tFSzI3HomRton6P1c=": {
+  "seconds": 39.0,
+  "thumb": "83b0e256410004a7.webp"
+ },
+ "sha256-g7ect99tKgocPbw7pvxB4bo3gOHfXF2UwxRgq1HB3lQ=": {
+  "description": "Zombies invade town",
+  "director": "David K. Plesic",
+  "seconds": 312.7,
+  "thumb": "83b79cb7df6d2a0a.webp",
+  "title": "Toxo Zombies",
+  "year": "1993"
+ },
+ "sha256-gIIxWxDI8dINFNwmldS4cc9sShy4rYDinZoHOhnrOOI=": {
+  "seconds": 14.3,
+  "thumb": "8082315b10c8f1d2.webp"
+ },
+ "sha256-gKXZwA+k9VfuFYR/mYEIsjHLRV3d48ag5INfMK7nCbA=": {
+  "seconds": 17.2,
+  "thumb": "80a5d9c00fa4f557.webp"
+ },
+ "sha256-gM7jiDDfwcwa54mPc7s+L2SMwBTFOSJbH9rc4dp25B0=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "R",
+  "seconds": 214.0,
+  "thumb": "80cee38830dfc1cc.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-gNkXBfeo40Jo8Rdg52uB/Ze+RF3jXFf91xXbHu0nQT0=": {
+  "description": "Part 2",
+  "director": "SIFA Members",
+  "seconds": 466.3,
+  "thumb": "80d91705f7a8e342.webp",
+  "title": "SIFA Collage #2",
+  "year": "1997"
+ },
+ "sha256-gVilRYw9/pNxNaLF/YmBaLdGWE2EXe0tItHri9aF8HU=": {
+  "seconds": 134.0,
+  "thumb": "8158a5458c3dfe93.webp"
+ },
+ "sha256-gWrOALFibLw544rmcX/0u403QUhiYRkHjtYQI8ICRzQ=": {
+  "seconds": 14.6,
+  "thumb": "816ace00b1626cbc.webp"
+ },
+ "sha256-gZgZZGIe7LNBgLLPn0YSnmUD5e6kxPxiC7AG8M8f8F8=": {
+  "description": "WW2 Epic with USERSND",
+  "director": "Barry Johnson",
+  "part": "PART2",
+  "seconds": 395.1,
+  "thumb": "81981964621eecb3.webp",
+  "title": "Desperate Measures",
+  "year": "1994"
+ },
+ "sha256-gfQb5JmXc9sai6ZlRxAv0MsC2x9SpTB+DslXRq4R9as=": {
+  "description": "Spaceship prop from Elite video game",
+  "director": "Mic Healey",
+  "seconds": 130.5,
+  "thumb": "81f41be4999773db.webp",
+  "title": "Viper Mk 5 Flight",
+  "year": "2000"
+ },
+ "sha256-gfqwWMs+wucA1SwVblU+1+Na0Q+lrM8ExOTFShhYaOs=": {
+  "description": "Humorous short",
+  "director": "David Southwood",
+  "seconds": 80.6,
+  "thumb": "81fab058cb3ec2e7.webp",
+  "title": "Stunt Island Insurance",
+  "year": "1993"
+ },
+ "sha256-ggpSP6N8kArfLLHGxilTUTxUUjq4pR48FqVUsgvN5Lc=": {
+  "seconds": 65.9,
+  "thumb": "820a523fa37c900a.webp"
+ },
+ "sha256-gswoT7pQblQjmkFlB6Ol0KkjQUPiukZE3IEJSDAXHJ8=": {
+  "seconds": 22.9,
+  "thumb": "82cc284fba506e54.webp"
+ },
+ "sha256-gt/WTJTndL2jIVvU68CKx/q3w3JPBWSDsJ9nuFHn4BM=": {
+  "seconds": 10.2,
+  "thumb": "82dfd64c94e774bd.webp"
+ },
+ "sha256-gu40rX6rqKbSctUqXfIKuJJqspAO8pWuUnWKZ2XtJf4=": {
+  "seconds": 10.5,
+  "thumb": "82ee34ad7eaba8a6.webp"
+ },
+ "sha256-gy+2m/j6vMCzXtz/OFMwHlX0VIyJ8Njpm+AmcKnzQa8=": {
+  "seconds": 15.0,
+  "thumb": "832fb69bf8fabcc0.webp"
+ },
+ "sha256-gyGjVLP+IZusY9fPm+aXQIZD9shGsXXyRTFOItDB72s=": {
+  "description": "AWACS/747 Shuttle crash on runway",
+  "director": "DJM & MJP",
+  "seconds": 78.0,
+  "thumb": "8321a354b3fe219b.webp",
+  "title": "AWACS & 747",
+  "year": "1994"
+ },
+ "sha256-gygd/zOilJ6MhfdiptBshdNcBBxU9JbJETHyPcR8NOY=": {
+  "description": "Billboard Stunt",
+  "director": "Ikbal Bliss",
+  "seconds": 126.1,
+  "thumb": "83281dff33a2949e.webp",
+  "title": "No Place to Land",
+  "year": "1992"
+ },
+ "sha256-h5t/UeJdZ9yyaPNFenRSMj8B5aTmXdE/Gzdly2cZPiA=": {
+  "description": "Drive in movie screen static shot",
+  "director": "Doug Armknecht",
+  "seconds": 8.7,
+  "thumb": "879b7f51e25d67dc.webp",
+  "title": "Drive In",
+  "year": "2020"
+ },
+ "sha256-hG5vY0uDFgS1TIn6uZIeUQkIOISTYfIDP4/ysKYhyKo=": {
+  "description": "P-51 vs. Carrier and Zeros with era sound/music. Ends abruptly",
+  "director": "Don Cameron",
+  "seconds": 100.5,
+  "thumb": "846e6f634b831604.webp",
+  "title": "Pearl Harbor",
+  "year": "1994"
+ },
+ "sha256-hHkJioQ76CxDnHbobBzZbDKqMViPJ404avR0pr0rwD8=": {
+  "seconds": 7.3,
+  "thumb": "8479098a843be82c.webp"
+ },
+ "sha256-hWMvIdlWkNHRK4AEpbn5z7SrqVakh9wPXB+qCmEgX7c=": {
+  "seconds": 14.0,
+  "thumb": "85632f21d95690d1.webp"
+ },
+ "sha256-hXenZkRgEMb5gdG0OUjt4fheBnZedmLa14U1Afd6Hi8=": {
+  "seconds": 27.4,
+  "thumb": "8577a766446010c6.webp"
+ },
+ "sha256-hoFPtko+ndN3jt7fkzyjB0oQH9ebqkMia+FpDpcfAl8=": {
+  "description": "Dragster on freeway",
+  "director": "Michael Brunk",
+  "seconds": 158.9,
+  "thumb": "86814fb64a3e9dd3.webp",
+  "title": "Speed Kills",
+  "year": "1993"
+ },
+ "sha256-hoREL4n6dZ0ZebA89LgaVLv5j+YRxdbXGAlOgcdD4h0=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "PROMOZ",
+  "seconds": 48.1,
+  "thumb": "8684442f89fa759d.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-hsvsZa4SuVOSY5NUvyccqb4qBXOsCaw2+vnlyL9ib90=": {
+  "seconds": 30.7,
+  "thumb": "86cbec65ae12b953.webp"
+ },
+ "sha256-i0OdHeeoF0f857TQiqreL6uP533fHCx+VLr5Wv1W3LQ=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "P",
+  "seconds": 184.7,
+  "thumb": "8b439d1de7a81747.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-i66qL9F7f1k4ji2AX6u9ZzuorGRmyGd2dUCDxE9ZR04=": {
+  "description": "Clips of SIFA member films",
+  "director": "Doug Armknecht",
+  "seconds": 72.6,
+  "thumb": "8baeaa2fd17b7f59.webp",
+  "title": "SIFA Promo film",
+  "year": "1997"
+ },
+ "sha256-i7nblBDlbb/yR6MlmW4hRKzVSXxqYVBQxyxS2CbWSk0=": {
+  "seconds": 17.5,
+  "thumb": "8bb9db9410e56dbf.webp"
+ },
+ "sha256-iA17k1Bf93qv8qH5GHs7V4h0s/SBBOpkXDq6uId20fM=": {
+  "description": "USERSND missing. Mike now runs https://flhurricane.com",
+  "director": "Mike \"Newt\" Cornelius",
+  "seconds": 459.4,
+  "thumb": "880d7b93505ff77a.webp",
+  "title": "Hunting Trip Adventure",
+  "year": "1992"
+ },
+ "sha256-iAZpZprjknrwD1rjQgH0qVEwqdLLQTWOcGK/P28Ur9k=": {
+  "seconds": 6.1,
+  "thumb": "880669669ae3927a.webp"
+ },
+ "sha256-iDR5xbWldKiKdeOxbkdxSr4QhFo/WYtUrh6oq9m2P/w=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC7",
+  "seconds": 211.8,
+  "thumb": "883479c5b5a574a8.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-iDwY/andpX3Yh4cOzkgEmjV7wH83TVUeTVKA+WiHiFE=": {
+  "seconds": 7.2,
+  "thumb": "883c18fda9dda57d.webp"
+ },
+ "sha256-iE7M3FBAPlaUAqXCtb+Sr3XW1hqLTL6ZnFk+Ru5H7sw=": {
+  "description": "Documentary-style film about the massive air battle",
+  "director": "Bill Romig",
+  "part": "BOB2",
+  "seconds": 278.4,
+  "thumb": "884eccdc50403e56.webp",
+  "title": "Battle of Britain",
+  "year": "1998"
+ },
+ "sha256-iMcI333/hDOLcfe9ILf1pd9HzXNOF0xK5w6bQdQPUs8=": {
+  "seconds": 16.7,
+  "thumb": "88c708df7dff8433.webp"
+ },
+ "sha256-iPAY10EDElbBGT7cPG6+b9d1nRxgCqnGQbA1MqIlYmg=": {
+  "description": "Motorcycle escaping police",
+  "director": "Rafael Tiffany",
+  "seconds": 69.8,
+  "thumb": "88f018d741031256.webp",
+  "title": "Motor Stunt 1",
+  "year": "1993"
+ },
+ "sha256-iYa28C+Mfu/P1cLAFBi8sFqGe25/P29PPDK9bC75fko=": {
+  "seconds": 47.0,
+  "thumb": "8986b6f02f8c7eef.webp"
+ },
+ "sha256-iZ+kiquJRXnMI50an6Ddbpl4U0U5Uzng09WHi0c7bbY=": {
+  "description": "Short, with missing audio",
+  "director": "Wayne Poe",
+  "seconds": 63.5,
+  "thumb": "899fa48aab894579.webp",
+  "title": "Planet of the Apes",
+  "year": "1994"
+ },
+ "sha256-ikZVJ6VY3u7TtFUg26nekjjuE6lErmUOzQnxmhuX+PY=": {
+  "description": "Unique and funny takes on different stunts.",
+  "director": "Simon Partridge",
+  "seconds": 241.4,
+  "thumb": "8a465527a558deee.webp",
+  "title": "The Stunt: A Documentary Film",
+  "year": "1995"
+ },
+ "sha256-inoAzc2YUC2IZhWsi54Wy2CmO/oI1U9HpyLTuTUOdLI=": {
+  "seconds": 5.1,
+  "thumb": "8a7a00cdcd98502d.webp"
+ },
+ "sha256-j0RYiEapUDAc0f7wjMgsJzgkMEIJWp4lCSAsuTd+9dg=": {
+  "seconds": 12.2,
+  "thumb": "8f44588846a95030.webp"
+ },
+ "sha256-j0nNeWyJR07TtKDXOyW3AJ9Y/32Eew0ZdCGe9JaHE+I=": {
+  "seconds": 94.1,
+  "thumb": "8f49cd796c89474e.webp"
+ },
+ "sha256-jcjdYSamJg4vmvjhFf5Xg8Gq8YPZ72kyNJHP2xiSEtU=": {
+  "description": "SI built in movie",
+  "director": "Disney",
+  "seconds": 76.4,
+  "thumb": "8dc8dd6126a6260e.webp",
+  "title": "Stunt Island Intro",
+  "year": "1992"
+ },
+ "sha256-jriPAxDo4JPqSiXbF78g2YPLn56eIy7WogCnCTReb3M=": {
+  "seconds": 24.1,
+  "thumb": "8eb88f0310e8e093.webp"
+ },
+ "sha256-jxR5F6d7m6cmrkm0219Go2M+n70htelmxl/ihNOZOqA=": {
+  "description": "Bus on a rampage, single set",
+  "director": "Evan Thompson",
+  "seconds": 168.4,
+  "thumb": "8f147917a77b9ba7.webp",
+  "title": "Busman Returns",
+  "year": "1994"
+ },
+ "sha256-k+8HR/tnJajLlBJpHI1DvMsvJORkXU5wG9MonJYwT3I=": {
+  "seconds": 4.8,
+  "thumb": "93ef0747fb6725a8.webp"
+ },
+ "sha256-k3UI8jvSWlDxdaowvkgFuf8mRvRac+kAAQjkSita1mA=": {
+  "description": "3-2 Count timer with missing USERSND",
+  "director": "Unknown",
+  "seconds": 1.8,
+  "thumb": "937508f23bd25a50.webp",
+  "title": "Film Counter"
+ },
+ "sha256-kEYOYRy0iUxGwehzQswWfoJKzdoMuMbv9UNu/D6BjA0=": {
+  "seconds": 3.7,
+  "thumb": "90460e611cb4894c.webp"
+ },
+ "sha256-kIqCMz8Pi+DmI6FtbhnZ97pnrHrshkT0MjubFLxuvZg=": {
+  "description": "Preview for Ponce de Leon Project",
+  "director": "Fernando Cordoba",
+  "seconds": 73.7,
+  "thumb": "908a82333f0f8be0.webp",
+  "title": "Ponce de Leon Preview",
+  "year": "1999"
+ },
+ "sha256-kKbRFmJ1OFoUal+NMf2S+4ShkKeXGqpOefCpP9YC1Kg=": {
+  "seconds": 13.0,
+  "thumb": "90a6d1166275385a.webp"
+ },
+ "sha256-kR+y35T5RCAr2KeDZTMErPUMpAEKDKl3zgpFGCXnpkk=": {
+  "description": "Disney Demo, Planes",
+  "director": "Disney",
+  "seconds": 118.5,
+  "thumb": "911fb2df94f94420.webp",
+  "title": "Demo #2 Planes Synthesized",
+  "year": "1992"
+ },
+ "sha256-kWEZvvCyQL1nTSsgPvA4OahoAtM50JIcAwAVekMVraM=": {
+  "seconds": 6.2,
+  "thumb": "916119bef0b240bd.webp"
+ },
+ "sha256-kaai2bX65NQCSBOH6Ivv3GLjHBqhX8EBgvD2fUZFWNc=": {
+  "seconds": 5.0,
+  "thumb": "91a6a2d9b5fae4d4.webp"
+ },
+ "sha256-khHlPgnq64kCqSQ6Guss0l5Y4jchnHYIG/ZnK2dDO6s=": {
+  "description": "Star Wars parody with trucks and cows",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "TWPREV",
+  "seconds": 33.5,
+  "thumb": "9211e53e09eaeb89.webp",
+  "title": "Truck Wars",
+  "year": "1997"
+ },
+ "sha256-kj4TumQe655h4fS2c8OyaByYOjwlh52FQdGDpPj9KnQ=": {
+  "description": "Hawk blows stuff up",
+  "director": "Bryce Penberthy",
+  "seconds": 108.0,
+  "thumb": "923e13ba641eeb9e.webp",
+  "title": "Hawk Destroys Football Field",
+  "year": "1993"
+ },
+ "sha256-knphbDz0P/DJJSJi+Y03wCGO9v9oUQhoKnD6+3xskh8=": {
+  "description": "F/A-18 Canyon flight, multiple angles",
+  "director": "Marc Sipe",
+  "seconds": 45.2,
+  "thumb": "927a616c3cf43ff0.webp",
+  "title": "F18A Canyon Flying",
+  "year": "1992"
+ },
+ "sha256-l15wKPcELU9nYfeIAppXvcaKwqCEzQ57jCkcfcxAncQ=": {
+  "seconds": 101.3,
+  "thumb": "975e7028f7042d4f.webp"
+ },
+ "sha256-lOp7CyWV0H+KOgYA3+dqnX72a4d6fTuLcKxWmt5AKJY=": {
+  "description": "Stuntzilla awakens and goes on a rampage",
+  "director": "Ray Montes",
+  "part": "SZ1",
+  "seconds": 226.5,
+  "thumb": "94ea7b0b2595d07f.webp",
+  "title": "StuntZilla",
+  "year": "1999"
+ },
+ "sha256-lc26G5yh9nlNOgPMk2qE82VkwDDVyA/jkC1BKXxdqD4=": {
+  "description": "Usersnd1.smp",
+  "director": "Christian Zane",
+  "seconds": 488.0,
+  "thumb": "95cdba1b9ca1f679.webp",
+  "title": "Mickey's Return",
+  "year": "1993"
+ },
+ "sha256-ljunwQGPFBHD60JmETl9KTNCdAE5EXwJDAtyl6iiLPw=": {
+  "description": "SI built in movie",
+  "director": "Disney",
+  "seconds": 24.8,
+  "thumb": "963ba7c1018f1411.webp",
+  "title": "Planes Film",
+  "year": "1992"
+ },
+ "sha256-lnV6LALJLT1LMrNwMPla7QqK+8n0XuNqvmh+hnkRLFk=": {
+  "description": "Cops vs. motorcycle, nice sets and vehicle movements",
+  "director": "John Dooley",
+  "seconds": 163.1,
+  "thumb": "96757a2c02c92d3d.webp",
+  "title": "Rumble Cop",
+  "year": "1995"
+ },
+ "sha256-lpZqVOkQLQK+F0O2EEQzI1nuQNiczNME9m1iJdRbn9k=": {
+  "seconds": 5.3,
+  "thumb": "96966a54e9102d02.webp"
+ },
+ "sha256-lpz6huJ+hMut3TCU+3CtfrNmRgmfKdT3+jbrlX47pvM=": {
+  "description": "Cessna gas pump",
+  "director": "James Slayton",
+  "seconds": 173.7,
+  "thumb": "969cfa86e27e84cb.webp",
+  "title": "Adventures of Frank and Scott"
+ },
+ "sha256-lueibp+60SmzffRqm1jiA7lko2XlcsA6j0IZMz/9et8=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "ROMROD",
+  "seconds": 214.5,
+  "thumb": "96e7a26e9fbad129.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-m/vAY+bRgMwumNCz+uYu/44W8LZP4FmZgC21WfNaOsQ=": {
+  "description": "Goes with SIUPDATE",
+  "director": "Disney SYSOP",
+  "seconds": 52.0,
+  "thumb": "9bfbc063e6d180cc.webp",
+  "title": "Remote Control Flying",
+  "year": "1994"
+ },
+ "sha256-m0ThobNdlg4CY2Mvn5TLJsPfi2m5gYcDGc6hdWhk4ew=": {
+  "seconds": 22.5,
+  "thumb": "9b44e1a1b35d960e.webp"
+ },
+ "sha256-m2B+vHkA/n6PUbs8by7j9x6jhTYs3WyvKZUbX61q8Y0=": {
+  "seconds": 14.5,
+  "thumb": "9b607ebc7900fe7e.webp"
+ },
+ "sha256-m9Fi3rYX/PwYxbieIG499/cw3bJt1uQHOpW8KN6611M=": {
+  "description": "WW2 Nic Nac Newsreel",
+  "director": "Unknown",
+  "seconds": 46.2,
+  "thumb": "9bd162deb617fcfc.webp",
+  "title": "World at War"
+ },
+ "sha256-m9JxLB+IRXaWUXntbJ7gOvNqmDm1/wwhBZXMRgC6Bg0=": {
+  "seconds": 4.5,
+  "thumb": "9bd2712c1f884576.webp"
+ },
+ "sha256-mE8Jh8SB1Nsy2P+YSI09MDPBDz+oqfgSj5abdezBqYE=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "L",
+  "seconds": 401.9,
+  "thumb": "984f0987c481d4db.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-mFWDXAjKM5xjoXBEvEqCp/00sdnaS5dzYCuVxK4Udx4=": {
+  "description": "Mirage vs. balloon",
+  "director": "Brad Elliott",
+  "seconds": 29.4,
+  "thumb": "9855835c08ca339c.webp",
+  "title": "Fly Through",
+  "year": "1992"
+ },
+ "sha256-mMZXYt2wItKasTN4U9PFQ88OuKKrXFVBewHKTG7INko=": {
+  "seconds": 16.7,
+  "thumb": "98c65762ddb022d2.webp"
+ },
+ "sha256-mMrG190tp/RzOGQArPs35nPkrP45khhfFar4ibXIQcA=": {
+  "description": "Missile into outhouse",
+  "director": "David Chrismas",
+  "seconds": 80.4,
+  "thumb": "98cac6d7dd2da7f4.webp",
+  "title": "The Missile Accident",
+  "year": "1993"
+ },
+ "sha256-mOf6W/TgiBPS850nPeaqWZTPa4qJ+UXSJ8jXlLvoMGg=": {
+  "seconds": 14.7,
+  "thumb": "98e7fa5bf4e08813.webp"
+ },
+ "sha256-mmgY4sLae9WByQrCFwTnK9+FYsbsnfrUyU+bmYVDgI4=": {
+  "description": "Very slow pacing",
+  "director": "Ikbal Bliss",
+  "seconds": 682.1,
+  "thumb": "9a6818e2c2da7bd5.webp",
+  "title": "Electro Man",
+  "year": "1993"
+ },
+ "sha256-mo69mHLXUCZw6rkWu34SrG/4zist1FKExAGRksWBb+I=": {
+  "description": "Terrorism, preview only",
+  "director": "Barry Johnson",
+  "seconds": 238.3,
+  "thumb": "9a8ebd9872d75026.webp",
+  "title": "Liberty",
+  "year": "1993"
+ },
+ "sha256-mo7oa/LCvk2O8EEFJCh3DdqvqZPiwYkVcw1RCMKSTMg=": {
+  "seconds": 50.4,
+  "thumb": "9a8ee86bf2c2be4d.webp"
+ },
+ "sha256-mqwm4GQEhYx3pndAprGPAF8N5kb0Cdoq3jg2N1uEnYM=": {
+  "description": "Corsair vs. 747 stunt",
+  "director": "Dave Goodwin",
+  "seconds": 64.7,
+  "thumb": "9aac26e06404858c.webp",
+  "title": "The Last Warbird",
+  "year": "1992"
+ },
+ "sha256-mrse6GPqKKg39sIHcUAcv25LTYoDYQhZCiBB1k6t4jw=": {
+  "description": "Aqueduct scene",
+  "director": "Eric Floehr",
+  "seconds": 38.6,
+  "thumb": "9abb1ee863ea28a8.webp",
+  "title": "Ripoff of Terminator 2",
+  "year": "1992"
+ },
+ "sha256-mt9dIqOPHpguH0q5N8TKUGuFnGoI97j3kp8WM8ko838=": {
+  "description": "Aliens attack on Labor Day",
+  "director": "Josh Horowitz",
+  "part": "LD2-FNL",
+  "seconds": 723.0,
+  "thumb": "9adf5d22a38f1e98.webp",
+  "title": "Labor Day",
+  "year": "1996"
+ },
+ "sha256-myQpfR3M3Ts18sgJd0F/8Naf43syzaCskRmgis7jX7M=": {
+  "seconds": 18.4,
+  "thumb": "9b24297d1dccdd3b.webp"
+ },
+ "sha256-mytIGPbBnVUyj/BIT7YgMFmkrs4GbYq3Fq6McxZ1RaQ=": {
+  "seconds": 4.9,
+  "thumb": "9b2b4818f6c19d55.webp"
+ },
+ "sha256-n2dyHkSJXIKwmrCWMCGFqcjVYI6f/78kBpNmmUNC7GI=": {
+  "description": "Comedic masterpiece where aliens attack earth, again",
+  "director": "Gavin Wigg",
+  "part": "ID5",
+  "seconds": 834.0,
+  "thumb": "9f67721e44895c82.webp",
+  "title": "The Day After Independence Day",
+  "year": "1997"
+ },
+ "sha256-n4LW42dcgy4qMb8kv86YxeNoopa++nLrpEdKZU5UfUo=": {
+  "seconds": 34.5,
+  "thumb": "9f82d6e3675c832e.webp"
+ },
+ "sha256-n7AZ+0nLlJ28RuPKxXKUp8mo78RW9f+YzmcY0Z/9orU=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC9",
+  "seconds": 176.8,
+  "thumb": "9fb019fb49cb949d.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-n7ZpO80jwSUJ9DOHRHXt+yqUQ/yX6GyBbXfQiYkxGII=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "TYLER",
+  "seconds": 162.9,
+  "thumb": "9fb6693bcd23c125.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-nMZu2UBm+WTeaNi6WIp4KvMovhTTJueaQxzpmZhgg4Y=": {
+  "seconds": 3.2,
+  "thumb": "9cc66ed94066f964.webp"
+ },
+ "sha256-nNUAgrTbJMvel/WmLpEMdrXnWafoTPmYXjbcWpHxFsc=": {
+  "seconds": 12.2,
+  "thumb": "9cd50082b4db24cb.webp"
+ },
+ "sha256-naOCYljaL0twvhEjs3n47qZuJ5kNeUYydmTwjx0DFRY=": {
+  "description": "Nuclear attacks on the U.S. come from within",
+  "director": "Meatbomb",
+  "part": "AC",
+  "seconds": 307.7,
+  "thumb": "9da3826258da2f4b.webp",
+  "title": "The American Crisis",
+  "year": "1998"
+ },
+ "sha256-ncD04J8ifBL3ZdA1KtVhEM7quw013cOSApJNnzJX35c=": {
+  "seconds": 1.8,
+  "thumb": "9dc0f4e09f227c12.webp"
+ },
+ "sha256-ncyY5t2DG7fthWqRWfIIiHCpewtmxkzfnuZfrBPwwSo=": {
+  "seconds": 23.1,
+  "thumb": "9dcc98e6dd831bb7.webp"
+ },
+ "sha256-nhJNoKjilHK+N+AXXf+cImhHHhQ5Y43b3pRCqDnbGT8=": {
+  "description": "Car chases",
+  "director": "Matthew Muhl",
+  "seconds": 241.5,
+  "thumb": "9e124da0a8e29472.webp",
+  "title": "The Common Ground",
+  "year": "1999"
+ },
+ "sha256-nim7I+2BkyXV2IyXE1lcaZUThkk3AE+evIf0kdPvc7w=": {
+  "seconds": 1.3,
+  "thumb": "9e29bb23ed819325.webp"
+ },
+ "sha256-njZnwsfnwaBwvRq3hOPEUDZa0W1ofrr3XpSNrNxnxzE=": {
+  "description": "Previews for Andrew's films",
+  "director": "Andrew Morganroth",
+  "seconds": 94.9,
+  "thumb": "9e3667c2c7e7c1a0.webp",
+  "title": "Morganroth Films",
+  "year": "2000"
+ },
+ "sha256-nkyfIInz9D+x0rt2p321TEwvaUItYPvOAI7MzZ04K+Y=": {
+  "description": "Contains preview for Blacksheep",
+  "director": "Michael W Bay",
+  "seconds": 588.4,
+  "thumb": "9e4c9f2089f3f43f.webp",
+  "title": "The Mission",
+  "year": "1994"
+ },
+ "sha256-nmc6OmUtgcgHMB8dDfYza/pWw0Ojr060seWIsg13dhk=": {
+  "description": "Pterodactyl vs. Man vs. Ship",
+  "director": "Damon Willems",
+  "seconds": 136.8,
+  "thumb": "9e673a3a652d81c8.webp",
+  "title": "Revenge of the Pterodactyl",
+  "year": "1992"
+ },
+ "sha256-nryv6T3YB/tRll6hsv5hBnAzuQq9bEa989JpJgEBCbw=": {
+  "seconds": 8.0,
+  "thumb": "9ebcafe93dd807fb.webp"
+ },
+ "sha256-nvOawEqGhTDHRdTsglQ72ZH7XkoJAzUDjvz/4UNhwWg=": {
+  "description": "Aliens get revenge, ends abruptly",
+  "director": "Tyler Boyd",
+  "seconds": 273.4,
+  "thumb": "9ef39ac04a868530.webp",
+  "title": "Revenge",
+  "year": "1999"
+ },
+ "sha256-o+ODL1p9F0k8TAN3vmo1XW/Gz4hmXRs+mDh1fI3WT6E=": {
+  "description": "Wing walker on Pitts Special",
+  "director": "Terry Day",
+  "seconds": 57.7,
+  "thumb": "a3e3832f5a7d1749.webp",
+  "title": "The Wingwalker",
+  "year": "1993"
+ },
+ "sha256-o/gCY+72oS7j8WCiIKc27q0DeG+rFo/knNssDW1z62k=": {
+  "description": "Response to an alien invasion",
+  "director": "Andrew Morganroth",
+  "part": "INTRUD2",
+  "seconds": 347.1,
+  "thumb": "a3f80263eef6a12e.webp",
+  "title": "Intruder",
+  "year": "1999"
+ },
+ "sha256-o8j9eie6XC07T431ZWvTjoAPolyB75UZ4MpRzu3Raj8=": {
+  "seconds": 9.4,
+  "thumb": "a3c8fd7a27ba5c2d.webp"
+ },
+ "sha256-oa2HheP4rTb37+M7h1qctUadbHCjTv/D9jww3ZjAGRs=": {
+  "seconds": 6.7,
+  "thumb": "a1ad8785e3f8ad36.webp"
+ },
+ "sha256-ogRR3LSf06K04hQ9WzU3cSIi4vQlmjfIfxUjGyKybAs=": {
+  "description": "SAM vs. F-15",
+  "director": "Steve Brundler",
+  "seconds": 140.0,
+  "thumb": "a20451dcb49fd3a2.webp",
+  "title": "F-15 Eagle",
+  "year": "1992"
+ },
+ "sha256-omYQrunw81XQXFMLHddf9zFfYwLqFSzas/lCtqLZ/jA=": {
+  "description": "Great preview for the film",
+  "director": "Matthew Muhl",
+  "seconds": 67.4,
+  "thumb": "a26610aee9f0f355.webp",
+  "title": "The Common Ground Preview",
+  "year": "1999"
+ },
+ "sha256-oodAzZS0I4lRgyGJtY8vsLGPTKvR7zGvdSG5aq7ftTo=": {
+  "seconds": 5.7,
+  "thumb": "a28740cd94b42389.webp"
+ },
+ "sha256-orJ58lky02jFdAxFIn1uNT15CZyVzlt0KmNXVcNeXSc=": {
+  "description": "Terrorists modify a Pitts Special to attack the U.S.",
+  "director": "Doug Armknecht",
+  "part": "PITJET3A",
+  "seconds": 149.7,
+  "thumb": "a2b279f25932d368.webp",
+  "title": "PittJet",
+  "year": "1998"
+ },
+ "sha256-ozgqdEweRfIAfnf5xKCozRcGYZ3mhzwdZyJAq2HcdfE=": {
+  "seconds": 31.0,
+  "thumb": "a3382a744c1e45f2.webp"
+ },
+ "sha256-p2HJRb674vWevD3MCWgUe2tC9PpeUgpoofcVCrBwH88=": {
+  "seconds": 10.8,
+  "thumb": "a761c945bebbe2f5.webp"
+ },
+ "sha256-p5vr2/JigVYwosQ9Xid2DIUbTxc1/q4xgPRqbHtufWo=": {
+  "description": "MIG-29 vs. F-15",
+  "director": "Jimbo Barber",
+  "seconds": 174.5,
+  "thumb": "a79bebdbf2628156.webp",
+  "title": "Top Gun",
+  "year": "1993"
+ },
+ "sha256-pAApc4/BNxgYi44GWn9SgYIRmJkgP5eB5SBnAuSwILk=": {
+  "seconds": 6.7,
+  "thumb": "a40029738fc13718.webp"
+ },
+ "sha256-pBjOVKwJiE1h/hGPS091vdzbs4PEwPrRjw2PgKAh32g=": {
+  "description": "Giant ants, lots of custom props",
+  "director": "Larry Faubert",
+  "seconds": 631.8,
+  "thumb": "a418ce54ac09884d.webp",
+  "title": "THEM",
+  "year": "1997"
+ },
+ "sha256-pIiy4OC/KJwooeNWMc19Vu8UWS0rHiJcExNf3f2kfKM=": {
+  "description": "Sopwith Camel vs. Zeppelin",
+  "director": "Gene Davis",
+  "seconds": 154.6,
+  "thumb": "a488b2e0e0bf289c.webp",
+  "title": "WW1: The Zeppelin Attack",
+  "year": "1992"
+ },
+ "sha256-pOn9JrGjkcaUkl+Qh57vSTxpnqhnpMLpDQw8ToHmRjI=": {
+  "seconds": 12.4,
+  "thumb": "a4e9fd26b1a391c6.webp"
+ },
+ "sha256-pgKCEGtvnFnjUJxqu6dmvO/BW/MHMDfppz5VmcIgihg=": {
+  "seconds": 7.1,
+  "thumb": "a60282106b6f9c59.webp"
+ },
+ "sha256-pjam2KtF1HWAbVrrDCLU6w/YvUMwS6m6oFfMulpMTxw=": {
+  "description": "Star Wars parody with trucks and cows",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "TW1-4",
+  "seconds": 615.2,
+  "thumb": "a636a6d8ab45d475.webp",
+  "title": "Truck Wars",
+  "year": "1997"
+ },
+ "sha256-plxyBPNKbg+GTv4XuLcZ225Azl16Q16z22rUoK0EQao=": {
+  "description": "Collage Credits",
+  "director": "SIFA Members",
+  "seconds": 65.5,
+  "thumb": "a65c7204f34a6e0f.webp",
+  "title": "SIFA Collage #2 Credits",
+  "year": "1997"
+ },
+ "sha256-pq3HxUImRa+JEe2YiFBUelQnE2CmM7xJpYObxSGUgRA=": {
+  "description": "Barnstorming stunt",
+  "director": "Disney",
+  "seconds": 23.3,
+  "thumb": "a6adc7c5422645af.webp",
+  "title": "Barnstorm",
+  "year": "1992"
+ },
+ "sha256-prMw/tsOVCBwShb+JmzAR/WuAr196I/hvCDv60jMlho=": {
+  "seconds": 26.4,
+  "thumb": "a6b330fedb0e5420.webp"
+ },
+ "sha256-ptCqZzsCyVklzgP4EtihwdeluOK0hQwVC3j4v4hrvgY=": {
+  "description": "US vs. Russia 1 day war, USERSND missing",
+  "director": "Kurt Frymire",
+  "seconds": 348.8,
+  "thumb": "a6d0aa673b02c959.webp",
+  "title": "War",
+  "year": "1992"
+ },
+ "sha256-pu3ciuzhgkcdK7jCoRsarkgsqRY1Wf+MGwmKLxqg0Ls=": {
+  "description": "Power plant ad",
+  "director": "Mic Healey",
+  "seconds": 85.4,
+  "thumb": "a6eddc8aece18247.webp",
+  "title": "Zeaex Power and Light",
+  "year": "2000"
+ },
+ "sha256-pvKTBtbYiGmt+u71zUc+8Km6oMw8ZYiEEDqAs7wK2Q4=": {
+  "description": "The brain of J.I. Hound returns to dominate the world",
+  "director": "SIFA Members",
+  "part": "COL3-2",
+  "seconds": 416.5,
+  "thumb": "a6f29306d6d88869.webp",
+  "title": "SIFA Collage #3",
+  "year": "1998"
+ },
+ "sha256-pxGWGfjSbCxRPV8zCgrxQmIOQfSyl+5n/6VemV0Zhv0=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "T",
+  "seconds": 217.7,
+  "thumb": "a7119619f8d26c2c.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-pzhq1YkuAFJAuGy5yqJ5qEdvxtij7AdiUTRro+5hhgc=": {
+  "description": "Star Wars parody with trucks and cows",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "TW1-3",
+  "seconds": 454.8,
+  "thumb": "a7386ad5892e0052.webp",
+  "title": "Truck Wars",
+  "year": "1997"
+ },
+ "sha256-q2DwNRLcEdoajEGMTpY5X2ACCAEKY7nGaUoM57r+aFc=": {
+  "seconds": 3.6,
+  "thumb": "ab60f03512dc11da.webp"
+ },
+ "sha256-q3KtdzrRKUlRsEJXV7rspNF2y7uOqNDY3atxB7GH5dM=": {
+  "seconds": 5.1,
+  "thumb": "ab72ad773ad12949.webp"
+ },
+ "sha256-q5BSmTyNdBScUKx2yEScDdhCe/QyMm09+N0vweTskZk=": {
+  "description": "Collage film in reverse order! EGALLOC.bat runs forward, REVERSE.BAT in reverse",
+  "director": "SIFA Members",
+  "part": "EGALLOC8",
+  "seconds": 244.2,
+  "thumb": "ab9052993c8d7414.webp",
+  "title": "Reverse Collage",
+  "year": "2001"
+ },
+ "sha256-q5g+N/bYi3glkf613ULB/GcBkJDB62sKVwOJJpaAoRE=": {
+  "description": "Back to the Future scene",
+  "director": "Wayne Poe",
+  "seconds": 74.4,
+  "thumb": "ab983e37f6d88b78.webp",
+  "title": "DeLorean Test",
+  "year": "1994"
+ },
+ "sha256-qCIYc8s0F2Sh05fjUXBshrvUCpZaihIReeyI0/64KRM=": {
+  "description": "Carrier landing with good camera angles",
+  "director": "Adam Soloway",
+  "seconds": 29.0,
+  "thumb": "a8221873cb341764.webp",
+  "title": "F-18 Hornet Carrier Landing",
+  "year": "1993"
+ },
+ "sha256-qG0fGQZnuzzXabnRlDFhAcL6CRYDMJzvvZrc8BmPxGc=": {
+  "seconds": 14.6,
+  "thumb": "a86d1f190667bb3c.webp"
+ },
+ "sha256-qHxq4TSHoXqp8XuVNP2S9Yo7Idv+32yUho0G1hR8JcI=": {
+  "seconds": 11.6,
+  "thumb": "a87c6ae13487a17a.webp"
+ },
+ "sha256-qYGqg2EDs7cuzpoJJXHf4L0b0jUbnU+wOpvBjf9svlE=": {
+  "seconds": 10.6,
+  "thumb": "a981aa836103b3b7.webp"
+ },
+ "sha256-qcsvjhz7t4LllS1SCtH/VpRNCLTIGXz9nFnT8zPEnSM=": {
+  "description": "747 Takeoff, crashes on landing",
+  "director": "Bill Lock",
+  "seconds": 236.4,
+  "thumb": "a9cb2f8e1cfbb782.webp",
+  "title": "747",
+  "year": "1993"
+ },
+ "sha256-qeV/rDxkWygsTtJBptsaFWy/5WhJ43ydNSvdEK4P+0s=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "TODD",
+  "seconds": 131.6,
+  "thumb": "a9e57fac3c645b28.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-qgAD2IR37wWt5CCxu0R3NI14lEzOdQF/t7i7L43I0Us=": {
+  "description": "New Santa and reindeer props over snowy landscape",
+  "director": "Larry Faubert",
+  "seconds": 86.1,
+  "thumb": "aa0003d88477ef05.webp",
+  "title": "Merry Christmas SIFA",
+  "year": "1997"
+ },
+ "sha256-qhl1o9PyzekCeRu75OWvcwC09dlDRXfg1bn22KtEkPk=": {
+  "description": "Jenny vs. Jenny, with missile",
+  "director": "Rafael Tiffany",
+  "seconds": 71.1,
+  "thumb": "aa1975a3d3f2cde9.webp",
+  "title": "Balance",
+  "year": "1993"
+ },
+ "sha256-qoUMtVoAeyVUSuciLL4umMRlnqNzTq68LsDT6EoVXB0=": {
+  "seconds": 16.4,
+  "thumb": "aa850cb55a007b25.webp"
+ },
+ "sha256-qqgQPoT8xm7YA3b2vih+SnKlqRWIsl+dy1w21X1awN8=": {
+  "description": "P-51 vs. Horses",
+  "director": "The Twisted Minds of Youth",
+  "seconds": 66.8,
+  "thumb": "aaa8103e84fcc66e.webp",
+  "title": "Horsing Around",
+  "year": "1993"
+ },
+ "sha256-qtfFKGDsMc7XyPDFjwByr+AGtbb8qfJpzQR3z1fJh04=": {
+  "description": "Christmas greetings, Griswold scene, Nativity scene",
+  "director": "Doug Armknecht",
+  "seconds": 180.0,
+  "thumb": "aad7c52860ec31ce.webp",
+  "title": "Stunt Island Christmas Special",
+  "year": "2025"
+ },
+ "sha256-qxqk6BJNzsMBYQAfVEdkSz+oKi0Z88bqeUotpEI4oJM=": {
+  "seconds": 12.3,
+  "thumb": "ab1aa4e8124dcec3.webp"
+ },
+ "sha256-r0DV6Ytk5WAS4Lwy2F/+h8LClMzkA7vX5vXJhxDwzuY=": {
+  "description": "Mockumentary-style film about the third part of the Labor Day trilogy",
+  "director": "Josh Horowitz",
+  "part": "FLAGDAY2",
+  "seconds": 606.0,
+  "thumb": "af40d5e98b64e560.webp",
+  "title": "Flag Day",
+  "year": "1999"
+ },
+ "sha256-rGkEmuQbf9v0/mrNqjLYFvf2YIlP+1lerCmnNxBTC1U=": {
+  "seconds": 8.9,
+  "thumb": "ac69049ae41b7fdb.webp"
+ },
+ "sha256-rMLbx6zni1yOmdWiOnhohOWRagYaVCjF8qhd23sIDgQ=": {
+  "description": "Fighting with custom sounds/voices",
+  "director": "Darren Owen",
+  "seconds": 123.7,
+  "thumb": "acc2dbc7ace78b5c.webp",
+  "title": "A Silly Martial Arts Film",
+  "year": "1998"
+ },
+ "sha256-rMkfkwYBPzlBQEzoXSSLHR88rmKx1NCXiL2IWBfGEU4=": {
+  "description": "Cow goes after bank robber",
+  "director": "Darren Owen",
+  "seconds": 641.0,
+  "thumb": "acc91f9306013f39.webp",
+  "title": "Spidercow",
+  "year": "1995"
+ },
+ "sha256-rNhUAvnHUuFnTQXPWnaFh5mgvO43Ll23K53YEcMqVow=": {
+  "description": "Airshow with different camera angles",
+  "director": "Brian & Melissa Lawler",
+  "seconds": 138.2,
+  "thumb": "acd85402f9c752e1.webp",
+  "title": "Silver Angels",
+  "year": "1992"
+ },
+ "sha256-rSrc5MVexAKBYmrx1eFEWvQ5RfuKAlirAt7NTbvftBY=": {
+  "description": "A newcomer to the land of Boz must use math to defeat the enemy",
+  "director": "Rory and Ryan Johnston",
+  "part": "END3",
+  "seconds": 638.7,
+  "thumb": "ad2adce4c55ec402.webp",
+  "title": "The Mediocre Fascist Dictator of Boz",
+  "year": "1995"
+ },
+ "sha256-rTk1WBxk2yZkpvoFgMsQpKr1F77oZ0LJabmddoKlWNU=": {
+  "description": "Voice acting, not much visually",
+  "director": "Tyler Boyd",
+  "seconds": 26.4,
+  "thumb": "ad3935581c64db26.webp",
+  "title": "Cyberplace Trailer",
+  "year": "1999"
+ },
+ "sha256-remVljRWSodnDja71+lAjePQ8M0zkCaYjs0uSnWzPlI=": {
+  "description": "Disney Demo, Movie (Part 2)",
+  "director": "Disney",
+  "seconds": 112.7,
+  "thumb": "ade9959634564a87.webp",
+  "title": "Demo #3 Movie B",
+  "year": "1992"
+ },
+ "sha256-rq3Z664ijEW3LOpbwUcnhOGb2iHD1mea+/B0cVptsT0=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "A",
+  "seconds": 201.3,
+  "thumb": "aeadd9ebae228c45.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-ruW1mnMk1WtFYNhk6jWjQcrsqDXNHNYxhWEPsMjD7vo=": {
+  "description": "Airliners collide on landing",
+  "director": "James Slayton",
+  "seconds": 50.4,
+  "thumb": "aee5b59a7324d56b.webp",
+  "title": "Collision"
+ },
+ "sha256-s3aDtRooBxaSqMzSoLglxugaIw5bXZOSORX4lUUKGnQ=": {
+  "seconds": 6.3,
+  "thumb": "b37683b51a280716.webp"
+ },
+ "sha256-s73hz8+L4/X53EPJTeM/+TpoZFWwsq6kbIxVYTDbHSM=": {
+  "seconds": 10.0,
+  "thumb": "b3bde1cfcf8be3f5.webp"
+ },
+ "sha256-sCaBlbt9DgqDiwUFRGBVskveJUK+ZkBBPWyE8f3d66o=": {
+  "description": "Never released, but claimed it was coming out in 1994. Also Peter Pan preview and Toxo Zombies preview",
+  "director": "David Plesic",
+  "seconds": 238.6,
+  "thumb": "b0268195bb7d0e0a.webp",
+  "title": "Jurassic Park Preview",
+  "year": "1993"
+ },
+ "sha256-sCgnsSbO4JlviB8bFPzoEK8XmAgg8gUi7Gi7bZk8KIk=": {
+  "description": "Truck goes on rampage",
+  "director": "Glenn Highcove",
+  "seconds": 237.8,
+  "thumb": "b02827b126cee099.webp",
+  "title": "Renegade Truck",
+  "year": "1993"
+ },
+ "sha256-sCwtbS8yoaDem6qNoFBckk77OMx7VzGzBZwcER2Axio=": {
+  "description": "Drag race crash",
+  "director": "Doug Armknecht",
+  "seconds": 22.1,
+  "thumb": "b02c2d6d2f32a1a0.webp",
+  "title": "Dusk Drag Race",
+  "year": "1995"
+ },
+ "sha256-sIiB9YDdtMPYZKsK48ZWpkUkfpJ1d2kUnJMI5pO6Vyg=": {
+  "seconds": 13.2,
+  "thumb": "b08881f580ddb4c3.webp"
+ },
+ "sha256-sKBy0Kz5KVrmaMGyHvZt5miKJgtpIs0LQHtV6LAHnt4=": {
+  "description": "Entertaining car race, part 1",
+  "director": "Ed Sunder and Damon Crumley",
+  "title": "Racer X vs the Mammoth Car",
+  "year": "1996"
+ },
+ "sha256-sLm4YQ9/h6IvkzoVhXRfq72wWL1GveEfUBgw3M89EXk=": {
+  "seconds": 6.1,
+  "thumb": "b0b9b8610f7f87a2.webp"
+ },
+ "sha256-sOdqP47rq5J8J4f2u+usintZJTP0F+Zz8wE03UoJ1fE=": {
+  "seconds": 44.4,
+  "thumb": "b0e76a3f8eebab92.webp"
+ },
+ "sha256-sP320kSMYDs6ULdE17tMIpOZiPe7bjttzw0/7g1FCas=": {
+  "description": "Pitts flight, dialogue",
+  "director": "Bob Dence",
+  "seconds": 412.9,
+  "thumb": "b0fdf6d2448c603b.webp",
+  "title": "The Further Adventures of Dinghead & Dollface",
+  "year": "1993"
+ },
+ "sha256-sPJv1Lg26Gr3JUIw96vTUsjb4VMIce8yEKuBJfYFTdo=": {
+  "seconds": 10.9,
+  "thumb": "b0f26fd4b836e86a.webp"
+ },
+ "sha256-sQLWv0xw9s7ufxLKT2rpF3udYqolYxLee2tu/O2Fal4=": {
+  "description": "Aliens use our own trees against us on Arbor Day",
+  "director": "Josh Horowitz",
+  "part": "ARBOR1",
+  "seconds": 303.0,
+  "thumb": "b102d6bf4c70f6ce.webp",
+  "title": "Arbor Day",
+  "year": "1998"
+ },
+ "sha256-sllTE2UHN9vtLbMqjKaPzf6qF72OR/7RniUjFlPUSQU=": {
+  "seconds": 94.9,
+  "thumb": "b2595313650737db.webp"
+ },
+ "sha256-swVTFUS37zkyJ/1E+XzYaAcsGODioyQPw4SHg2ydV74=": {
+  "seconds": 10.3,
+  "thumb": "b305531544b7ef39.webp"
+ },
+ "sha256-t7GNzwTxPdvbNHbgOzhLqADvpinpTzRH/TQoCe0D6is=": {
+  "description": "UFO vs. F-15, one take",
+  "director": "Greg McLeod",
+  "seconds": 294.3,
+  "thumb": "b7b18dcf04f13ddb.webp",
+  "title": "Escape from Death",
+  "year": "1992"
+ },
+ "sha256-tC9xc272hPTd3uer7H0q8naK9KSrmUIw5AWl5nu/n3A=": {
+  "seconds": 14.3,
+  "thumb": "b42f71736ef684f4.webp"
+ },
+ "sha256-tPFyX3I5vCo/hhdylnt6K8HGsnCSJlVspMq5EiL62CI=": {
+  "description": "Trailer 2 for Intruder",
+  "director": "Andrew Morganroth",
+  "seconds": 34.8,
+  "thumb": "b4f1725f7239bc2a.webp",
+  "title": "Intruder Preview",
+  "year": "1999"
+ },
+ "sha256-tWyJP2t53BTuL13r8liYu3wKKT258nOMlrrR4jGNVdk=": {
+  "seconds": 8.2,
+  "thumb": "b56c893f6b79dc14.webp"
+ },
+ "sha256-tiCW9s2//8C7xRqyFXY2oy79pr6U7PoKm4xCdigJjMc=": {
+  "seconds": 25.2,
+  "thumb": "b62096f6cdbfffc0.webp"
+ },
+ "sha256-tonqPEHMrf8iolEnXBuG8rdmjxzeYm4JPtsgTAl3jFI=": {
+  "seconds": 221.0,
+  "thumb": "b689ea3c41ccadff.webp"
+ },
+ "sha256-u7t5EQ/C0KR397fvL3huR/8Q3gAdjPY6O3cdG6qY+Os=": {
+  "description": "Bombing, F-16 vs A-10",
+  "director": "Billy Benson",
+  "seconds": 538.8,
+  "thumb": "bbbb79110fc2d0a4.webp",
+  "title": "Jeff vs. Billy, Evil against Good",
+  "year": "1993"
+ },
+ "sha256-uOgFpVQxK3tTWCRZllhDqZzvUQ4tNTU4Zcc02Y2yBRM=": {
+  "seconds": 2.6,
+  "thumb": "b8e805a554312b7b.webp"
+ },
+ "sha256-uXFySVkPkQ0Slk4XgjGiHvHtIxUSd0kh2v3d8s0uuN8=": {
+  "description": "Music samples from Desperate Measures",
+  "director": "Steve Adamson",
+  "seconds": 136.0,
+  "thumb": "b9717249590f910d.webp",
+  "title": "Extreme Speed promo",
+  "year": "1998"
+ },
+ "sha256-uY9itNZAFMM4chL08UVwG6oI3wi6E126AlX2bGY/Hmk=": {
+  "description": "Dad stunts: Fly under the bridges",
+  "director": "Thomas R.S. Savage",
+  "seconds": 57.9,
+  "thumb": "b98f62b4d64014c3.webp",
+  "title": "Under the Bridge",
+  "year": "2002"
+ },
+ "sha256-uhnQHgaERCQ08SmdiJkB7AndQfmGJj7PDF+UZdMOt04=": {
+  "description": "Documentary-style film about the massive air battle",
+  "director": "Bill Romig",
+  "part": "BOB1",
+  "seconds": 464.7,
+  "thumb": "ba19d01e06844424.webp",
+  "title": "Battle of Britain",
+  "year": "1998"
+ },
+ "sha256-ux/GzhpZ6m8ys7mNjvIzVbJMb9go9PMagsm/kwM0kx4=": {
+  "seconds": 69.9,
+  "thumb": "bb1fc6ce1a59ea6f.webp"
+ },
+ "sha256-v3sUcGWq+Agaa1iGYb5etwECZZ0bFss7UIvZsjUg0No=": {
+  "seconds": 5.4,
+  "thumb": "bf7b147065aaf808.webp"
+ },
+ "sha256-v5GR6zZuCB/Ov4QZY5Snxwz4sevWHWDpOfFCuyOmjNo=": {
+  "seconds": 9.1,
+  "thumb": "bf9191eb366e081f.webp"
+ },
+ "sha256-v7UvHISN5h57kW5Ps3ScRykyhPerHR8XBhQ30chOXmM=": {
+  "seconds": 12.8,
+  "thumb": "bfb52f1c848de61e.webp"
+ },
+ "sha256-vCLk5wuAHTrdDXdRGM7YSraFA+htJChciXsjZuor0wo=": {
+  "description": "Attempt at a weekly series",
+  "director": "Bob Allaire",
+  "seconds": 105.5,
+  "thumb": "bc22e4e70b801d3a.webp",
+  "title": "Bob's World",
+  "year": "1998"
+ },
+ "sha256-vHkc5AQdclS1BlXVhAkv46JuMQFddFN/t16Pr+tUuD4=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-7",
+  "seconds": 83.0,
+  "thumb": "bc791ce4041d7254.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-vK+fpWVj8qFmccag1ZwBo3u9IJnclZKTnCWIZv4+Iz8=": {
+  "description": "The brain of J.I. Hound returns to dominate the world",
+  "director": "SIFA Members",
+  "part": "COL3-1",
+  "seconds": 660.0,
+  "thumb": "bcaf9fa56563f2a1.webp",
+  "title": "SIFA Collage #3",
+  "year": "1998"
+ },
+ "sha256-vRg+Zcf7Xc+KWhPUdUzhc4cdfij6UXCKIQLOFAdUrUg=": {
+  "seconds": 34.2,
+  "thumb": "bd183e65c7fb5dcf.webp"
+ },
+ "sha256-vSDDooMG2kFFzU4XKWvgU3+OpNzvOTu1rCUrw555IHo=": {
+  "seconds": 6.5,
+  "thumb": "bd20c3a28306da41.webp"
+ },
+ "sha256-vWVYAKgVzKWtm2qxafTnJ1MJjneQJ0g2dqxUTk7hW5g=": {
+  "seconds": 35.0,
+  "thumb": "bd655800a815cca5.webp"
+ },
+ "sha256-vcc4byB2ulB/fF1clEj+DAe7VznC8g8IjwtoFgH2ILI=": {
+  "seconds": 7.4,
+  "thumb": "bdc7386f2076ba50.webp"
+ },
+ "sha256-vmZyOGq8CsB3uLAmIW/kRTQSbXG9oiYrmJq5tmuiC8c=": {
+  "description": "Alien invaders",
+  "director": "Dave Palmowski",
+  "seconds": 586.1,
+  "thumb": "be6672386abc0ac0.webp",
+  "title": "Core Conspiracy",
+  "year": "1999"
+ },
+ "sha256-vn/ZgYCZTr5whKu81dpKaqERmxqb1KLzUBAP86iIjU4=": {
+  "seconds": 6.9,
+  "thumb": "be7fd98180994ebe.webp"
+ },
+ "sha256-wC8Tx85C+l6dJZtMoimwPdbTcjOyYNzSzX4zLZMo41Y=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "JOSH",
+  "seconds": 166.0,
+  "thumb": "c02f13c7ce42fa5e.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-wCuVIu73Rn4uOlY5Ur/G/ClpKcRs9B3E6A5ZZiq+cNg=": {
+  "description": "Part 3",
+  "director": "Keith Heitmann",
+  "seconds": 574.6,
+  "thumb": "c02b9522eef7467e.webp",
+  "title": "Winds of War",
+  "year": "1993"
+ },
+ "sha256-wPONXWl2Wp4DLGBiUwPXH50vYzHJIKMMDlp86NhMtQ8=": {
+  "description": "A-10 carrier, aerial combat",
+  "director": "Shogo Iwai",
+  "seconds": 252.2,
+  "thumb": "c0f38d5d69765a9e.webp",
+  "title": "Scout",
+  "year": "1994"
+ },
+ "sha256-wYI+ZwwA5O5A8sH/DuKB9o1kPKUPil4dMs4BX+S1kHw=": {
+  "description": "Star Wars-like space battle",
+  "director": "Wayne Poe",
+  "seconds": 195.1,
+  "thumb": "c1823e670c00e4ee.webp",
+  "title": "Trojan Horse",
+  "year": "1997"
+ },
+ "sha256-wb5alPDTfs9tUd8NYGNGl6Ad1s1qfHo+g9XE+1EVszs=": {
+  "description": "UFO Crash at Roswell with some humor",
+  "director": "Bob Menikheim",
+  "seconds": 319.8,
+  "thumb": "c1be5a94f0d37ecf.webp",
+  "title": "UFO Crash In Roswell, NM",
+  "year": "1993"
+ },
+ "sha256-wcYRVtH2uII2i5oBuc49Z9a3YRv3oLBlBOpRKMix9qE=": {
+  "seconds": 10.4,
+  "thumb": "c1c61156d1f6b882.webp"
+ },
+ "sha256-weeizjpyEkKKHa71daFumwF6G3LOMJc2BAG2oGrrTLg=": {
+  "description": "Storm chasers find tornadoes",
+  "director": "Andrew Morganroth",
+  "part": "TWISTE",
+  "seconds": 278.4,
+  "thumb": "c1e7a2ce3a721242.webp",
+  "title": "Windstorm",
+  "year": "2000"
+ },
+ "sha256-wfIYB26lphO+t4V/izGwUfbj+qeWU39/G9sYPowQzik=": {
+  "description": "Fokker vs. plane, truck, and balloon. One take",
+  "director": "Tim Minton",
+  "seconds": 218.1,
+  "thumb": "c1f218076ea5a613.webp",
+  "title": "Ze Petrol Intercept",
+  "year": "1992"
+ },
+ "sha256-wjQKKeT+ggHzkMR51HCwDV0TykARpyHUy3EStkvqMLQ=": {
+  "description": "Sequel to Truck Wars",
+  "director": "Kieran Morrissey and Joel Robertson",
+  "part": "X",
+  "seconds": 60.0,
+  "thumb": "c2340a29e4fe8201.webp",
+  "title": "Truck Wars 2",
+  "year": "1998"
+ },
+ "sha256-wn6PxPAGGTiHbpqqOO4DGOyP4Ks3BwVHRPbipCX2Fh8=": {
+  "description": "F-117 vs. Army base",
+  "director": "J.P. Ladue",
+  "seconds": 81.0,
+  "thumb": "c27e8fc4f0061938.webp",
+  "title": "Not So Stealthy",
+  "year": "1993"
+ },
+ "sha256-wnLJwDDt0rNw9CHtlXwHm6PH2AgIvTjr1rlJNVgvo6M=": {
+  "description": "Disney Demo, Movie (Full)",
+  "director": "Disney",
+  "seconds": 422.1,
+  "thumb": "c272c9c030edd2b3.webp",
+  "title": "Demo #3 Movie Synthesized",
+  "year": "1992"
+ },
+ "sha256-wu7vAqgfdD7fxEVovJwgIKW4zv2Z+GVhdqZGk2YNBq4=": {
+  "description": "Brilliantly produced and filmed, story is a bit confusing (read text file)",
+  "director": "Edward Reno",
+  "seconds": 263.6,
+  "thumb": "c2eeef02a81f743e.webp",
+  "title": "Pterydactylmen of Pern",
+  "year": "1993"
+ },
+ "sha256-wvjfLkqRC0WT1ps6ezifVa3nupwhLizB8AxO3bE5JLU=": {
+  "seconds": 17.3,
+  "thumb": "c2f8df2e4a910b45.webp"
+ },
+ "sha256-x/Ci3nBTHm7r7DtRdgdILB7RXqV37l4NU0mgajR7lOk=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-8",
+  "seconds": 219.7,
+  "thumb": "c7f0a2de70531e6e.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-x8fempDuJ4xKzFUklZn+ljGiUIId/fe4QEH1Xd5DBxA=": {
+  "description": "Scene from \"Empire of the Sun\"",
+  "director": "Ray Montes",
+  "seconds": 155.5,
+  "thumb": "c7c7de9a90ee278c.webp",
+  "title": "Last Sunrise",
+  "year": "1997"
+ },
+ "sha256-xDL/qwkY2W/c8otue7Y//Q8YSfCU9UZWxJH1CAezorc=": {
+  "description": "Rex DePlane's time traveling adventures",
+  "director": "SIFA Members",
+  "part": "ELBARTO",
+  "seconds": 221.2,
+  "thumb": "c432ffab0918d96f.webp",
+  "title": "SIFA Collage #4",
+  "year": "1998"
+ },
+ "sha256-xEVLfUPOUg0X3XcU8SecXNC5OtgWbxkzp32K64Thy5M=": {
+  "description": "WW2 Epic with USERSND",
+  "director": "Barry Johnson",
+  "part": "PART1",
+  "seconds": 289.9,
+  "thumb": "c4454b7d43ce520d.webp",
+  "title": "Desperate Measures",
+  "year": "1994"
+ },
+ "sha256-xXZT0sQDE5U1yRot32xUM9fMcXk6javjmuQF7XrUE+I=": {
+  "description": "Missile vs. F-16s",
+  "director": "Axel Guiloff",
+  "seconds": 35.4,
+  "thumb": "c57653d2c4031395.webp",
+  "title": "F-16",
+  "year": "1992"
+ },
+ "sha256-xca2bNAoMCinztDaBBt4oXXKHsXUg1yAaZuWER4LqI4=": {
+  "seconds": 2.6,
+  "thumb": "c5c6b66cd0283028.webp"
+ },
+ "sha256-y2KW/RyTEDoHDdU3YaVUNJWYycclmiRrCDghcCe1Tio=": {
+  "description": "Terrorists modify a Pitts Special to attack the U.S.",
+  "director": "Doug Armknecht",
+  "part": "PITTJET1",
+  "seconds": 443.2,
+  "thumb": "cb6296fd1c93103a.webp",
+  "title": "PittJet",
+  "year": "1998"
+ },
+ "sha256-yArpKg9sSLi0ALPpsXO3tM/p9omO8FUGdFJwvozXmJM=": {
+  "seconds": 6.8,
+  "thumb": "c80ae92a0f6c48b8.webp"
+ },
+ "sha256-yUKkH6Qc8bLhQr8Ky7XXeQ+UC9CWyXTWNBKMZgfj8TQ=": {
+  "seconds": 9.1,
+  "thumb": "c942a41fa41cf1b2.webp"
+ },
+ "sha256-yYm9CEdBUyIErYmJ87fvgZX4hT3B7Pw4myO7WarWetc=": {
+  "description": "Built in film",
+  "director": "Disney",
+  "seconds": 74.6,
+  "thumb": "c989bd0847415322.webp",
+  "title": "Bomber Duck Stunt",
+  "year": "1992"
+ },
+ "sha256-ya8S54WzQ9J/NUqwxHQ9vSkDUo049KGDbQ+KNtmbtCo=": {
+  "seconds": 9.1,
+  "thumb": "c9af12e785b343d2.webp"
+ },
+ "sha256-yeZEiXajh9fEDcYabgQfgLEoy5c9+g6+uGwNVDFgazY=": {
+  "description": "Countries go to war",
+  "director": "Bill Romig",
+  "seconds": 748.7,
+  "thumb": "c9e6448976a387d7.webp",
+  "title": "Flash!",
+  "year": "1996"
+ },
+ "sha256-yfTxqMKim4RZlClEM/MnmqMcQ9+VdAZJ7Q5Xdf2/qUc=": {
+  "seconds": 11.6,
+  "thumb": "c9f4f1a8c2a29b84.webp"
+ },
+ "sha256-yje211QIaI+jhJ2yrAnn1myKj9ikkW4RtVxChCp3yBM=": {
+  "description": "J.I. Hound returns, and a being from another world is here to help",
+  "director": "SIFA Members",
+  "part": "COL5-1",
+  "seconds": 109.0,
+  "thumb": "ca37b6d75408688f.webp",
+  "title": "SIFA Collage #5",
+  "year": "2000"
+ },
+ "sha256-yuk4Q9xFru/JJwZm8ZvMU94PqeNmSOoCrGw1xhrTjpQ=": {
+  "seconds": 17.5,
+  "thumb": "cae93843dc45aeef.webp"
+ },
+ "sha256-yyMzij+pn3K/S1fRhHr498TWAttYf4yGSBfPR7PIBCc=": {
+  "description": "Car driving, plane crashing, very slow",
+  "director": "James Blanck",
+  "seconds": 301.2,
+  "thumb": "cb23338a3fa99f72.webp",
+  "title": "Sunday Drive",
+  "year": "1992"
+ },
+ "sha256-z/m0zEiGb/QTPJlh+yb2tWcC6dEfpTTq0dlMF3T2qTc=": {
+  "description": "Dragster Crash",
+  "director": "Seth Norman",
+  "seconds": 11.6,
+  "thumb": "cff9b4cc48866ff4.webp",
+  "title": "Cafe crash",
+  "year": "1993"
+ },
+ "sha256-z4C2pmRduEgIEAz2RUEZUQzlSjycjEagRA05VtSofuA=": {
+  "description": "After WW III",
+  "director": "Yen Chen",
+  "seconds": 340.4,
+  "thumb": "cf80b6a6645db848.webp",
+  "title": "2000 AD Strike",
+  "year": "1993"
+ },
+ "sha256-z82EB6oe9eu9bTzztGQOS0e+Qov4xG4+qiYZ1hGIAKg=": {
+  "description": "Hang gliding from different angles",
+  "director": "Tim Edmonds",
+  "seconds": 62.7,
+  "thumb": "cfcd8407aa1ef5eb.webp",
+  "title": "Hang gliding on STUNT ISLAND",
+  "year": "1995"
+ },
+ "sha256-zGbJbaFHUSoaw6hRe9HAJT3ithZ0Vl7+tB8fyBv2Dhc=": {
+  "seconds": 27.2,
+  "thumb": "cc66c96da147512a.webp"
+ },
+ "sha256-zezP6GdMnfRPGAQD8JZLDwoLMyOMHsI7scHR/n3RinQ=": {
+  "description": "F-15/MIG dogfight",
+  "director": "Christian Zane",
+  "seconds": 271.4,
+  "thumb": "cdeccfe8674c9df4.webp",
+  "title": "USA Vs. Iraq",
+  "year": "1993"
+ },
+ "sha256-zfHJyQDX3aCZdHQGHo8UABs5jdg07Tmvm+szhqvdMEw=": {
+  "description": "TU-95 Bear vs. film studio (short and bizarre)",
+  "director": "Mike Dionne",
+  "seconds": 12.3,
+  "thumb": "cdf1c9c900d7dda0.webp",
+  "title": "The Explosions",
+  "year": "2000"
+ },
+ "sha256-zmD6qpJGGE423dvae8BwPnXjBVzVe/rL4Xeeah99P14=": {
+  "seconds": 30.9,
+  "thumb": "ce60faaa9246184e.webp"
+ },
+ "sha256-zr0w7wf3kfrmOJso8DftBlgaWvX/5jbFmLw4zrHgHww=": {
+  "seconds": 52.5,
+  "thumb": "cebd30ef07f791fa.webp"
+ },
+ "sha256-zyY1KtVZqVAq2DKSxZ1f2L2evEGI1iYnzrzOi6rLLm0=": {
+  "seconds": 18.0,
+  "thumb": "cf26352ad559a950.webp"
+ }
+}
