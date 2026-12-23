@@ -38,7 +38,7 @@ loads a small index and requests individual files during playback.
 286 of 566 films have matching ALL packs. Two takes share these packs.
 The remaining films and takes use the generated `packs/`: seven films with
 sound banks of their own have a pack each, and the others share
-`packs/GAME.ALL`. After archive changes, rebuild them with
+`packs/GAME.ALL`. It also covers the films in `stunt-island-recut/films`. After archive changes, rebuild them with
 `python3 packs.py ../StuntIsl`. It runs `make-pack.py` from the sibling
 `stunt-island-recut` checkout and lists custom sounds and models that the
 archive lacks. Films play without those.

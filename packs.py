@@ -2,7 +2,8 @@
 # SPDX-FileCopyrightText: Ingo Ruhnke <grumbel@gmail.com>
 """Write packs/ for the films that the archive has without an ALL pack.
 
-They share packs/GAME.ALL. A film with sound banks of its own beside it
+They share packs/GAME.ALL, which also covers the films that come with
+stunt-island-recut's web player. A film with sound banks of its own beside it
 gets a pack of its own, at the film's path below packs/.
 """
 
@@ -42,7 +43,10 @@ def main():
             jobs.append((path.relative_to(source).with_suffix(".ALL"), [path]))
         else:
             shared.append(path)
-    jobs.append(("GAME.ALL", shared))
+    films = sorted((args.make_pack.resolve().parent.parent / "films").glob("*.FLM"))
+    if not films:
+        parser.error(f"{args.make_pack} has no films/ beside its directory")
+    jobs.append(("GAME.ALL", shared + films))
     with ThreadPoolExecutor(4) as pool:
         list(pool.map(lambda job: build(*job), jobs))
 
