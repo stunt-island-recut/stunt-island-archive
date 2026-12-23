@@ -36,7 +36,12 @@ with `find archive -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum > arc
 The [Recut player](https://stunt-island-recut.github.io/film-player/)
 loads a small index and requests individual files during playback.
 286 of 566 films have matching ALL packs. Two takes share these packs.
-The remaining films and takes need a local game folder.
+The remaining films and takes use the generated `packs/`: seven films with
+sound banks of their own have a pack each, and the others share
+`packs/GAME.ALL`. After archive changes, rebuild them with
+`python3 packs.py ../StuntIsl`. It runs `make-pack.py` from the sibling
+`stunt-island-recut` checkout and lists custom sounds and models that the
+archive lacks. Films play without those.
 
 `catalog.json` and `thumbs/` hold each film's length and thumbnail, plus
 the title, director, year and description from Doug's
@@ -54,7 +59,7 @@ For hosted playback, publish this repository as
 `stunt-island-recut/stunt-island-archive` with **Settings → Pages → Source**
 set to **GitHub Actions**. The workflow verifies the mirror and runs
 `python3 library.py`. Only the generated `public/` directory is uploaded
-to Pages. It includes films, takes, sets, ALL packs, PFONT.BIN, both
+to Pages. It includes films, takes, sets, original and generated ALL packs, PFONT.BIN, both
 PLAYONE versions used as data, and the original credits. The index at
 `/stunt-island-archive/files/index.json` includes SHA-256 integrity values.
 The entire mirror is visible to anyone who can read the Git repository.

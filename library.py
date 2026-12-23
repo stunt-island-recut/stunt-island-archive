@@ -28,13 +28,18 @@ def main():
     shutil.copyfile(root / "catalog.json", files / "catalog.json")
     shutil.copytree(root / "thumbs", files / "thumbs")
     index = {}
-    for path in source.rglob("*"):
+    paths = [(path, path.relative_to(source).as_posix()) for path in source.rglob("*")]
+    # Packs for films without one, see packs.py.
+    packs = root / "packs"
+    paths += [(path, path.relative_to(packs).as_posix()) for path in packs.rglob("*.ALL")]
+    for path, name in paths:
         if (path.suffix.upper() not in {".FLM", ".TKE", ".ALL", ".SET"}
                 and path.name.upper() not in {"PLAYONE.EXE", "PFONT.BIN"}):
             continue
         if not path.is_file() or path.is_symlink():
             raise ValueError(f"Unexpected file: {path}")
-        name = path.relative_to(source).as_posix()
+        if name in index:
+            raise ValueError(f"The archive already has {name}")
         dest = files / name
         dest.parent.mkdir(parents=True, exist_ok=True)
         if args.symlink:
